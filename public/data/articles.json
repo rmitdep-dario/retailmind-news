@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T15:12:44.644Z",
+  "updatedAt": "2026-11-29T15:15:05.522Z",
   "articles": [
+    {
+      "id": "2026-11-29-royal-ventures-investe-na-reabilitacao-de-cinco",
+      "titulo": "Royal Ventures investe na reabilitação de cinco edifícios no Porto",
+      "resumo": "O centro histórico do Porto vai ganhar “nova cara”. A Royal Ventures, promotora imobiliária, anunciou que está a desenvolver cinco projetos residenciais nesta zona histórica da Cidade Invicta que resultam da reconversão de edifícios já existentes. De acordo com a Royal Ventures, os edifícios estão situados na rua do…",
+      "url": "https://www.forbespt.com/royal-ventures-investe-na-reabilitacao-de-cinco-edificios-no-porto/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-11-29"
+    },
+    {
+      "id": "2026-11-29-tres-novas-aberturas-no-shopping-cidade-do",
+      "titulo": "Três Novas Aberturas no Shopping Cidade do Porto",
+      "resumo": "Há três aberturas em preparação no Shopping Cidade do Porto e uma livraria a mudar de sítio. Marta Félix, diretora do centro da Boavista, fala da Bertrand como uma livraria que quer “continuar a ver crescer aqui”.",
+      "url": "https://marketeer.sapo.pt/shopping-cidade-do-porto-prepara-tres-aberturas-e-muda-a-bertrand-de-sitio-dentro-do-centro/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-11-29"
+    },
     {
       "id": "2026-11-28-retalho-e-logistica-criam-cerca-de-seis",
       "titulo": "Retalho e logística criam cerca de seis mil empregos até ao final do ano",
@@ -6086,31 +6110,6 @@
       "fonte": "Valora Analitik",
       "pais": "Colômbia",
       "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-02"
-    },
-    {
-      "id": "2026-10-02-logistica-inversa-quando-devolver-e-apenas-o",
-      "titulo": "Logística inversa: Quando devolver é apenas o início",
-      "resumo": "Gerir o regresso de um produto é menos previsível do que entregá-lo. Entre direitos do consumidor, custos ocultos, triagem e recuperação de valor, a logística inversa desafia retalhistas e cadeias de abastecimento. Venha com a DISTRIBUIÇÃO HOJE ver o que se passa nos “bastidores das devoluções”.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/logistica-inversa-devolver/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-02"
-    },
-    {
-      "id": "2026-10-02-o-ar-que-transportamos-o-ppwr-e",
-      "titulo": "O ar que transportamos: o PPWR e o vazio na cadeia de abastecimento",
-      "resumo": "Todos os dias, milhares de camiões, contentores e paletes atravessam a Europa a transportar, em boa parte, ar. Caixas sobredimensionadas, paletes mal aproveitadas, material de enchimento a proteger… o vazio. Esse espaço vazio é uma externalidade negativa com fatura dupla: ambiental, porque significa mais combustível…",
-      "url": "https://www.distribuicaohoje.com/supply-chain/ar-transportamos-ppwr-vazio/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica",
         "investidores"
       ],
       "data": "2026-10-02"
