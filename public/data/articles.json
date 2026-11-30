@@ -1,6 +1,191 @@
 {
-  "updatedAt": "2026-11-29T15:15:05.522Z",
+  "updatedAt": "2026-11-30T18:39:14.432Z",
   "articles": [
+    {
+      "id": "2026-11-30-avetel-park-soma-52-000-m-a",
+      "titulo": "AVETEL PARK soma 52.000 m² à oferta logística da Grande Lisboa",
+      "resumo": "O AVETEL PARK vai reforçar a oferta logística da Grande Lisboa com dois lotes que totalizam 52.000 m², em Aveiras de Cima. A comercialização foi assumida pela CBRE e pela Dils e a entrega está prevista para o quarto trimestre de 2027.",
+      "url": "https://www.distribuicaohoje.com/supply-chain/avetel-park/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-fnac-chega-a-covilha-com-loja-no",
+      "titulo": "FNAC chega à Covilhã com loja no centro comercial City Center",
+      "resumo": "A FNAC vai abrir uma nova loja na Covilhã no dia 4 de dezembro, no centro comercial City Center Covilhã. A abertura insere-se na estratégia de expansão da insígnia em Portugal e procura aproximar a oferta de novos públicos.",
+      "url": "https://www.distribuicaohoje.com/retalho/fnac-4/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-fynds-estreia-conceito-de-retalho-off-price",
+      "titulo": "FYNDS estreia conceito de retalho off-price com primeira loja no Cacém",
+      "resumo": "A FYNDS abriu a sua primeira loja no Cacém, apresentando um conceito de retalho multimarca off-price que reúne artigos de moda, calçado, acessórios, tecnologia e produtos para a casa. Inspirada em operadores internacionais como a Marshalls e a TJ Maxx, a nova insígnia aposta na comercialização de marcas como Ralph L…",
+      "url": "https://grandeconsumo.com/fynds-primeira-loja-off-price-cacem/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-kkr-vai-assumir-controlo-da-logoplaste-para",
+      "titulo": "KKR vai assumir controlo da Logoplaste para acelerar expansão internacional",
+      "resumo": "A KKR assinou um acordo definitivo para adquirir uma posição maioritária na Logoplaste, empresa portuguesa especializada no desenvolvimento e fabrico de embalagens de plástico rígido. A operação prevê a saída do fundo de pensões canadiano Ontario Teachers' Pension Plan, enquanto os fundadores Filipe de Botton e Alex…",
+      "url": "https://grandeconsumo.com/kkr-compra-participacao-maioritaria-logoplaste/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-jysk-chega-aos-acores-com-investimento-de",
+      "titulo": "JYSK chega aos Açores com investimento de 500 mil euros e abre 40.ª loja em Portugal",
+      "resumo": "A JYSK inaugurou a sua primeira loja nos Açores, localizada no Azores Retail Park, em Ponta Delgada, assinalando a abertura do 40.º estabelecimento da insígnia em Portugal. A nova unidade representa um investimento de cerca de 500 mil euros, dispõe de mais de 1.400 metros quadrados de área de venda e integra o conce…",
+      "url": "https://grandeconsumo.com/jysk-acores-primeira-loja-portugal-ponta-delgada/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "retail-parks",
+        "investidores"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-vendas-no-comercio-crescem-4-em-outubro",
+      "titulo": "Vendas no comércio crescem 4% em outubro e retalho acelera para 2,1%",
+      "resumo": "O índice de volume de negócios no comércio português aumentou 4% em outubro, em termos homólogos, acelerando 3,7 pontos percentuais face a setembro, segundo o Instituto Nacional de Estatística. O crescimento foi impulsionado sobretudo pelo comércio por grosso, enquanto o retalho registou uma subida de 2,1%. Apesar d…",
+      "url": "https://grandeconsumo.com/vendas-comercio-portugal-outubro-2026-ine/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-alemanha-aprova-imposto-sobre-bebidas-acucaradas-a",
+      "titulo": "Alemanha aprova imposto sobre bebidas açucaradas a partir de 2028",
+      "resumo": "O Parlamento alemão aprovou a introdução de um imposto sobre bebidas açucaradas, com entrada em vigor prevista para 1 de janeiro de 2028. A nova tributação terá três escalões, entre 25 e 35 cêntimos por litro, consoante o teor de açúcar, e deverá gerar receitas anuais de aproximadamente 1.100 milhões de euros. O con…",
+      "url": "https://grandeconsumo.com/alemanha-imposto-bebidas-acucaradas-2028/",
+      "fonte": "Grande Consumo",
+      "pais": "Internacional",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-construcao-de-polo-logistico-e-industrial-de",
+      "titulo": "Construção de polo logístico e industrial de 300 milhões arranca em Benavente",
+      "resumo": "Um polo industrial e logístico com 380 mil metros quadrados de área bruta de construção, num investimento estimado em 300 milhões de euros, começou hoje a ser construído em Benavente, estando a conclusão prevista para 2030. Designado Benavente Prime Hub, o empreendimento será instalado num terreno com cerca de 630 m…",
+      "url": "https://eco.sapo.pt/2026/11/30/construcao-de-polo-logistico-e-industrial-de-300-milhoes-arranca-em-benavente/",
+      "fonte": "ECO",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-nata7-abre-segunda-loja-no-brasil-e",
+      "titulo": "Nata7 abre segunda loja no Brasil. E já tem mais três inaugurações a caminho",
+      "resumo": "A Nata7 continua a ser um caso de sucesso fora de Portugal. Depois de ter estreado no Brasil em julho, com uma loja em Balneário Camboriú, Santa Catarina, a marca portuguesa especializada em pastéis de nata abriu esta segunda-feira, 30 de novembro, o segundo espaço naquele país. A nova loja fica em plena Avenida Pau…",
+      "url": "https://www.nit.pt/comida/cafes-e-bares/nata7-abre-segunda-loja-no-brasil-e-ja-tem-mais-tres-inauguracoes-a-caminho",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-ha-uma-nova-loja-da-action-em",
+      "titulo": "Há uma nova loja da Action em Portugal. Já são 35 no total",
+      "resumo": "A Action continua a aumentar a presença em Portugal e prepara-se para chegar a mais uma cidade. A cadeia neerlandesa de lojas low cost vai inaugurar um novo espaço na Marinha Grande, no distrito de Leiria, já esta quinta-feira, 3 de dezembro. Com esta abertura, passa a contar com 35 lojas no País. O novo […] The pos…",
+      "url": "https://www.nit.pt/compras/lojas-e-marcas/ha-uma-nova-loja-da-action-em-portugal-ja-sao-35-no-total",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-the-next-visit-is-the-biggest-opportunity",
+      "titulo": "The next visit is the biggest opportunity in Indian exhibition",
+      "resumo": "India's box office crossed Rs.13,300 crore in 2025, the highest in its history and 17 percent above pre-pandemic levels. Admissions grew one percent. The industry is generating revenue, but the pool of tickets has barely moved. Expansion still matters, because large parts of India remain underserved. But in markets …",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/the-next-visit-is-the-biggest-opportunity-in-indian-exhibition/136289992",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "marca-expansao",
+        "resultados"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-fireside-ventures-principal-prayag-mohanty-announces-exit",
+      "titulo": "Fireside Ventures principal Prayag Mohanty announces exit after nearly seven years",
+      "resumo": "Mohanty also thanked the firm's limited partners, co-investors and ecosystem partners, including marketplaces and quick-commerce platforms, for supporting the brands in Fireside's portfolio. He described his time at the firm as an opportunity to witness the growth of several Indian consumer businesses.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/fireside-ventures-principal-prayag-mohanty-announces-exit-after-nearly-seven-years/136288566",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-noel-tata-withholds-approval-of-tata-sons",
+      "titulo": "Noel Tata withholds approval of Tata Sons board minutes, seeks changes to Chandrasekaran reappointment record: Sources",
+      "resumo": "Tata Trusts Chairman Noel Tata has refused to approve the minutes of the September 17 Tata Sons board meeting, seeking changes to the official record of the decision to reappoint N Chandrasekaran as executive chairman for another five-year term, sources told ANI.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/noel-tata-withholds-approval-of-tata-sons-board-minutes-seeks-changes-to-chandrasekaran-reappointment-record-sources/136284703",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "licenciamento"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-winning-playbook-for-marketing-in-the-ai",
+      "titulo": "Winning Playbook for Marketing in the AI Era",
+      "resumo": "As mass media shared its budget with digital channels , the passive consumer journey is re-engineered into a measurable digital funnel: Awareness, Consideration, Intent, Purchase, and Retention. Through SEO, targeted paid social media, and influencer ecosystems, every click, abandoned cart, and conversion became ent…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/winning-playbook-for-marketing-in-the-ai-era/136279658",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-bertelsmann-india-investments-bullish-on-domestic-ipos",
+      "titulo": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
+      "resumo": "BII continues to be \"very bullish\" on the domestic IPO market for tech companies, which Makkar called one of the top return and exit drivers for Indian startups. He pointed to BII's portfolio company Shiprocket, whose IPO this year opened at a 35% premium.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-six-deals-a-year/136279473",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-11-30"
+    },
     {
       "id": "2026-11-29-royal-ventures-investe-na-reabilitacao-de-cinco",
       "titulo": "Royal Ventures investe na reabilitação de cinco edifícios no Porto",
@@ -5930,189 +6115,6 @@
         "aquisicoes"
       ],
       "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-designer-outlet-algarve-reforca-oferta",
-      "titulo": "Designer Outlet Algarve reforça oferta",
-      "resumo": "U.S. Polo Assn. estreia-se no retalho português com uma loja no outlet, enquanto a Lindt abre o primeiro espaço no Algarve O conteúdo Designer Outlet Algarve reforça oferta aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/designer-outlet-algarve-reforca-oferta/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-makro-lanca-novo-posicionamento",
-      "titulo": "Makro lança novo posicionamento",
-      "resumo": "Nova assinatura “Sabemos o que é preciso” estreia numa campanha multimeios centrada na relação com os profissionais da restauração O conteúdo Makro lança novo posicionamento aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/makro-lanca-novo-posicionamento/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-inokem-capta-2-5-milhoes-de-euros",
-      "titulo": "INOKEM capta 2,5 milhões de euros para acelerar expansão ibérica",
-      "resumo": "A portuguesa INOKEM captou 2,5 milhões de euros junto do Impact Innovation Fund, gerido pela 3xP Global. O investimento será aplicado na expansão comercial e operacional, no reforço da investigação em bioquímica verde e no desenvolvimento das plataformas RefillNation e INOKEY. O conteúdo INOKEM capta 2,5 milhões de …",
-      "url": "https://grandeconsumo.com/inokem-capta-25-milhoes-expansao-iberica/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "investidores"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-dr-oetker-aposta-na-categoria-de-pastelaria",
-      "titulo": "Dr. Oetker aposta na categoria de pastelaria",
-      "resumo": "A Dr. Oetker reforçou a presença no mercado português com a categoria de pastelaria, através de uma nova gama de ingredientes para preparação e decoração de receitas. O lançamento é apoiado por uma campanha nacional e por uma parceria com Rita Nascimento, conhecida como La Dolce Rita. O conteúdo Dr. Oetker aposta na…",
-      "url": "https://grandeconsumo.com/dr-oetker-aposta-categoria-pastelaria-portugal/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-lusiadas-saude-inaugura-hospital-em-sintra-num",
-      "titulo": "Lusíadas Saúde inaugura hospital em Sintra num investimento de 40 milhões de euros",
-      "resumo": "Foi oficialmente inaugurado o novo Hospital Lusíadas Beloura, que representa a oitava unidade do grupo na região da Grande Lisboa.",
-      "url": "https://marketeer.sapo.pt/lusiadas-saude-inaugura-hospital-em-sintra-num-investimento-de-40-milhoes-de-euros/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-esta-nova-loja-vintage-em-lisboa-parece",
-      "titulo": "Esta nova loja vintage em Lisboa parece saída de um filme dos anos 90. Há peças desde 5€",
-      "resumo": "Chegar à Starcrush é como entrar no quarto de alguém obcecado pelos anos 90 e 2000. Entre roupa vintage, posters, objetos de cultura pop e peças relacionadas com filmes de Hollywood, a loja procura recriar o ambiente de duas décadas que continuam a inspirar a moda e que sempre fizeram parte do imaginário do fundador…",
-      "url": "https://www.nit.pt/compras/lojas-e-marcas/esta-nova-loja-vintage-em-lisboa-parece-saida-de-um-filme-dos-anos-90-ha-pecas-desde-5e",
-      "fonte": "NiT",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-retailers-post-high-double-digit-revenue-growth",
-      "titulo": "Retailers post high double-digit revenue growth in Q2 despite festive season shift",
-      "resumo": "Retail companies have shown strong revenue growth in the July-September quarter of 2026. Avenue Supermarts Ltd reported an 18.4 per cent increase in standalone revenue, reaching Rs 19,206.18 crore. V-Mart Retail and V2 Retail also reported substantial year-on-year revenue growth during this period. The festive seaso…",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/retailers-post-high-double-digit-revenue-growth-in-q2-despite-festive-season-shift/134721493",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-05-juan-valdez-y-gelarti-este-es-el",
-      "titulo": "Juan Valdez y Gelarti: este es el plan de expansión de las marcas colombianas en el Perú",
-      "resumo": "Las cadenas colombianas aceleran su expansión en Perú, renuevan locales y ajustan su propuesta ante los cambios en el consumo.",
-      "url": "https://www.larepublica.co/empresas/juan-valdez-y-gelarti-este-es-el-plan-de-expansion-de-las-marcas-colombianas-en-peru-4496667",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-05"
-    },
-    {
-      "id": "2026-10-05-wear-longer-project-levi-s-expande-programa",
-      "titulo": "Wear Longer Project: Levi’s expande programa de reparação à Europa",
-      "resumo": "A Levi’s está a expandir para Londres e Paris o Wear Longer Project, um programa que ensina jovens a reparar e personalizar a roupa que já possuem. A iniciativa combina sessões práticas, recursos digitais gratuitos e a participação de trabalhadores da marca como formadores voluntários, envolvendo lojas e organizaçõe…",
-      "url": "https://www.distribuicaohoje.com/retalho/levis-europa-projeto/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-05"
-    },
-    {
-      "id": "2026-10-04-fidelidade-conclui-aquisicao-de-70-da-imga",
-      "titulo": "Fidelidade conclui aquisição de 70% da IMGA",
-      "resumo": "A IMGA é uma sociedade gestora de ativos portuguesa com mais de 35 anos de atividade e um percurso no desenvolvimento e gestão de soluções de investimento para diferentes perfis de risco.",
-      "url": "https://marketeer.sapo.pt/fidelidade-conclui-aquisicao-de-70-da-imga/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-04"
-    },
-    {
-      "id": "2026-10-04-solo-0-9-de-las-bodegas-en",
-      "titulo": "Solo 0,9 % de las bodegas en Bogotá y la Sabana está disponible mientras arriendos suben 17 %",
-      "resumo": "Cushman & Wakefield reporta que las empresas arriendan bodegas antes de su entrega. Hay unos 146.000 m² en obra y más de 1,3 millones en proyecto.",
-      "url": "https://www.valoraanalitik.com/bodegas-bogota-2026-arriendos-vacancia/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-04"
-    },
-    {
-      "id": "2026-10-04-milke-nova-loja-no-lx-factory-quer",
-      "titulo": "Milke. Nova loja no LX Factory quer vestir mulheres de todas as idades",
-      "resumo": "Quem passa pelo primeiro piso do LX Factory pode dar por si a entrar numa loja antes mesmo de reparar na roupa. As paredes pintadas e o mobiliário colorido criam um espaço que parece ter sido pensado para chamar a atenção. É precisamente essa a ideia por detrás da Milke, a nova loja de moda […] The post Milke. Nova …",
-      "url": "https://www.nit.pt/compras/lojas-e-marcas/milke-nova-loja-no-lx-factory-quer-vestir-mulheres-de-todas-as-idades",
-      "fonte": "NiT",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-04"
-    },
-    {
-      "id": "2026-10-02-makro-apresenta-novo-posicionamento-centrado-na-restauracao",
-      "titulo": "Makro apresenta novo posicionamento centrado na restauração",
-      "resumo": "A makro apresentou um novo posicionamento de marca, traduzido na assinatura “Sabemos o que é preciso”, que estreia a 2 de outubro uma campanha multimeios dirigida aos profissionais da restauração, com presença em televisão, rádio, digital e outdoor.",
-      "url": "https://www.distribuicaohoje.com/retalho/makro/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-02"
-    },
-    {
-      "id": "2026-10-02-grupo-lusiaves-conclui-aquisicao-da-maioria-da",
-      "titulo": "Grupo Lusiaves conclui aquisição da maioria da espanhola Padesa",
-      "resumo": "O Grupo Lusiaves concluiu a aquisição da maioria do capital da espanhola Padesa, depois de obtida a aprovação da autoridade da concorrência espanhola ( CNMC ). Com a operação, o grupo passa a contar com cerca de 9.000 colaboradores em Portugal, Espanha e França e um volume de negócios de cerca de 1.500 milhões de eu…",
-      "url": "https://www.distribuicaohoje.com/producao/lusiaves/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes",
-        "resultados"
-      ],
-      "data": "2026-10-02"
-    },
-    {
-      "id": "2026-10-02-los-dos-megaproyectos-que-se-construiran-en",
-      "titulo": "Los dos megaproyectos que se construirán en el Gran Malecón de Barranquilla: inversión supera el billón de pesos",
-      "resumo": "Arquitectura y Concreto busca aprovechar la transformación del sector y ampliar la oferta de comercio, entretenimiento y vivienda alrededor del río Magdalena.",
-      "url": "https://www.valoraanalitik.com/los-dos-megaproyectos-que-se-construiran-en-el-gran-malecon-de-barranquilla-inversion-supera-el-billon-de-pesos/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-02"
     }
   ]
 }
