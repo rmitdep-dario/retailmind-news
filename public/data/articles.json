@@ -1,6 +1,263 @@
 {
-  "updatedAt": "2026-12-02T01:32:45.952Z",
+  "updatedAt": "2026-12-03T06:32:01.019Z",
   "articles": [
+    {
+      "id": "2026-12-03-offcorss-planea-la-apertura-de-14-tiendas",
+      "titulo": "OffCorss planea la apertura de 14 tiendas y un crecimiento de 7% en ventas en 2027",
+      "resumo": "De las 14 tiendas, se abrirían en el mercado nacional y otras cuantro se habilitarán en mercados internacionales",
+      "url": "https://www.larepublica.co/empresas/offcorss-planea-la-apertura-de-14-tiendas-y-un-crecimiento-de-7-en-ventas-en-2027-4539300",
+      "fonte": "La República",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-03"
+    },
+    {
+      "id": "2026-12-02-5-mil-milhoes-el-corte-ingles-reforca",
+      "titulo": "5 mil milhões. El Corte Inglés reforça investimento com plano ambicioso",
+      "resumo": "O El Corte Inglés prevê investir até 5.000 milhões de euros entre 2027 e 2032, no âmbito do novo plano estratégico aprovado por unanimidade pelo conselho de administração. As lojas, a tecnologia, a logística e determinados projetos de gestão do património serão os principais destinos do investimento.",
+      "url": "https://www.distribuicaohoje.com/retalho/corte-ingles-investimento/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica",
+        "investidores"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-inditex-aumenta-vendas-em-8-4-e",
+      "titulo": "Inditex aumenta vendas em 8,4% e lucra 4.982 milhões até outubro",
+      "resumo": "A Inditex registou vendas de 30.525 milhões de euros nos primeiros nove meses do exercício de 2026, mais 8,4% em termos homólogos. O lucro líquido aumentou 7,8%, para 4.982 milhões, segundo os resultados divulgados a 2 de dezembro.",
+      "url": "https://www.distribuicaohoje.com/retalho/inditex-aumenta-vendas-em-84-e-lucra-4-982-milhoes-ate-outubro/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-primark-chega-as-16-lojas-em-portugal",
+      "titulo": "Primark chega às 16 lojas em Portugal e prepara novas aberturas",
+      "resumo": "A Primark inaugurou a sua 16.ª loja em Portugal, criando 60 postos de trabalho em Vila Nova de Gaia. A retalhista prevê atingir os 18 estabelecimentos no mercado nacional. O conteúdo Primark chega às 16 lojas em Portugal e prepara novas aberturas aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/primark-16-lojas-portugal-expansao/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-kiabi-entra-em-tres-novos-mercados-e",
+      "titulo": "KIABI entra em três novos mercados e reforça expansão internacional",
+      "resumo": "A KIABI reforçou a sua presença internacional com a entrada em três novos mercados em 2026. A Península Ibérica consolida a sua posição como segundo mercado mais importante da retalhista francesa, representando mais de 11% das vendas globais. O conteúdo KIABI entra em três novos mercados e reforça expansão internaci…",
+      "url": "https://grandeconsumo.com/kiabi-expansao-internacional-novos-mercados-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-resultado-operacional-da-jysk-cresce-29-5",
+      "titulo": "Resultado operacional da JYSK cresce 29,5% e retalhista reforça investimento na expansão",
+      "resumo": "A JYSK aumentou o resultado operacional em 29,5%, para 974,3 milhões de euros, e investe 300 milhões num centro de distribuição em Espanha. O conteúdo Resultado operacional da JYSK cresce 29,5% e retalhista reforça investimento na expansão aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/jysk-resultados-operacionais-investimentos-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Espanha",
+      "temas": [
+        "marca-expansao",
+        "logistica",
+        "investidores"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-inditex-aumenta-lucros-em-7-8-e",
+      "titulo": "Inditex aumenta lucros em 7,8% e supera os 30 mil milhões de euros em vendas",
+      "resumo": "O grupo proprietário da Zara registou vendas de 30.525 milhões de euros nos primeiros nove meses do exercício, acelerando o crescimento no terceiro trimestre, apesar da pressão dos custos de transporte. O conteúdo Inditex aumenta lucros em 7,8% e supera os 30 mil milhões de euros em vendas aparece primeiro em Grande…",
+      "url": "https://grandeconsumo.com/inditex-resultados-nove-meses-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-amazon-entra-no-mercado-automovel-europeu-com",
+      "titulo": "Amazon entra no mercado automóvel europeu com lançamento de plataforma no Reino Unido",
+      "resumo": "A Amazon vai lançar o serviço Amazon Autos no Reino Unido, no início de 2027, assinalando a primeira expansão internacional da sua plataforma de comercialização de automóveis. A Hyundai será a primeira marca parceira, enquanto a Vertu Motors disponibilizará veículos usados. Os consumidores poderão pesquisar modelos,…",
+      "url": "https://grandeconsumo.com/amazon-autos-europa-reino-unido-2027/",
+      "fonte": "Grande Consumo",
+      "pais": "Internacional",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-conforama-abre-primeira-loja-nos-acores",
+      "titulo": "Conforama abre primeira loja nos Açores",
+      "resumo": "A Conforama abriu a sua primeira loja nos Açores, localizada no Azores Retail Park, na ilha de São Miguel. A nova loja reúne, numa área total de 4.000 metros quadrados, soluções para equipar e decorar a casa. O conteúdo Conforama abre primeira loja nos Açores aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/conforama-abre-primeira-loja-nos-acores/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "retail-parks"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-investimento-imobiliario-na-europa-devera-atingir-248",
+      "titulo": "Investimento imobiliário na Europa deverá atingir 248 mil milhões de euros em 2026",
+      "resumo": "O investimento imobiliário na Europa deverá alcançar os 248 mil milhões de euros em 2026, cerca de 7% acima do valor registado em 2025. O conteúdo Investimento imobiliário na Europa deverá atingir 248 mil milhões de euros em 2026 aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/investimento-imobiliario-na-europa-devera-atingir-248-mil-milhoes-de-euros-em-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-action-chega-as-35-lojas-em-portugal",
+      "titulo": "Action chega às 35 lojas em Portugal com abertura na Marinha Grande",
+      "resumo": "A Action vai inaugurar, a 3 de dezembro, uma nova loja na Marinha Grande, alcançando as 35 unidades em Portugal. A abertura, pouco mais de dois anos depois da entrada da insígnia no mercado nacional, representa a terceira loja da retalhista no distrito de Leiria. O conteúdo Action chega às 35 lojas em Portugal com a…",
+      "url": "https://grandeconsumo.com/action-chega-as-35-lojas-em-portugal-com-abertura-na-marinha-grande/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-espanhola-healthy-poke-chega-a-portugal-com",
+      "titulo": "Espanhola Healthy Poke chega a Portugal com plano de dez restaurantes em Lisboa e Porto",
+      "resumo": "A cadeia espanhola de restauração Healthy Poke entrou no mercado português com a abertura do primeiro restaurante em Lisboa e tem como objetivo chegar a dez espaços em Portugal a médio prazo. Depois da estreia no complexo desportivo GO fit Campo Grande, a empresa prepara mais duas aberturas nos próximos meses, com a…",
+      "url": "https://eco.sapo.pt/2026/12/02/espanhola-healthy-poke-chega-a-portugal-com-plano-de-dez-restaurantes-em-lisboa-e-porto/",
+      "fonte": "ECO",
+      "pais": "Portugal",
+      "temas": [
+        "marca-internacional-pt"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-venda-de-automoveis-cresce-8-7-em",
+      "titulo": "Venda de automóveis cresce 8,7% em novembro. Elétricos representam quase metade dos carros novos",
+      "resumo": "Quase metade dos automóveis ligeiros de passageiros novos matriculados em Portugal em novembro foram 100% elétricos. Os veículos movidos exclusivamente a bateria representaram 45,4% das matrículas deste segmento, num mês em que o mercado automóvel nacional cresceu 8,7%, para 22.015 unidades, face ao período homólogo…",
+      "url": "https://eco.sapo.pt/2026/12/02/venda-de-automoveis-cresce-87-em-novembro-eletricos-representam-quase-metade-dos-carros-novos/",
+      "fonte": "ECO",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-warren-buffett-o-extraordinario-legado-do-investidor",
+      "titulo": "Warren Buffett: o extraordinário legado do investidor vai muito além dos negócios",
+      "resumo": "O lendário investidor e o maior filantropo de sempre, Warren Buffett era a sétima pessoa mais rica do mundo quando morreu. Warren Buffett, um dos maiores investidores e filantropos da história mundial, morreu esta terça-feira, aos 96 anos. Enquanto CEO da Berkshire Hathaway durante seis décadas, Buffett construiu um…",
+      "url": "https://www.forbespt.com/warren-buffett-o-extraordinario-legado-do-investidor-vai-muito-alem-dos-negocios/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-salem-uma-visao-de-investimento-que-ganhou",
+      "titulo": "Salem: uma visão de investimento que ganhou escala",
+      "resumo": "O que começou em 2017, na Arábia Saudita, como uma experiência de investimento entre amigos transformou-se na Salem, empresa que procura aproximar investidores do mercado imobiliário. The post Salem: uma visão de investimento que ganhou escala appeared first on Forbes Portugal .",
+      "url": "https://www.forbespt.com/salem-uma-visao-de-investimento-que-ganhou-escala/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-a-tabaqueira-inaugura-loja-em-lisboa-com",
+      "titulo": "A Tabaqueira inaugura loja em Lisboa com assinatura artística de Mafalda Matos",
+      "resumo": "Com esta abertura, a subsidiária da Philip Morris International passa a contar com 25 lojas no País. O novo espaço apresenta uma organização mais intuitiva e disponibiliza serviços como assistência técnica, personalização e gravação de equipamentos, bem como um programa de recolha para reciclagem. A loja destina-se …",
+      "url": "https://www.briefing.pt/cetera/a-tabaqueira-inaugura-loja-em-lisboa-com-assinatura-artistica-de-mafalda-matos/",
+      "fonte": "Briefing",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-ugly-smash-burgers-abre-segundo-restaurante-em",
+      "titulo": "UGLY Smash Burgers abre segundo restaurante em Lisboa e anuncia-o com um carro esmagado à porta",
+      "resumo": "A ativação do UGLY Smash Burgers, feita com o Clube Recriativo, leva para a rua uma marca que faz da imperfeição e do humor a sua identidade. E os vizinhos também são chamados a esmagar.",
+      "url": "https://marketeer.sapo.pt/ugly-smash-burgers-abre-segundo-restaurante-em-lisboa-e-anuncia-o-com-um-carro-esmagado-a-porta/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-garantia-publica-ganha-peso-e-atinge-35",
+      "titulo": "Garantia Pública ganha peso e atinge 35% na Rede Maxfinance",
+      "resumo": "A utilização da Garantia Pública continua a crescer na Rede Maxfinance e já representa 35% das operações de crédito habitação realizadas nos primeiros nove meses de 2026, mais cinco pontos percentuais do que em 2025. Os dados reforçam a importância deste mecanismo no acesso dos jovens à compra de casa. Os resultados…",
+      "url": "https://www.infofranchising.pt/maxfinance-garantia-publica/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-yotel-porto-estreia-a-select-by-hilton",
+      "titulo": "YOTEL Porto estreia a “Select by Hilton” em Portugal passando a integrar rede Hilton",
+      "resumo": "Na sequência do acordo exclusivo entre as marcas YOTEL e Hilton, o YOTEL Porto passa a integrar a rede Hilton a partir de 24 de Novembro de 2026, tornando-se a primeira unidade hoteleira em Portugal a integrar a “Select by Hilton”. Esta parceria permite aos membros Hilton Honors usufruir dos benefícios do programa d…",
+      "url": "https://www.ambitur.pt/yotel-porto-estreia-a-select-by-hilton-em-portugal-passando-a-integrar-rede-hilton/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-buscamos-pasar-de-60-a-80-puntos",
+      "titulo": "“Buscamos pasar de 60 a 80 puntos físicos con cinco franquicias al año hacia 2030”",
+      "resumo": "Carlos Alfredo Plata Ángel, gerente de PPC, explicó que la planta en Bogotá tiene la capacidad para abastecer a cerca de 100 locales",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-carlos-alfredo-plata-angel-gerente-de-ppc-4534443",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-fondo-inmobiliario-visum-llegara-a-la-bolsa",
+      "titulo": "Fondo inmobiliario Visum llegará a la Bolsa de Colombia y podrá negociarse como una acción",
+      "resumo": "La migración de sus participaciones desde la rueda de renta fija se espera para el primer trimestre de 2027, una vez se completen los trámites operativos.",
+      "url": "https://www.valoraanalitik.com/fondo-visum-llegara-bolsa-de-colombia/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "fundos"
+      ],
+      "data": "2026-12-02"
+    },
     {
       "id": "2026-12-02-san-francisco-49ers-asi-es-la-millonaria",
       "titulo": "San Francisco 49ers: así es la millonaria nómina de la franquicia en la NFL",
@@ -5855,263 +6112,6 @@
         "franchising"
       ],
       "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-comestibles-ricos-que-tiene-marcas-como-todo",
-      "titulo": "Comestibles Ricos, que tiene marcas como Todo Rico, Tajamiel y Súper Ricas, cumple 65 años y prepara su expansión: esta es su nueva apuesta",
-      "resumo": "Comestibles Ricos celebra 65 años mientras ajusta su estrategia para crecer en Colombia y fortalecer sus exportaciones.",
-      "url": "https://www.valoraanalitik.com/comestibles-ricos-que-tiene-marcas-como-todo-rico-tajamiel-y-super-ricas-cumple-65-anos-y-prepara-su-expansion-esta-es-su-nueva-apuesta/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-brico-depot-ve-grande-potencial-em-portugal",
-      "titulo": "Brico Depôt vê “grande potencial” em Portugal e quer reforçar aposta no cliente profissional",
-      "resumo": "O cliente profissional tornou-se o principal motor de crescimento da Brico Depôt Ibéria no arranque do exercício fiscal de 2026/2027. Num semestre em que as vendas aumentaram 11%, para mais de 243 milhões de libras, o segmento PRO cresceu 46% e passou a representar quase um quarto do volume de negócios da insígnia n…",
-      "url": "https://www.distribuicaohoje.com/retalho/brico-depot-portugal/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-tecnologica-portuguesa-daredata-expande-operacoes-para-o",
-      "titulo": "Tecnológica portuguesa DareData expande operações para o Reino Unido e abre escritório em Londres",
-      "resumo": "A tecnológica portuguesa DareData abriu o seu primeiro escritório no Reino Unido, em Londres, numa altura em que a empresa está a reforçar a carteira de clientes britânicos.",
-      "url": "https://executivedigest.sapo.pt/tecnologica-portuguesa-daredata-expande-operacoes-para-o-reino-unido-e-abre-escritorio-em-londres/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao",
-        "escritorios"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-wells-abre-espaco-gigante-com-k-beauty",
-      "titulo": "Wells abre espaço gigante com k-beauty, head spa e mais de 400 marcas",
-      "resumo": "A Wells abriu uma nova loja no Oeiras Parque, num investimento superior a 1 milhão de euros. O espaço, inaugurado a 2 de outubro, ocupa 512 metros quadrados distribuídos por dois pisos e reúne as áreas de saúde, beleza, ótica e bem-estar.",
-      "url": "https://marketeer.sapo.pt/wells-abre-espaco-gigante-com-k-beauty-head-spa-e-mais-de-400-marcas/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-vila-gale-abre-primeiro-hotel-em-sao",
-      "titulo": "Vila Galé abre primeiro hotel em São Luís e reforça presença no Brasil",
-      "resumo": "A Vila Galé abriu a 1 de outubro o Vila Galé Collection Ópera São Luís, a primeira unidade do grupo português na capital do estado brasileiro do Maranhão. A inauguração oficial está marcada para 27 de outubro, data que coincide com a chegada do voo inaugural da TAP Air Portugal entre Lisboa e São Luís. […] O conteúd…",
-      "url": "https://www.ambitur.pt/vila-gale-abre-primeiro-hotel-em-sao-luis-e-reforca-presenca-no-brasil/",
-      "fonte": "Ambitur",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-08-ja-ha-data-para-a-abertura-de",
-      "titulo": "Já há data para a abertura de mais uma loja da Mercadona no distrito do Porto",
-      "resumo": "A Mercadona está imparável. Para 2026 a cadeia tinha definido o objetivo de abrir 12 espaços em Portugal e, ao que tudo indica, vai cumprir a meta. Após chegar a Vila Real, Moita, Esposende e outros concelhos, a retalhista prepara-se para abrir mais uma no distrito do Porto, mais precisamente, na Maia. O novo superm…",
-      "url": "https://www.nit.pt/comida/gourmet-e-vinhos/ja-ha-data-para-a-abertura-de-mais-uma-loja-da-mercadona-no-distrito-do-porto",
-      "fonte": "NiT",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-08"
-    },
-    {
-      "id": "2026-10-07-europastry-compra-alicomer-e-inicia-producao-local",
-      "titulo": "Europastry compra Alicomer e inicia produção local no Chile",
-      "resumo": "A Europastry adquiriu a chilena Alicomer, proprietária da marca Pan de Origen, numa operação que reforça a estratégia de crescimento do grupo na América Latina. A compra marca também o início da produção local da empresa no Chile. O conteúdo Europastry compra Alicomer e inicia produção local no Chile aparece primeir…",
-      "url": "https://grandeconsumo.com/europastry-compra-alicomer-producao-chile/",
-      "fonte": "Grande Consumo",
-      "pais": "Internacional",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-chatgpt-passa-a-permitir-experimentar-roupa-virtualmente",
-      "titulo": "ChatGPT passa a permitir experimentar roupa virtualmente antes da compra",
-      "resumo": "O ChatGPT ganhou uma nova funcionalidade de prova virtual de roupa e acessórios. O utilizador pode carregar uma fotografia própria e visualizar como determinadas peças poderão ficar antes de avançar para a compra. O conteúdo ChatGPT passa a permitir experimentar roupa virtualmente antes da compra aparece primeiro em…",
-      "url": "https://grandeconsumo.com/chatgpt-provador-virtual-roupa-compras/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-investimento-imobiliario-na-europa-cresce-4-ate",
-      "titulo": "Investimento imobiliário na Europa cresce 4% até setembro",
-      "resumo": "O investimento imobiliário na Europa deverá atingir 156 mil milhões de euros até setembro, mais 4% do que no mesmo período de 2025, segundo as estimativas preliminares do European Investment Nowcast Q3 2026 da Savills. O conteúdo Investimento imobiliário na Europa cresce 4% até setembro aparece primeiro em Grande Co…",
-      "url": "https://grandeconsumo.com/investimento-imobiliario-na-europa-cresce-4-ate-setembro/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-midas-reforca-presenca-no-algarve-com-nova",
-      "titulo": "Midas reforça presença no Algarve com nova oficina em Portimão",
-      "resumo": "A Midas reforçou a sua presença no Algarve com a abertura da nova Midas Portimão, que abriu ao público no passado dia 28 de setembro, no espaço JOM. Depois de Faro e Loulé – MAR Shopping, a nova oficina de Portimão é a terceira oficina da Midas no Algarve, reforçando a proximidade da marca aos […] O conteúdo Midas r…",
-      "url": "https://www.infofranchising.pt/midas-algarve-portimao/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-inpost-atinge-14-mil-pontos-de-entrega",
-      "titulo": "InPost atinge 14 mil pontos de entrega na Península Ibérica",
-      "resumo": "A InPost atingiu os 14.000 pontos de entrega fora de casa (Out of Home, OOH) na Península Ibérica, entre Lockers e Pontos Pack, um reforço de capacidade logística que chega com a Peak Season do comércio eletrónico já em curso. A empresa apresenta esta infraestrutura como uma das maiores redes desta natureza na região.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/inpost-2/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-mcdonald-s-preve-7-3-mil-milhoes",
-      "titulo": "McDonald’s prevê 7,3 mil milhões de euros para modernizar restaurantes",
-      "resumo": "A McDonald’s prevê disponibilizar cerca de 7,3 mil milhões de euros de apoio aos franchisados até 2036 para financiar melhorias nos restaurantes da sua rede global. O conteúdo McDonald’s prevê 7,3 mil milhões de euros para modernizar restaurantes aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/mcdonalds-preve-73-mil-milhoes-de-euros-para-modernizar-restaurantes/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "franchising"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-black-friday-e-natal-procura-por-perfis",
-      "titulo": "Black Friday e Natal: procura por perfis de logística cresce 150%",
-      "resumo": "A aproximação da Black Friday e do Natal deverá aumentar a procura por profissionais nas áreas do comércio e da logística, seguindo-se a consultoria e as indústrias extrativas. O conteúdo Black Friday e Natal: procura por perfis de logística cresce 150% aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/black-friday-e-natal-procura-por-perfis-de-logistica-cresce-150/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-07-volume-de-negocios-das-empresas-cresce-5",
-      "titulo": "Volume de negócios das empresas cresce 5,2% em 2025 com construção e imobiliário à cabeça",
-      "resumo": "Esta evolução foi suportada pelo mercado interno, que cresceu 7,1%, com quase todos os setores a apresentarem uma melhoria em relação ao ano anterior.",
-      "url": "https://jornaleconomico.sapo.pt/noticias/volume-de-negocios-das-empresas-cresce-52-em-2025-com-construcao-e-imobiliario-a-cabeca/",
-      "fonte": "Jornal Económico",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-07"
-    },
-    {
-      "id": "2026-10-06-black-friday-faz-crescer-150-a-procura",
-      "titulo": "Black Friday faz crescer 150% a procura por perfis de logística",
-      "resumo": "A campanha de Black Friday e Natal de 2026 deverá voltar a concentrar a contratação nas áreas do comércio e da logística , antecipa a Eurofirms, depois de a procura por operários de montagem e de armazém ter crescido 150% em novembro de 2025 face a outubro.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/black-friday/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-o-que-acontece-a-origem-portuguesa-quando",
-      "titulo": "O que acontece à origem portuguesa quando ganha escala ibérica?",
-      "resumo": "A expansão ibérica da Mercadona cria oportunidades para fornecedores portugueses, mas exige qualidade, regularidade, inovação e capacidade produtiva. Em 2025, a empresa afirma ter comprado 1.500 milhões de euros a produtores nacionais e investido 140 milhões em Portugal. A escala pode ampliar mercados sem apagar a o…",
-      "url": "https://grandeconsumo.com/mercadona-fornecedores-portugueses-escala-iberica/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-homecenter-sodimac-colombia-adquiere-participacion-mayoritaria-en",
-      "titulo": "Homecenter Sodimac Colombia adquiere participación mayoritaria en Sumatec",
-      "resumo": "Sumatec operará con su marca mientras trabaja con Homecenter Sodimac Colombia por el desarrollo del negocio",
-      "url": "https://www.larepublica.co/empresas/homecenter-sodimac-colombia-adquiere-participacion-mayoritaria-en-sumatec-4497634",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-de-la-espriella-promete-hoja-de-ruta",
-      "titulo": "De La Espriella promete hoja de ruta de megaobras, inversión y empleo para Colombia en Plan de Desarrollo",
-      "resumo": "Planeación Nacional ha identificado hasta ahora un portafolio de 334 grandes proyectos, cuyo valor asciende a $535,1 billones.",
-      "url": "https://www.valoraanalitik.com/de-la-espriella-promete-hoja-de-ruta-de-megaobras-inversion-y-empleo-para-colombia-en-plan-de-desarrollo/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-um-em-cada-tres-consumidores-esta-financeiramente",
-      "titulo": "Um em cada três consumidores está financeiramente pior, revela estudo global",
-      "resumo": "Mais de um terço dos consumidores inquiridos pela NIQ (34%) afirma estar numa situação financeira pior do que há um ano, enquanto 30% refere uma melhoria. Os resultados do Consumer Outlook: Guide to 2027 , divulgado a 30 de setembro, mostram um consumo dividido entre a necessidade de poupar e a disponibilidade para …",
-      "url": "https://www.distribuicaohoje.com/retalho/consumidores-estudo-2/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-retalhistas-britanicos-discutiram-fusao-que-criaria-grupo",
-      "titulo": "Retalhistas britânicos discutiram fusão que criaria grupo com quase 25% do mercado",
-      "resumo": "A Sainsbury’s e a Morrisons, dois retalhistas de peso no Reino Unido, mantiveram conversações exploratórias sobre uma possível fusão, mas os contactos terminaram sem acordo e não estão atualmente ativos, segundo a Sky News . As duas cadeias britânicas e a Clayton, Dubilier & Rice (CD&R), proprietária da Morrisons, r…",
-      "url": "https://www.distribuicaohoje.com/retalho/retalhistas-britanico-fusao/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Internacional",
-      "temas": [
-        "ma-operadores"
-      ],
-      "data": "2026-10-06"
-    },
-    {
-      "id": "2026-10-06-bic-corta-referencias-pouco-rentaveis-e-trava",
-      "titulo": "BIC corta referências pouco rentáveis e trava aquisições para reforçar rentabilidade",
-      "resumo": "A BIC apresentou um novo plano estratégico até 2030 que prevê simplificar o portefólio, concentrar investimento nas categorias mais rentáveis e praticamente congelar aquisições. O grupo pretende alcançar uma margem EBIT ajustada superior a 15,5% e gerar mais de 250 milhões de euros de fluxo de caixa livre em 2030. O…",
-      "url": "https://grandeconsumo.com/bic-corta-referencias-trava-aquisicoes-estrategia-2030/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores",
-        "aquisicoes"
-      ],
-      "data": "2026-10-06"
     }
   ]
 }
