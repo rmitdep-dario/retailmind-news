@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-04T14:28:52.418Z",
+  "updatedAt": "2026-12-05T15:19:25.982Z",
   "articles": [
+    {
+      "id": "2026-12-05-nova-loja-da-rua-das-janelas-verdes",
+      "titulo": "Nova loja da Rua das Janelas Verdes é uma floresta dourada com joalharia e decoração",
+      "resumo": "Quem entra, não deixa de reparar na floresta dourada que está pintada nas paredes da loja. A obra foi criada pelo artista brasileiro João Incerti e revela, desde logo, o que os visitantes podem esperar da nova loja da HLC, em Lisboa. Animais adornados com joias, tapetes com padrão de zebra e poltronas de tecidos […]…",
+      "url": "https://www.nit.pt/compras/lojas-e-marcas/uma-floresta-pintada-em-17-dias-da-vida-a-esta-nova-loja-em-lisboa",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-05"
+    },
+    {
+      "id": "2026-12-04-erse-recomenda-investimento-maximo-de-296-milhoes",
+      "titulo": "ERSE recomenda investimento máximo de 296 milhões em redes de gás até 2031",
+      "resumo": "A ERSE – Entidade Reguladora dos Serviços Energéticos recomenda, num parecer divulgado esta sexta-feira, um investimento máximo de 296 milhões de euros nas redes de distribuição de gás entre 2027 e 2031. O regulador deu conta do seu parecer às propostas de Planos de Desenvolvimento e Investimento nas Redes de Distri…",
+      "url": "https://eco.sapo.pt/2026/12/04/erse-recomenda-investimento-maximo-de-296-milhoes-em-redes-de-gas-ate-2031/",
+      "fonte": "ECO",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-grupo-trinity-expande-su-operacion-a-estados",
+      "titulo": "Grupo Trinity expande su operación a Estados Unidos y abre el club más grande de pádel y pickleball en Texas",
+      "resumo": "Con su llegada a EE. UU. el conglomerado colombiano suma un nuevo mercado a su portafolio que ya abarca España, Canadá y Costa Rica.",
+      "url": "https://www.valoraanalitik.com/grupo-trinity-estados-unidos-padel-texas/",
+      "fonte": "Valora Analitik",
+      "pais": "Espanha",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-04"
+    },
     {
       "id": "2026-12-04-hershey-aposta-nos-snacks-proteicos-com-aquisicao",
       "titulo": "Hershey aposta nos snacks proteicos com aquisição de 2,8 mil milhões de dólares",
@@ -6077,42 +6114,6 @@
       "pais": "Portugal",
       "temas": [
         "resultados"
-      ],
-      "data": "2026-10-09"
-    },
-    {
-      "id": "2026-10-09-pedro-moura-o-novo-diretor-nacional-da",
-      "titulo": "Pedro Moura � o novo diretor nacional da PSP",
-      "resumo": "At� agora coordenador-geral da Unidade de Coordena��o de Fronteiras e Estrangeiros do Sistema de Seguran�a Interna, Pedro Moura substitui Lu�s Carrilho, que estava no cargo desde maio de 2024.",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/pedro-moura-e-o-novo-diretor-nacional-da-psp",
-      "fonte": "Jornal de Negócios",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-09"
-    },
-    {
-      "id": "2026-10-09-cadena-hotelera-colombiana-oxohotel-inicia-expansion-en",
-      "titulo": "Cadena hotelera colombiana OxoHotel inicia expansión en Perú y abrirá Hilton Garden Inn en Pereira",
-      "resumo": "La compañía operará dos hoteles que suman 339 habitaciones. En su primera etapa, las propiedades proyectan 140 empleos directos entre Colombia y Perú.",
-      "url": "https://www.valoraanalitik.com/cadena-hotelera-colombiana-oxohotel-inicia-expansion-en-peru-y-abrira-hilton-garden-inn-en-pereira/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-09"
-    },
-    {
-      "id": "2026-10-09-primicia-bbva-colombia-relanza-oferta-para-clientes",
-      "titulo": "Primicia | BBVA Colombia relanza oferta para clientes premium y ultra premium; abrirá nuevas oficinas especializadas",
-      "resumo": "La oferta contempla clientes que comienzan a construir patrimonio hasta grandes familias empresarias, con foco en necesidades de clientes locales.",
-      "url": "https://www.valoraanalitik.com/bbva-colombia-oferta-clientes-premium/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "escritorios"
       ],
       "data": "2026-10-09"
     }
