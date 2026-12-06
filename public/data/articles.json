@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-05T15:19:25.982Z",
+  "updatedAt": "2026-12-06T15:22:56.429Z",
   "articles": [
+    {
+      "id": "2026-12-05-primicia-la-mejor-pizzeria-de-colombia-incursiona",
+      "titulo": "Primicia | La mejor pizzería de Colombia incursiona en el negocio de la cerveza artesanal: prepara nuevas tiendas",
+      "resumo": "Pizzardi lanzará dos referencias de cerveza y proyecta abrir dos sedes físicas en 2027. Espera aumentar en 70 % sus ventas este año.",
+      "url": "https://www.valoraanalitik.com/mejor-pizzeria-colombia-cerveza-pizzardi/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-05"
+    },
     {
       "id": "2026-12-05-nova-loja-da-rua-das-janelas-verdes",
       "titulo": "Nova loja da Rua das Janelas Verdes é uma floresta dourada com joalharia e decoração",
@@ -6104,18 +6116,6 @@
         "marca-expansao"
       ],
       "data": "2026-10-10"
-    },
-    {
-      "id": "2026-10-09-retalhistas-lucram-mais-com-promocoes-dirigidas-a",
-      "titulo": "Retalhistas lucram mais com promoções dirigidas a consumidores menos sensíveis ao orçamento, diz estudo",
-      "resumo": "As promoções associadas a um valor mínimo de compra tendem a gerar maior lucro junto dos consumidores menos sensíveis ao planeamento de gastos, que são também os mais propensos a receber códigos de desconto personalizados dos retalhistas, conclui um estudo liderado pela Durham University Business School.",
-      "url": "https://www.distribuicaohoje.com/retalho/promocoes-com-compra-minima/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-09"
     }
   ]
 }
