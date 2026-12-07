@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-06T15:22:56.429Z",
+  "updatedAt": "2026-12-07T18:43:45.248Z",
   "articles": [
+    {
+      "id": "2026-12-07-thinkpay-quer-simplificar-a-complexidade-dos-pagamentos",
+      "titulo": "Thinkpay quer simplificar a complexidade dos pagamentos nas empresas",
+      "resumo": "Os pagamentos deixaram de ser uma simples operação financeira para se tornarem uma componente estratégica da experiência do cliente e da competitividade das empresas. A Thinkpay reúne numa única plataforma todos os processos de pagamento e cobrança. Falámos com Paulo Vila Luz, cofundador e co-CEO, sobre a transforma…",
+      "url": "https://www.distribuicaohoje.com/pagamentos/thinkpay-pagamentos/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-revolut-transfere-9-milhoes-de-clientes-para",
+      "titulo": "Revolut transfere 9 milhões de clientes para banco francês",
+      "resumo": "Operação decorreu em seis horas, sem interrupção dos serviços, e prepara a expansão da estrutura bancária do grupo a outros mercados europeus O conteúdo Revolut transfere 9 milhões de clientes para banco francês aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/revolut-transfere-9-milhoes-de-clientes-para-banco-frances/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-makro-portugal-reforca-gestao-da-oferta-com",
+      "titulo": "Makro Portugal reforça gestão da oferta com duas nomeações",
+      "resumo": "A Makro Portugal reforça a gestão da oferta com a nomeação de Ricardo Dias Ferreira e Salvador Mathias para os cargos de head of Offer. O conteúdo Makro Portugal reforça gestão da oferta com duas nomeações aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/makro-portugal-reforca-gestao-da-oferta-com-duas-nomeacoes/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "ceo-direcao"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-industria-eletrodigital-gera-30-mil-milhoes-de",
+      "titulo": "Indústria eletrodigital gera 30 mil milhões de euros em Portugal, mas mantém défice comercial elevado",
+      "resumo": "A indústria eletrodigital portuguesa gera mais de 30 mil milhões de euros em volume de negócios, mas apresenta um défice comercial superior a 5.600 milhões. A AGEFE propõe 12 medidas para reforçar a competitividade do sector. O conteúdo Indústria eletrodigital gera 30 mil milhões de euros em Portugal, mas mantém déf…",
+      "url": "https://grandeconsumo.com/industria-eletrodigital-portugal-estudo-ey-agefe/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-lidl-chega-a-cabeceiras-de-basto-com",
+      "titulo": "Lidl chega a Cabeceiras de Basto com investimento de 5 milhões de euros",
+      "resumo": "O Lidl Portugal abriu a sua primeira loja em Cabeceiras de Basto, que representa um investimento superior a 5 milhões de euros. A nova unidade, situada na Avenida Rei Dom Manuel I, à entrada da vila, reforça a presença da insígnia no distrito de Braga. O conteúdo Lidl chega a Cabeceiras de Basto com investimento de …",
+      "url": "https://grandeconsumo.com/lidl-chega-a-cabeceiras-de-basto-com-investimento-de-5-milhoes-de-euros/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao",
+        "investidores"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-canelas-park-disponibiliza-16-260-m-de",
+      "titulo": "Canelas Park disponibiliza 16.260 m² de área logística em Gaia",
+      "resumo": "Empreendimento gerido pela Logicor é apresentado como o único espaço logístico Grade A pronto a ocupar na região Norte O conteúdo Canelas Park disponibiliza 16.260 m² de área logística em Gaia aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/canelas-park-disponibiliza-16-260-m%c2%b2-de-area-logistica-em-gaia/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-cafe-oma-inicia-una-nueva-etapa-con",
+      "titulo": "Café Oma inicia una nueva etapa con inversionistas y cambios para fortalecer su operación",
+      "resumo": "La cadena busca fortalecer su negocio en Colombia, mejorar la calidad de sus productos y recuperar competitividad tras su proceso de reorganización empresarial",
+      "url": "https://www.larepublica.co/empresas/cafe-oma-inicia-una-nueva-etapa-con-inversionistas-y-cambios-en-su-operacion-4542421",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-mercado-libre-abrio-una-nueva-sede-en",
+      "titulo": "Mercado Libre abrió una nueva sede en Medellín junto al vicepresidente Restrepo",
+      "resumo": "El comercio electrónico invirtió US$600 millones para su expansión, una cifra que supera US$470 millones registrados en 2025",
+      "url": "https://www.larepublica.co/empresas/mercado-libre-realizo-la-apertura-de-su-nueva-sede-en-medellin-de-la-mano-del-vicepresidente-4542303",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-grandes-superficies-apuestan-por-la-venta-de",
+      "titulo": "Grandes superficies apuestan por la venta de hasta 21 tipos de anchetas en diciembre",
+      "resumo": "En supermercados como Makro, esperan vender cerca de 300.000 anchetas durante la temporada; en el Grupo Éxito, la cifra asciende a 670.000 creciendo 30%",
+      "url": "https://www.larepublica.co/empresas/grandes-superficies-apuestan-por-la-venta-de-hasta-21-tipos-de-anchetas-en-diciembre-4541569",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-confianza-sectorial-en-colombia-repunta-en-noviembre",
+      "titulo": "Confianza sectorial en Colombia repunta en noviembre gracias a la expansión del comercio",
+      "resumo": "Se identificaron mayores oportunidades de negocio y expansión en el transporte terrestre de carga, el comercio y el sector automotor.",
+      "url": "https://www.valoraanalitik.com/confianza-sectorial-en-colombia-repunta-en-noviembre-gracias-a-la-expansion-del-comercio/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-07"
+    },
     {
       "id": "2026-12-05-primicia-la-mejor-pizzeria-de-colombia-incursiona",
       "titulo": "Primicia | La mejor pizzería de Colombia incursiona en el negocio de la cerveza artesanal: prepara nuevas tiendas",
@@ -5994,128 +6116,6 @@
         "ceo-direcao"
       ],
       "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-boa-hotels-prepara-resort-de-luxo-no",
-      "titulo": "Boa Hotels prepara resort de luxo no Douro e abertura na Grécia",
-      "resumo": "Kura é o nome do resort destinado ao segmento alto que o grupo hoteleiro Boa Hotels prepara para 2029 no Douro. A empresa prevê também a abertura da primeira unidade fora de portas, o boutique hotel Oscuro, em Paros, na Grécia, em 2028. Este será o segundo projeto da empresa em Portugal, depois do Village […]",
-      "url": "https://eco.sapo.pt/2026/10/12/boa-hotels-prepara-resort-de-luxo-no-douro-e-abertura-na-grecia/",
-      "fonte": "ECO",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-flying-tiger-oferece-sacos-surpresa-aos-primeiros",
-      "titulo": "Flying Tiger oferece sacos-surpresa aos primeiros 100 clientes que gastem 10 euros na nova loja que está prestes a abrir",
-      "resumo": "A loja da marca dinamarquesa reabre a 13 de outubro, após obras de remodelação. Os primeiros 100 clientes que gastem pelo menos 10 euros recebem um saco-surpresa gratuito.",
-      "url": "https://marketeer.sapo.pt/flying-tiger-oferece-sacos-surpresa-aos-primeiros-100-clientes-que-gastem-10-euros-na-nova-loja-que-esta-prestes-a-abrir/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-grupo-ds-acelera-expansao-nacional-com-novas",
-      "titulo": "Grupo DS acelera expansão nacional com novas lojas e reforço de um modelo integrado",
-      "resumo": "O Grupo DS está a reforçar a sua presença de norte a sul do país com um conjunto de novas aberturas e mudanças de instalações que traduzem a estratégia de crescimento e expansão da rede. Durante o mês de setembro, o Grupo reforça a sua presença em diferentes territórios, com novas unidades das áreas de […] O conteúd…",
-      "url": "https://www.infofranchising.pt/grupo-ds-novas-lojas/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-india-s-office-hubs-turn-into-retail",
-      "titulo": "India’s office hubs turn into retail hotspots as developers tap captive shoppers",
-      "resumo": "Office clusters in cities like Gurugram and Mumbai are increasingly becoming retail hubs that serve employees. Retail spaces within office developments have surged significantly, catering to rising consumer demand for lifestyle services. Developers are adapting to this shift by integrating retail areas into office s…",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-office-hubs-turn-into-retail-hotspots-as-developers-tap-captive-shoppers/134888271",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "promotores"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-top-shelf-with-forever-new-20-years",
-      "titulo": "Top Shelf with Forever New: 20 years of fashion, scale and staying relevant",
-      "resumo": "As the Australian-born fashion brand turns 20, founder and CEO Dipendra Goenka and Managing Director Carolyn Mackenzie sit down for the latest edition of ETRetail signature digital cover story - Top Shelf - and decode how Forever New plans to double its global business in the next three to five years, while protecti…",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/top-shelf-with-forever-new-20-years-of-fashion-scale-and-staying-relevant/134885595",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-11-pinterest-abre-a-porta-as-marcas-para",
-      "titulo": "Pinterest abre a porta às marcas para promover conteúdos de criadores sem parcerias prévias",
-      "resumo": "As marcas passam a poder patrocinar Pins elegíveis de criadores no Pinterest, mesmo sem uma colaboração formal previamente estabelecida. A novidade alarga as oportunidades de monetização para os criadores.",
-      "url": "https://marketeer.sapo.pt/pinterest-abre-a-porta-as-marcas-para-promover-conteudos-de-criadores-sem-parcerias-previas/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-11"
-    },
-    {
-      "id": "2026-10-11-weekly-funding-recap-reliance-consumer-dailyobjects-lead",
-      "titulo": "Weekly funding recap: Reliance Consumer, DailyObjects lead investment activity",
-      "resumo": "This week’s funding activity extended beyond startup fundraising to include investments in manufacturing capacity and business expansion. The combined disclosed investment and fundraising amount stood at approximately Rs 1,343 crore.",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/weekly-funding-recap-reliance-consumer-dailyobjects-lead-investment-activity/134866690",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "marca-expansao",
-        "investidores"
-      ],
-      "data": "2026-10-11"
-    },
-    {
-      "id": "2026-10-10-connaught-place-shuts-ahead-of-cjp-protest",
-      "titulo": "Connaught Place shuts ahead of CJP protest, traders brace for Rs 2,000 crore hit",
-      "resumo": "Connaught Place market is set to be shut on Saturday in anticipation of a planned protest. The New Delhi Traders Association fears significant losses, estimating nearly Rs 2,000 crore. While acknowledging the right to protest, concerns about public safety and business disruption have been raised. Delhi Police has de…",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/connaught-place-shuts-ahead-of-cjp-protest-traders-brace-for-rs-2000-crore-hit/134846886",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "loja-encerrada"
-      ],
-      "data": "2026-10-10"
-    },
-    {
-      "id": "2026-10-10-grupo-smile-aterriza-en-cartagena-con-verano",
-      "titulo": "Grupo Smile aterriza en Cartagena con Verano y le apunta a llegar a 10 restaurantes",
-      "resumo": "María Camila de Francisco, gerente del Grupo Smile, habló de las próximas aperturas y de lo que representa su nueva apertura fuera de Bogotá con Verano",
-      "url": "https://www.larepublica.co/empresas/entrevista-con-maria-camila-de-francisco-gerente-de-grupo-smile-4500068",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "marca-internacional-pt"
-      ],
-      "data": "2026-10-10"
-    },
-    {
-      "id": "2026-10-10-la-falta-de-locales-comerciales-podria-frenar",
-      "titulo": "La falta de locales comerciales podría frenar la expansión de Juan Valdez en España",
-      "resumo": "La disponibilidad de locales comerciales continúa en mínimos históricos, situándose en torno a 1% en Madrid y 2% en Barcelona",
-      "url": "https://www.larepublica.co/empresas/la-falta-de-locales-comerciales-frena-la-expansion-de-juan-valdez-en-espana-4500764",
-      "fonte": "La República",
-      "pais": "Espanha",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-10"
     }
   ]
 }
