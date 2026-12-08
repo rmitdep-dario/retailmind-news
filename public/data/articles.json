@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-07T18:43:45.248Z",
+  "updatedAt": "2026-12-08T17:49:54.999Z",
   "articles": [
+    {
+      "id": "2026-12-08-braza-investe-950-mil-euros-em-dois",
+      "titulo": "Braza investe 950 mil euros em dois restaurantes e entra na Margem Sul com uma loja de 50 m²",
+      "resumo": "A rede de churrasco brasileiro do Braza, que abriu o primeiro espaço na Maia há cinco anos, chega a Almada e ao Parque Nascente. Luiz Felipe Costa, sócio-fundador e CEO, explica a escolha das duas regiões.",
+      "url": "https://marketeer.sapo.pt/braza-investe-950-mil-euros-em-dois-restaurantes-e-entra-na-margem-sul-com-uma-loja-de-apenas-50-m%c2%b2/",
+      "fonte": "Marketeer",
+      "pais": "Brasil",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-depois-de-campo-de-ourique-e-restelo",
+      "titulo": "Depois de Campo de Ourique e Restelo, Torres Novas abre a terceira loja em Lisboa",
+      "resumo": "A marca de têxteis-lar escolheu a Avenida da Igreja para um espaço de dois andares que repete a identidade azul-escura de Campo de Ourique. Inês Vaz-Pinto, sócia e diretora criativa da Torres Novas, fala num “passo natural”.",
+      "url": "https://marketeer.sapo.pt/torres-novas-abre-a-terceira-loja-em-lisboa-menos-de-um-ano-depois-de-estrear-o-primeiro-espaco-proprio/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-s-p-global-raises-india-s-fy28",
+      "titulo": "S&P Global raises India's FY28 growth forecast to 7.2% from 7 pc",
+      "resumo": "S&P Global Ratings has raised India's economic growth forecast for FY28 (2028-29) by 20 basis points to 7.2 per cent, from 7 per cent earlier, projecting the country to maintain strong growth over the medium term.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/sp-global-raises-indias-fy28-growth-forecast-to-7-2-from-7-pc/136547335",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-la-sae-advirtio-que-no-ha-autorizado",
+      "titulo": "La SAE advirtió que no ha autorizado la expansión ni la apertura de tiendas de Lili Pink",
+      "resumo": "Cualquier plan de expansión de la cadena de ropa interior y belleza debe pasar antes por la evaluación de la entidad, que administra sus activos bajo medida cautelar",
+      "url": "https://www.larepublica.co/empresas/la-sae-advirtio-que-no-ha-autorizado-la-expansion-ni-la-apertura-de-tiendas-de-lili-pink-4542707",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-cafe-oma-tendra-nuevos-inversionistas-planea-estrategia",
+      "titulo": "Café Oma tendrá nuevos inversionistas; planea estrategia para recuperar su negocio en Colombia",
+      "resumo": "Restcafé, operadora de la marca, busca fortalecer su operación tras acuerdo con acreedores. Esta nueva etapa estará liderada por Rodrigo Tercero Gómez.",
+      "url": "https://www.valoraanalitik.com/cafe-oma-nuevos-inversionistas/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-07"
+    },
     {
       "id": "2026-12-07-thinkpay-quer-simplificar-a-complexidade-dos-pagamentos",
       "titulo": "Thinkpay quer simplificar a complexidade dos pagamentos nas empresas",
@@ -6054,66 +6115,6 @@
       "pais": "Portugal",
       "temas": [
         "marca-expansao"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-coca-cola-volta-a-tentar-vender-a",
-      "titulo": "Coca-Cola volta a tentar vender a Costa Coffee",
-      "resumo": "A Coca-Cola está a tentar vender a Costa Coffee, a cadeia britânica de cafetarias que adquiriu em 2018 por 5,1 mil milhões de dólares (cerca de 4,5 mil milhões de euros), avança a Semafor , publicação norte-americana de informação económica e política, que cita fontes próximas do processo.",
-      "url": "https://www.distribuicaohoje.com/retalho/costa-coffee/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-logistica-emprega-mais-de-246-mil-profissionais",
-      "titulo": "Logística emprega mais de 246 mil profissionais e representa 4,6% do emprego em Portugal",
-      "resumo": "O setor logístico em Portugal emprega 246,5 mil profissionais, o equivalente a 4,6% do emprego total nacional, segundo uma análise da Randstad Research. Numa década, a capacidade laboral das empresas de transportes e armazenagem cresceu 60,9%, de 150,9 mil para 242,8 mil pessoas ao serviço.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/setor-logistico/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-bce-prepara-piloto-do-euro-digital-em",
-      "titulo": "BCE prepara piloto do euro digital em 2027 e aponta para possível emissão em 2029",
-      "resumo": "O Banco Central Europeu (BCE) pretende estar preparado para uma potencial primeira emissão do euro digital em 2029, caso o processo legislativo esteja concluído até ao final de 2026. A indicação foi deixada por Piero Cipollone, membro da Comissão Executiva do BCE, num discurso sobre o papel dos bancos centrais na er…",
-      "url": "https://www.distribuicaohoje.com/pagamentos/euro-digital-bce/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-primark-estreia-repair-workshops-em-portugal",
-      "titulo": "Primark estreia Repair Workshops em Portugal",
-      "resumo": "A Primark vai realizar, pela primeira vez em Portugal, os seus Repair Workshops, com o objetivo de ajudar os clientes a aprender técnicas práticas de costura para reparar, personalizar e renovar as suas roupas. O conteúdo Primark estreia Repair Workshops em Portugal aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/primark-estreia-repair-workshops-em-portugal/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-12"
-    },
-    {
-      "id": "2026-10-12-jose-maria-bettencourt-assume-direcao-de-enologia",
-      "titulo": "José Maria Bettencourt assume direção de enologia da José Maria da Fonseca",
-      "resumo": "José Maria Bettencourt é o novo diretor de enologia da José Maria da Fonseca, sucedendo a Paulo Hortas, que se reforma após quatro décadas na empresa. O conteúdo José Maria Bettencourt assume direção de enologia da José Maria da Fonseca aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/jose-maria-bettencourt-assume-direcao-de-enologia-da-jose-maria-da-fonseca/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
       ],
       "data": "2026-10-12"
     }
