@@ -1,6 +1,209 @@
 {
-  "updatedAt": "2026-12-09T20:10:12.541Z",
+  "updatedAt": "2026-12-10T22:06:58.880Z",
   "articles": [
+    {
+      "id": "2026-12-10-rede-amanhecer-atinge-as-800-lojas-com",
+      "titulo": "Rede Amanhecer atinge as 800 lojas com abertura em Lousada",
+      "resumo": "A rede Amanhecer atingiu a marca das 800 lojas em funcionamento em Portugal, com a inauguração do supermercado O Preguiça, no concelho de Lousada, no ano em que a insígnia de proximidade criada pelo Recheio celebra 15 anos.",
+      "url": "https://www.distribuicaohoje.com/retalho/rede-amanhecer/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-darty-abre-na-expo-a-primeira-de",
+      "titulo": "DARTY abre na Expo a primeira de 11 lojas do acordo com a Staples",
+      "resumo": "A DARTY abre a 15 de dezembro uma loja na zona da Expo, em Lisboa, no antigo espaço Staples da Avenida Marechal Gomes da Costa. É a primeira de 11 aberturas previstas no âmbito do acordo celebrado com a Staples e marca o arranque de um novo ciclo de expansão da insígnia em Portugal.",
+      "url": "https://www.distribuicaohoje.com/retalho/darty/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-retalho-em-expansao-mercadona-lidl-e-pingo",
+      "titulo": "Retalho em expansão: Mercadona, Lidl e Pingo Doce dão continuidade aos planos de crescimento",
+      "resumo": "O retalho continua a expandir-se em Portugal, com várias insígnias a reforçarem a sua presença física em plena época de compras natalícias. Entre novas aberturas, reaberturas e remodelações, operadores de diferentes segmentos, desde o alimentar à moda, passando pela decoração, relojoaria e restauração, dão continuid…",
+      "url": "https://www.distribuicaohoje.com/retalho/retalho-em-expansao-63/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-pepco-fecha-exercicio-com-253-novas-lojas",
+      "titulo": "Pepco fecha exercício com 253 novas lojas e EBITDA de 973 milhões",
+      "resumo": "O Pepco Group pretende duplicar a sua presença na Europa Ocidental nos próximos quatro anos, depois de a região se ter afirmado como um motor de crescimento do negócio. O objetivo acompanha os resultados preliminares do exercício terminado em 30 de setembro de 2026, no qual a receita aumentou 8,9%, para 4.558 milhõe…",
+      "url": "https://www.distribuicaohoje.com/retalho/pepco-fecha-exercicio-com-253-novas-lojas-e-ebitda-de-973-milhoes/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao",
+        "resultados"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-pret-a-manger-chega-ao-porto",
+      "titulo": "Pret A Manger chega ao Porto",
+      "resumo": "A Pret A Manger continua a sua expansão em Portugal com a abertura da sua segunda unidade no país, desta vez na cidade do Porto. O conteúdo Pret A Manger chega ao Porto aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/pret-a-manger-chega-ao-porto/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-europastry-investe-10-milhoes-de-euros-no",
+      "titulo": "Europastry investe 10 milhões de euros no reforço da produção nos Estados Unidos",
+      "resumo": "A Europastry investe 10 milhões de euros na ampliação da capacidade produtiva da sua fábrica de Ronkonkoma, reforçando a aposta nos Estados Unidos após a aquisição da Highland Baking Company. O conteúdo Europastry investe 10 milhões de euros no reforço da produção nos Estados Unidos aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/europastry-investimento-10-milhoes-producao-estados-unidos/",
+      "fonte": "Grande Consumo",
+      "pais": "Internacional",
+      "temas": [
+        "investidores",
+        "aquisicoes"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-auchan-investe-500-mil-euros-em-novo",
+      "titulo": "Auchan investe 500 mil euros em novo supermercado em Mogadouro",
+      "resumo": "A Auchan Retail Portugal inaugura, no dia 11 de dezembro, um novo supermercado em Mogadouro. Com uma área de venda de 654 metros quadrados, a nova loja, que representa um investimento de 500 mil euros, será explorada em regime de franquia. O conteúdo Auchan investe 500 mil euros em novo supermercado em Mogadouro apa…",
+      "url": "https://grandeconsumo.com/auchan-investe-500-mil-euros-em-novo-supermercado-em-mogadouro/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "franchising",
+        "compra-venda-ativo",
+        "investidores"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-pepco-aumenta-lucros-em-64-e-quer",
+      "titulo": "Pepco aumenta lucros em 64% e quer duplicar presença na Europa Ocidental em quatro anos",
+      "resumo": "A Pepco aumentou o resultado líquido subjacente em 64,2%, para 381 milhões de euros, e pretende duplicar a sua presença na Europa Ocidental nos próximos quatro anos. Em Portugal, a cadeia atingiu as 31 lojas. O conteúdo Pepco aumenta lucros em 64% e quer duplicar presença na Europa Ocidental em quatro anos aparece p…",
+      "url": "https://grandeconsumo.com/pepco-resultados-2026-lucros-expansao/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-tiktok-shop-abre-mercado-europeu-as-marcas",
+      "titulo": "TikTok Shop abre mercado europeu às marcas e aos vendedores portugueses",
+      "resumo": "Com mais de 4,5 milhões de utilizadores em Portugal, o TikTok reforça a sua aposta no comércio social, permitindo aos vendedores nacionais comercializarem produtos diretamente na aplicação e chegarem a outros mercados europeus. Wells, Mimopop e ÈME Beauty estão entre as primeiras marcas aderentes. O conteúdo TikTok …",
+      "url": "https://grandeconsumo.com/tiktok-shop-portugal-vendedores-marcas-mercado-europeu/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-zu-abre-na-aroeira-a-sua-maior",
+      "titulo": "ZU abre na Aroeira a sua maior loja em Portugal",
+      "resumo": "A ZU inaugura hoje uma nova loja no Retail Park da Aroeira, em Almada, que passa a ser a maior da marca em Portugal. O conteúdo ZU abre na Aroeira a sua maior loja em Portugal aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/zu-abre-na-aroeira-a-sua-maior-loja-em-portugal/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "retail-parks"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-black-friday-mobilizou-mais-de-187-milhoes",
+      "titulo": "Black Friday mobilizou mais de 187 milhões de euros em investimento publicitário em Portugal",
+      "resumo": "O investimento publicitário associado à Black Friday atingiu os 187,2 milhões de euros em Portugal, entre 1 e 29 de novembro de 2026, segundo uma análise da MediaMonitor. O conteúdo Black Friday mobilizou mais de 187 milhões de euros em investimento publicitário em Portugal aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/black-friday-mobilizou-mais-de-187-milhoes-de-euros-em-investimento-publicitario-em-portugal/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-pret-a-manger-abre-no-porto-a",
+      "titulo": "Pret A Manger abre no Porto a primeira loja de rua em Portugal, a poucos passos da Câmara Municipal",
+      "resumo": "A cadeia britânica de restauração deixa o centro comercial da estreia em Lisboa por uma rua do centro histórico do Porto, e diz ter desenhado o espaço a pensar no património da zona.",
+      "url": "https://marketeer.sapo.pt/pret-a-manger-abre-no-porto-a-primeira-loja-de-rua-em-portugal-a-poucos-passos-da-camara-municipal/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-auchan-abre-cinco-academias-a-clientes-e",
+      "titulo": "Auchan abre cinco academias a clientes e parceiros e deixa 270 refeições de Natal para instituições locais",
+      "resumo": "Cinco espaços Auchan Live receberam, em simultâneo, voluntários e sete chefs no Dia Internacional do Voluntário. Rita Cruz, diretora de sustentabilidade da Auchan Retail Portugal, explica a aposta da marca na proximidade às comunidades.",
+      "url": "https://marketeer.sapo.pt/auchan-abre-cinco-academias-a-clientes-e-parceiros-e-deixa-270-refeicoes-de-natal-para-instituicoes-locais/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-grupo-ds-inaugura-nova-loja-em-braga",
+      "titulo": "Grupo DS inaugura nova loja em Braga com três marcas no mesmo espaço",
+      "resumo": "O Grupo DS inaugura um novo espaço em Braga, que reúne três das suas marcas: a DS INTERMEDIÁRIOS DE CRÉDITO, a DS IMOBILIÁRIA e a DS SEGUROS. A nova loja, localizada na Rua José Afonso Machado, n.º 34, reforça a presença do Grupo na região e aposta num modelo de atendimento integrado, que permite aos […] O conteúdo …",
+      "url": "https://www.infofranchising.pt/grupo-ds-braga-2026/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-why-retail-cios-must-prioritise-ai-led",
+      "titulo": "Why retail CIOs must prioritise AI-Led execution rather than planning",
+      "resumo": "Numerous FMCG organizations in India have turned to planning software over the years to enhance their forecasting precision. Nonetheless, the dip in profit margins signals a need for refinement in the post-planning execution phase. Real-time visibility into retail demand and streamlined logistics are pivotal for sup…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/why-retail-cios-must-prioritise-ai-led-execution-rather-than-planning/136614022",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "logistica",
+        "resultados"
+      ],
+      "data": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-fondo-de-capital-privado-de-progresion-busca",
+      "titulo": "Fondo de capital privado de Progresión busca recursos para estructurar e invertir en proyectos ambientales y activos climáticos",
+      "resumo": "El fondo VCLAF proyecta captar US$25 millones en su primer tramo, como parte de un compartimento cuyo tamaño objetivo es de US$50 millones.",
+      "url": "https://www.valoraanalitik.com/fondo-progresion-activos-climaticos/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "private-equity"
+      ],
+      "data": "2026-12-10"
+    },
     {
       "id": "2026-12-09-people-retail-conheca-carlos-juan-o-novo",
       "titulo": "People@Retail | Conheça Carlos Juan, o novo CEO da Vicky Foods, dona da Panrico",
@@ -5919,205 +6122,6 @@
         "resultados"
       ],
       "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-powerdot-da-ideia-de-carregamento-no-destino",
-      "titulo": "Powerdot: da ideia de carregamento no destino à expansão internacional",
-      "resumo": "Luis Santiago Pinto, licenciado e mestre em engenharia civil, desenvolveu uma carreira na área da gestão com responsabilidades no desenvolvimento das operações da UBER, em Portugal, na implantação e logistica da Lime e co fundador da Powerdot. A Powerdot nasceu em Portugal, a partir de uma necessidade sentida pelos …",
-      "url": "https://eco.sapo.pt/2026/10/15/powerdot-da-ideia-de-carregamento-no-destino-a-expansao-internacional/",
-      "fonte": "ECO",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-mercadona-investe-mais-de-6-5-milhoes",
-      "titulo": "Mercadona investe mais de 6,5 milhões de euros e abre a primeira loja no Algarve",
-      "resumo": "A Mercadona abriu o seu primeiro supermercado no Algarve, localizado em Portimão. A nova loja, instalada no Nova Vila Retail Park, representa um investimento superior a 6,5 milhões de euros.",
-      "url": "https://executivedigest.sapo.pt/mercadona-investe-mais-de-65-milhoes-de-euros-e-abre-a-primeira-loja-no-algarve/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-fundos-concentram-78-do-investimento-imobiliario-em",
-      "titulo": "Fundos concentram 78% do investimento imobiliário em Portugal e capital estrangeiro supera metade",
-      "resumo": "O capital internacional representou 55% do investimento imobiliário em Portugal no primeiro semestre de 2026, enquanto os fundos de investimento concentraram 78% do volume transacionado.",
-      "url": "https://executivedigest.sapo.pt/fundos-concentram-78-do-investimento-imobiliario-em-portugal-e-capital-estrangeiro-supera-metade/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "investidores",
-        "investimento-estrangeiro"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-mercadona-estreia-se-num-novo-distrito-e",
-      "titulo": "Mercadona estreia-se num novo distrito e reforça expansão em Portugal",
-      "resumo": "A Mercadona abriu a primeira loja num novo distrito, reforçando a presença da cadeia espanhola no mercado nacional. O novo supermercado representou um investimento superior a 6,5 milhões de euros e conta com uma equipa de 100 trabalhadores.",
-      "url": "https://marketeer.sapo.pt/mercadona-entra-num-novo-distrito-e-reforca-expansao-em-portugal/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-de-la-espriella-confirma-que-colombia-avanza",
-      "titulo": "De la Espriella confirma que Colombia avanza en acuerdos comerciales con el gobierno Trump para atraer inversión",
-      "resumo": "El ministro de Comercio y la embajadora en Washington adelantan conversaciones con el representante comercial de Estados Unidos, Jamieson Greer.",
-      "url": "https://www.valoraanalitik.com/de-la-espriella-confirma-que-colombia-avanza-en-acuerdos-comerciales-con-el-gobierno-trump-para-atraer-inversion/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-14-recrutar-rapido-sem-falhar-no-servico-a",
-      "titulo": "Recrutar rápido sem falhar no serviço: A estratégia da DHL e da Worten para a peak season",
-      "resumo": "A Black Friday e o Natal, entre outros períodos de maior pressão operacional, obrigam retalhistas e operadores logísticos a reforçar equipas com vários meses de antecedência, num contexto em que a rapidez de recrutamento tem de ser equilibrada com a qualidade da integração. Na Worten e na DHL Express Portugal, os pe…",
-      "url": "https://www.distribuicaohoje.com/retalho/dhl-worten-peak-season/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-jysk-abandona-franchising-em-tres-mercados-europeus",
-      "titulo": "JYSK abandona franchising em três mercados europeus e assume 25 lojas",
-      "resumo": "A JYSK vai terminar o modelo de franchising no Kosovo, Albânia e Macedónia do Norte e passar a gerir diretamente 25 lojas a partir de 2027. A decisão reforça a estratégia de expansão direta da cadeia escandinava, que já opera mais de 3.700 lojas e webshops em 49 países. O conteúdo JYSK abandona franchising em três m…",
-      "url": "https://grandeconsumo.com/jysk-compra-25-lojas-operacao-propria-balcas/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "franchising"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-80-per-cent-of-msmes-expect-better",
-      "titulo": "80 per cent of MSMEs expect better festive season, 66 per cent report additional funding needs: NeoGrowth",
-      "resumo": "To prepare for anticipated demand, 55 per cent of MSMEs are increasing inventory, 31 per cent are introducing new products, and 25 per cent are expanding their businesses. Consumer durables and electronics, fashion and lifestyle, and FMCG businesses are among the sectors strengthening their product offerings, while …",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/80-per-cent-of-msmes-expect-better-festive-season-66-per-cent-report-additional-funding-needs-neogrowth/134942745",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-64-per-cent-of-experimental-shoppers-in",
-      "titulo": "64 per cent of experimental shoppers in India are willing to try new brands: Report",
-      "resumo": "According to the report, challenger brands are growing two to three times faster than their broader categories, with some reaching Rs 100 crore in annual revenue within two to four years. Their growth is attributed to addressing specific consumer needs, faster product launches and digital-led distribution.",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/64-per-cent-of-experimental-shoppers-in-india-are-willing-to-try-new-brands-report/134940292",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-logicor-reconstroi-plataforma-logistica-na-povoa-de",
-      "titulo": "Logicor reconstrói plataforma logística na Póvoa de Santa Iria",
-      "resumo": "A Logicor iniciou a reconstrução de uma plataforma logística obsoleta na Póvoa de Santa Iria, num terreno de 66.000 m² que vai dar lugar a 34.000 m² de espaço logístico de classe A no corredor da Grande Lisboa.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/plataforma-logistica-2/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-comissao-europeia-investiga-aquisicao-da-porta-pela",
-      "titulo": "Comissão Europeia investiga aquisição da Porta pela XXXLutz",
-      "resumo": "A Comissão Europeia abriu uma investigação à aquisição da retalhista alemã de mobiliário Porta pelo grupo austríaco XXXLutz, para avaliar os potenciais efeitos da operação na concorrência. O conteúdo Comissão Europeia investiga aquisição da Porta pela XXXLutz aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/comissao-europeia-investiga-aquisicao-da-porta-pela-xxxlutz/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "aquisicoes"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-grupo-kingfisher-nomeia-sebastian-gundel-como-novo",
-      "titulo": "Grupo Kingfisher nomeia Sebastian Gundel como novo CEO",
-      "resumo": "O Grupo Kingfisher nomeou Sebastian Gundel como novo Chief Executive Officer (CEO), com efeitos a partir de 1 de fevereiro de 2027. Na mesma data, Gundel integrará o conselho de administração do grupo. O conteúdo Grupo Kingfisher nomeia Sebastian Gundel como novo CEO aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/grupo-kingfisher-nomeia-sebastian-gundel-como-novo-ceo/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-tesco-melhora-previsao-anual-apos-lucro-crescer",
-      "titulo": "Tesco melhora previsão anual após lucro crescer 6,5%",
-      "resumo": "A Tesco aumentou o limite inferior da previsão de lucro para o exercício de 2026/27, depois de o resultado operacional ajustado crescer 6,5% no primeiro semestre, para 1,783 mil milhões de libras, cerca de 2,11 mil milhões de euros. A maior cadeia alimentar britânica continua a reforçar resultados num mercado marcad…",
-      "url": "https://grandeconsumo.com/tesco-melhora-previsao-lucro-cresce-65/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-coca-cola-volta-a-estudar-venda-da",
-      "titulo": "Coca-Cola volta a estudar venda da Costa Coffee após recuperação da cadeia",
-      "resumo": "A Coca-Cola estará novamente a avaliar a venda da Costa Coffee, oito anos depois de ter adquirido a cadeia britânica por 5,1 mil milhões de dólares, cerca de 4,56 mil milhões de euros. A possibilidade surge poucos meses depois de um primeiro processo de venda ter sido abandonado por falta de propostas consideradas s…",
-      "url": "https://grandeconsumo.com/coca-cola-volta-estudar-venda-costa-coffee/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-red-bull-fatura-12-2-mil-milhoes",
-      "titulo": "Red Bull fatura 12,2 mil milhões de euros e lucro aproxima-se dos 2 mil milhões",
-      "resumo": "A Red Bull fechou 2025 com receitas de 12,196 mil milhões de euros, mais 8,6%, e um lucro de 1,937 mil milhões de euros, mais 4,9%. A empresa vendeu quase 14 mil milhões de latas em todo o mundo e aumentou em 15% o investimento em marketing, para 3,155 mil milhões de euros. O conteúdo Red Bull fatura 12,2 mil milhõe…",
-      "url": "https://grandeconsumo.com/red-bull-fatura-122-mil-milhoes-lucro-194-mil-milhoes/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores",
-        "resultados"
-      ],
-      "data": "2026-10-14"
-    },
-    {
-      "id": "2026-10-14-lavateria-participa-pelo-terceiro-ano-consecutivo-na",
-      "titulo": "Lavateria participa pelo terceiro ano consecutivo na ExpoFranchise 2026 e reforça expansão em Portugal",
-      "resumo": "A Lavateria, uma das principais redes de franchising especializadas em lavandarias automáticas do Brasil, confirma a sua participação na ExpoFranchise 2026, que terá lugar nos dias 23 e 24 de outubro, no Pátio da Galé, em Lisboa. A presença em mais uma edição do evento reforça o compromisso da marca com o desenvolvi…",
-      "url": "https://www.infofranchising.pt/lavateria-expofranchise2026/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "franchising"
-      ],
-      "data": "2026-10-14"
     }
   ]
 }
