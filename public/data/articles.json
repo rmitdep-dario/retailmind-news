@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-10T22:06:58.880Z",
+  "updatedAt": "2026-12-11T22:59:43.728Z",
   "articles": [
+    {
+      "id": "2026-12-11-visa-vai-instalar-centro-de-dados-em",
+      "titulo": "Visa vai instalar centro de dados em França para processar pagamentos na UE",
+      "resumo": "A Visa anunciou a criação de um centro de dados em França, que permitirá processar pagamentos em território da União Europeia (UE) a partir do verão de 2028. O projeto integra um programa de investimento adicional de 500 milhões de euros na Europa, previsto para a próxima década.",
+      "url": "https://www.distribuicaohoje.com/pagamentos/visa-centro-dados-franca/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Internacional",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-continente-abre-quatro-lojas-bom-dia-em",
+      "titulo": "Continente abre quatro lojas Bom Dia em Lisboa, Loures e Almada",
+      "resumo": "O Continente abriu, a 10 de dezembro, quatro novas lojas de proximidade na Área Metropolitana de Lisboa, no Restelo, em Loures, na Aroeira e na Costa da Caparica, num reforço da rede que representa a criação de 92 postos de trabalho nos concelhos de Lisboa, Loures e Almada.",
+      "url": "https://www.distribuicaohoje.com/retalho/continente-4/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-continente-abre-quatro-supermercados-na-area-metropolitana",
+      "titulo": "Continente abre quatro supermercados na Área Metropolitana de Lisboa e cria 92 empregos",
+      "resumo": "O Continente reforçou a sua presença na Área Metropolitana de Lisboa com a abertura de quatro lojas Continente Bom Dia, que representam aproximadamente 2.600 metros quadrados de superfície de venda e 92 postos de trabalho. O conteúdo Continente abre quatro supermercados na Área Metropolitana de Lisboa e cria 92 empr…",
+      "url": "https://grandeconsumo.com/continente-quatro-lojas-area-metropolitana-lisboa-92-empregos/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-darty-inaugura-na-expo-a-primeira-de",
+      "titulo": "Darty inaugura na Expo a primeira de 11 lojas previstas no acordo com a Staples",
+      "resumo": "A Darty inaugura, a 15 de dezembro, a primeira de 11 lojas previstas no acordo com a Staples, dando início a uma nova etapa da expansão da insígnia em Portugal. O conteúdo Darty inaugura na Expo a primeira de 11 lojas previstas no acordo com a Staples aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/darty-expo-primeira-loja-staples-expansao-portugal/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-negocios-internacionais-ja-representam-quase-um-quarto",
+      "titulo": "Negócios internacionais já representam quase um quarto das vendas da Sonae",
+      "resumo": "A Sonae ultrapassou os 2.100 milhões de euros de vendas internacionais nos primeiros nove meses de 2026. A atividade fora de Portugal representa já 24,6% do volume de negócios do grupo. O conteúdo Negócios internacionais já representam quase um quarto das vendas da Sonae aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/sonae-vendas-internacionais-crescimento-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-atacadao-o-sucesso-brasileiro-que-nao-conseguiu",
+      "titulo": "Atacadão: o sucesso brasileiro que não conseguiu conquistar o consumidor francês",
+      "resumo": "Mais de dois anos depois da estreia europeia da Atacadão, o Carrefour pretende assumir o controlo exclusivo da sociedade que explora a única loja da insígnia em França. Os resultados comerciais ficaram aquém das expectativas, colocando em causa a expansão de um formato que conquistou uma posição de destaque no retal…",
+      "url": "https://grandeconsumo.com/atacadao-europa-carrefour-dificuldades-expansao-franca/",
+      "fonte": "Grande Consumo",
+      "pais": "Brasil",
+      "temas": [
+        "nova-loja",
+        "marca-expansao",
+        "resultados"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-aac-t-xteis-distinguida-ap-s-investimento",
+      "titulo": "AAC T�xteis distinguida ap�s investimento de seis milh�es numa f�brica de luxo",
+      "resumo": "A confe��o de Famalic�o, liderada pela terceira gera��o familiar e que fatura 35 milh�es de euros com mais de 120 profissionais, trabalha para algumas das mais prestigiadas marcas internacionais de moda de luxo e acaba de ganhar o Pr�mio de Excel�ncia Empresarial.",
+      "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/aac-texteis-distinguida-apos-investimento-de-seis-milhoes-numa-fabrica-de-luxo",
+      "fonte": "Jornal de Negócios",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-amazon-prepara-lancamento-da-amazon-pt-em",
+      "titulo": "Amazon prepara lançamento da Amazon.pt em 2027 e abre inscrições a vendedores",
+      "resumo": "A Amazon prepara-se para dar um novo passo na sua estratégia de expansão em Portugal. A tecnológica norte-americana anunciou esta quinta-feira, 10 de dezembro, os planos para lançar a Amazon.pt em 2027, uma loja online dedicada ao mercado nacional, com o objetivo de melhorar a experiência de compra dos consumidores …",
+      "url": "https://www.forbespt.com/amazon-prepara-lancamento-da-amazon-pt-em-2027-e-abre-inscricoes-a-vendedores/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-louis-vuitton-abre-a-maior-loja-do",
+      "titulo": "Louis Vuitton abre a maior loja do mundo com investimento milionário",
+      "resumo": "A Louis Vuitton inaugurou em Hong Kong a maior loja da sua história, numa aposta de grande dimensão no mercado asiático, apesar dos sinais de abrandamento do consumo de artigos de luxo na China.",
+      "url": "https://marketeer.sapo.pt/louis-vuitton-abre-a-maior-loja-do-mundo-com-investimento-milionario/",
+      "fonte": "Marketeer",
+      "pais": "Internacional",
+      "temas": [
+        "nova-loja",
+        "investidores"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-as-mais-lidas-do-infofranchising-07-11",
+      "titulo": "As mais lidas do Infofranchising – 07/11 a 11/12",
+      "resumo": "Urban Obras reforça a sua presença no distrito de Aveiro com novo atelier em Águeda Formação online proporciona compreensão abrangente e aprofundada do sistema de franchising RE/MAX Portugal revela dados sobre o mercado de arrendamento habitacional em 2026 Influenciadora Digital protagoniza campanha de Natal da Depi…",
+      "url": "https://www.infofranchising.pt/as-mais-lidas-do-infofranchising-07-11-a-11-12/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-savills-destaca-hoteis-de-lisboa-e-porto",
+      "titulo": "Savills destaca hotéis de Lisboa e Porto entre as oportunidades de investimento na Europa em 2027",
+      "resumo": "A consultora identifica a renovação e o reposicionamento de unidades hoteleiras mais antigas nos centros das duas cidades portuguesas como oportunidades de valorização, num contexto de recuperação prevista do investimento imobiliário europeu. A Savills identifica os hotéis mais antigos nos centros de Lisboa e do Por…",
+      "url": "https://www.ambitur.pt/savills-destaca-hoteis-de-lisboa-e-porto-entre-as-oportunidades-de-investimento-na-europa-em-2027/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-baebe-abre-primeira-loja-em-campo-de",
+      "titulo": "Baebe abre primeira loja em Campo de Ourique. É um salão para os dias sem tempo",
+      "resumo": "Nem sempre é preciso ter uma tarde livre para cuidarmos de nós. Às vezes, basta uma pausa entre reuniões ou aquele intervalo antes de ir buscar os miúdos. Foi a pensar nesses momentos que a Baebe criou um novo espaço em Campo de Ourique, Lisboa, onde o conceito de maquilhagem rápida que deu origem à […] The post Bae…",
+      "url": "https://www.nit.pt/compras/beleza/baebe-abre-primeira-loja-em-campo-de-ourique-e-um-salao-para-os-dias-sem-tempo",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-11"
+    },
+    {
+      "id": "2026-12-10-domino-s-pizza-abre-su-quinta-tienda",
+      "titulo": "Domino’s Pizza abre su quinta tienda en Cartagena y amplía su operación en el país",
+      "resumo": "El nuevo punto de venta está ubicado en el Centro Comercial Las Ramblas. Con esta apertura, la cadena completa más de 155 establecimientos en Colombia",
+      "url": "https://www.larepublica.co/empresas/domino-s-pizza-abre-su-quinta-tienda-en-cartagena-y-amplia-su-operacion-en-el-pais-4544335",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-10"
+    },
     {
       "id": "2026-12-10-rede-amanhecer-atinge-as-800-lojas-com",
       "titulo": "Rede Amanhecer atinge as 800 lojas com abertura em Lousada",
@@ -5960,166 +6120,6 @@
       "pais": "Portugal",
       "temas": [
         "marca-expansao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-mercadona-aterra-no-algarve-com-abertura-da",
-      "titulo": "Mercadona ‘aterra’ no Algarve com abertura da primeira loja em Portimão",
-      "resumo": "A Mercadona abriu esta quinta-feira, dia 15 de outubro, a primeira loja no Algarve, localizada em Portimão, no Nova Vila Retail Park. Com esta abertura, a cadeia de supermercados passa a estar presente num novo distrito e soma 77 lojas em Portugal.",
-      "url": "https://www.distribuicaohoje.com/retalho/mercadona-4/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "retail-parks"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-oriflame-anuncia-kenneth-benaim-campbell-como-novo",
-      "titulo": "Oriflame anuncia Kenneth Benaim Campbell como novo CEO",
-      "resumo": "A Oriflame anunciou a nomeação de Kenneth Benaim Campbell como novo CEO. O gestor soma mais de 30 anos de experiência em liderança internacional, a maior parte na indústria da beleza, segundo o comunicado divulgado pela empresa.",
-      "url": "https://www.distribuicaohoje.com/retalho/oriflame/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-too-good-to-go-expande-marketplace-a",
-      "titulo": "Too Good To Go expande marketplace à beleza, produtos para o lar e animais de companhia",
-      "resumo": "A plataforma, conhecida pelo combate ao desperdício alimentar, está a alargar o seu modelo de negócio a novas categorias de consumo. Mais de 8.500 lojas já disponibilizam produtos destas áreas e, em Portugal, a expansão inclui parceiros como Decathlon, Tibi, Lev e Castelbel. O conteúdo Too Good To Go expande marketp…",
-      "url": "https://grandeconsumo.com/too-good-to-go-marketplace-beleza-produtos-lar-portugal/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-depil-express-experiencia-brasileira-impulsiona-um-novo",
-      "titulo": "DEPIL EXPRESS: experiência brasileira impulsiona um novo conceito de franchising em Portugal",
-      "resumo": "Com mais de 20 anos de experiência no setor da estética e no desenvolvimento de redes de franchising no Brasil, José Rocco escolheu Portugal para iniciar um novo capítulo empresarial e desenvolver a expansão europeia da DEPIL EXPRESS, a mais nova marca associada da APF – Associação Portuguesa de Franchising. A marca…",
-      "url": "https://www.infofranchising.pt/depil-express-franchising/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "franchising"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-tata-sons-pays-rs-4-475-crore",
-      "titulo": "Tata Sons pays Rs 4,475 crore in annual dividends; hypothetical investment could generate Rs 82,000 crore for philanthropy, says Harsh Goenka",
-      "resumo": "RPG Enterprises Chairman Harsh Goenka shared a hypothetical thought experiment on X regarding Tata Sons. He noted that selling Tata Sons' Rs 11.68 lakh crore listed equity portfolio and reinvesting in 6-7% safe yield instruments could generate up to Rs 82,000 crore annually for philanthropy, compared to its current …",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/tata-sons-pays-rs-4475-crore-in-annual-dividends-hypothetical-investment-could-generate-rs-82000-crore-for-philanthropy-says-harsh-goenka/134967173",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-bel-cria-gemeo-digital-de-a-vaca",
-      "titulo": "Bel cria gémeo digital de ‘A Vaca que Ri’ para testar novas receitas",
-      "resumo": "A Bel desenvolveu um gémeo digital do queijo fundido \"A Vaca que Ri\", em parceria com a Dassault Systèmes, que permite modelar virtualmente o produto e testar combinações de receitas antes da experimentação física.",
-      "url": "https://www.distribuicaohoje.com/producao/gemeo-digital/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-retalho-dos-estados-unidos-prepara-natal-com",
-      "titulo": "Retalho dos Estados Unidos prepara Natal com menos contratações sazonais",
-      "resumo": "O retalho norte-americano deverá criar cerca de 450 mil empregos sazonais no quarto trimestre de 2026, abaixo dos 461,5 mil registados em 2025. A tendência contrasta com Portugal, onde os sinais disponíveis apontam para manutenção do reforço temporário de equipas na peak season, sobretudo em retalho, logística e e-c…",
-      "url": "https://grandeconsumo.com/retalho-eua-menos-contratacoes-sazonais-portugal-peak-season/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-mercadona-chega-ao-algarve",
-      "titulo": "Mercadona chega ao Algarve",
-      "resumo": "A cadeia espanhola investiu mais de 6,5 milhões de euros na primeira loja algarvia, em Portimão, criando 100 postos de trabalho com contratos sem termo. A abertura eleva para 77 o número de supermercados da insígnia em Portugal, estando já confirmada a inauguração de Faro para 12 de novembro. O conteúdo Mercadona ch…",
-      "url": "https://grandeconsumo.com/mercadona-algarve-portimao-77-lojas-faro/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-tiktok-lanca-shopping-assistant-com-ia-e",
-      "titulo": "TikTok lança Shopping Assistant com IA e reforça aposta no comércio agêntico",
-      "resumo": "O TikTok apresentou novas ferramentas de inteligência artificial e automação para anunciantes, entre as quais o Shopping Assistant, um agente conversacional que acompanha os utilizadores ao longo do processo de compra. A plataforma está também a aprofundar a automatização de campanhas e a integração entre descoberta…",
-      "url": "https://grandeconsumo.com/tiktok-shopping-assistant-ia-agentic-commerce/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-uniqlo-aproxima-se-da-h-m-e",
-      "titulo": "Uniqlo aproxima-se da H&M e ameaça alterar hierarquia mundial do retalho de moda",
-      "resumo": "A Fast Retailing, proprietária da Uniqlo, registou receitas recorde de 3,96 biliões de ienes (22,39 mil milhões de euros) em 2026, aproximando-se da rival sueca em dimensão de negócio. O crescimento na Europa e na América do Norte está a transformar o equilíbrio competitivo do sector, embora a Inditex continue a lid…",
-      "url": "https://grandeconsumo.com/uniqlo-aproxima-se-da-hm-e-ameaca-alterar-hierarquia-mundial-do-retalho-de-moda/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-radio-popular-chega-as-70-lojas-com",
-      "titulo": "Radio Popular chega às 70 lojas com abertura em Miraflores",
-      "resumo": "A Radio Popular inaugura esta quinta-feira, 15 de outubro, a sua 70.ª loja em Portugal. Localizada no New Life Miraflores, em Algés, a nova unidade conta com cerca de 450 metros quadrados e reforça a presença da retalhista na região de Lisboa. O conteúdo Radio Popular chega às 70 lojas com abertura em Miraflores apa…",
-      "url": "https://grandeconsumo.com/radio-popular-chega-as-70-lojas-com-abertura-em-miraflores/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-bruxelas-aprova-aquisicao-da-kenvue-pela-kimberly",
-      "titulo": "Bruxelas aprova aquisição da Kenvue pela Kimberly-Clark, mas impõe condições",
-      "resumo": "A Comissão Europeia autorizou a concentração entre duas multinacionais de produtos de consumo, condicionando a operação a medidas destinadas a preservar a concorrência no mercado europeu de produtos de higiene feminina. O conteúdo Bruxelas aprova aquisição da Kenvue pela Kimberly-Clark, mas impõe condições aparece p…",
-      "url": "https://grandeconsumo.com/bruxelas-aprova-aquisicao-kenvue-kimberly-clark/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-15"
-    },
-    {
-      "id": "2026-10-15-albertsons-suspende-previsoes-para-2026-apos-lucros",
-      "titulo": "Albertsons suspende previsões para 2026 após lucros caírem quase 70%",
-      "resumo": "A cadeia norte-americana de supermercados anunciou uma revisão estratégica para recuperar a competitividade e reduzir os custos. As vendas comparáveis recuaram 0,8% no segundo trimestre, apesar do crescimento de 11% no canal digital. O conteúdo Albertsons suspende previsões para 2026 após lucros caírem quase 70% apa…",
-      "url": "https://grandeconsumo.com/albertsons-suspende-previsoes-queda-lucros-2026/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
       ],
       "data": "2026-10-15"
     }
