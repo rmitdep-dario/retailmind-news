@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-11T22:59:43.728Z",
+  "updatedAt": "2026-12-12T21:44:41.609Z",
   "articles": [
+    {
+      "id": "2026-12-12-atencao-fas-da-davidoff-o-el-corte",
+      "titulo": "Atenção, fãs da Davidoff! O El Corte Inglés abriu uma pop-up no armazém de Lisboa",
+      "resumo": "O espaço temporário mostra as coleções Motion e Compact, inspiradas no legado de Zino Davidoff, apresentado como um “Gentleman Explorer”.",
+      "url": "https://marketeer.sapo.pt/el-corte-ingles-abre-pop-up-da-davidoff-no-piso-0-do-armazem-de-lisboa-com-as-colecoes-motion-e-compact/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "logistica"
+      ],
+      "data": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-one-abre-quiosque-em-viana-do-castelo",
+      "titulo": "ONE abre quiosque em Viana do Castelo em parceria com o Espírito Santo Relojoeiro",
+      "resumo": "O espaço no Estação Viana Shopping conta com a equipa de um parceiro dos primeiros tempos da marca portuguesa e chega a tempo das compras de Natal, com sugestões a partir de 29 euros.",
+      "url": "https://marketeer.sapo.pt/one-abre-quiosque-em-viana-do-castelo-com-o-espirito-santo-relojoeiro-parceiro-desde-os-primeiros-passos-da-marca/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-12"
+    },
     {
       "id": "2026-12-11-visa-vai-instalar-centro-de-dados-em",
       "titulo": "Visa vai instalar centro de dados em França para processar pagamentos na UE",
@@ -6098,30 +6123,6 @@
         "nova-loja"
       ],
       "data": "2026-10-16"
-    },
-    {
-      "id": "2026-10-16-festive-marketing-faces-an-roi-test-as",
-      "titulo": "Festive marketing faces an ROI test as brands shift towards creators, targeted digital",
-      "resumo": "Brands are raising spends on creators and messaging platforms, while focusing more on conversions, customer acquisition and measurable sales outcomes",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/festive-marketing-faces-an-roi-test-as-brands-shift-towards-creators-targeted-digital/134986203",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-16"
-    },
-    {
-      "id": "2026-10-15-retalho-em-expansao-wells-zu-e-miin",
-      "titulo": "Retalho em expansão: Wells, ZU e MiiN reforçam presença em centros comerciais",
-      "resumo": "As marcas continuam a avançar com novas aberturas, remodelações e reforço de presença no mercado nacional, embora nas últimas duas semanas a expansão tenha surgido a um ritmo mais moderado.",
-      "url": "https://www.distribuicaohoje.com/retalho/retalho-em-expansao-59/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-15"
     }
   ]
 }
