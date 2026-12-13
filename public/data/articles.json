@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-12T21:44:41.609Z",
+  "updatedAt": "2026-12-13T21:01:39.611Z",
   "articles": [
+    {
+      "id": "2026-12-13-darty-abre-a-primeira-de-11-lojas",
+      "titulo": "Darty abre a primeira de 11 lojas do acordo com a Staples",
+      "resumo": "A DARTY Expo abre a 15 de dezembro, em Lisboa, sob o mote “Vai dar jeito ter a DARTY aqui, tão perto”. Nuno Luz, diretor-geral da FNAC DARTY Portugal, aponta a loja como um marco na expansão da marca no País.",
+      "url": "https://marketeer.sapo.pt/darty-abre-a-primeira-de-11-lojas-do-acordo-com-a-staples-e-mantem-o-copy-print-dentro-da-nova-loja-da-expo/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-novo-palacio-das-marcas-nacionais-abre-no",
+      "titulo": "Novo palácio das marcas nacionais abre no Príncipe Real com roupa, jóias e chás",
+      "resumo": "A trajetória da Angurä mudou completamente quando, em julho de 2026, chegou à Embaixada, no Príncipe Real. A marca portuense notou uma maior adesão dos clientes, por isso os fundadores decidiram dar a mesma oportunidade a outras etiquetas nacionais, com a criação da Palace Concept Store, que reúne propostas que vão …",
+      "url": "https://www.nit.pt/compras/lojas-e-marcas/novo-palacio-das-marcas-nacionais-abre-no-principe-real-com-roupa-joias-e-chas",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-13"
+    },
     {
       "id": "2026-12-12-atencao-fas-da-davidoff-o-el-corte",
       "titulo": "Atenção, fãs da Davidoff! O El Corte Inglés abriu uma pop-up no armazém de Lisboa",
@@ -6097,30 +6121,6 @@
       "pais": "Colômbia",
       "temas": [
         "franchising"
-      ],
-      "data": "2026-10-16"
-    },
-    {
-      "id": "2026-10-16-quantal-de-s-rgio-monteiro-e-moreira",
-      "titulo": "Quantal de S�rgio Monteiro e Moreira da Silva inaugura f�brica de sete milh�es",
-      "resumo": "A empresa de metalomec�nica foi adquirida pela Horizon Capital Equity, fundada por S�rgio Monteiro e Carlos Moreira da Silva, em 2024. Esta � a terceira unidade industrial no polo de Vila do Conde.",
-      "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/quantal-de-sergio-monteiro-e-moreira-da-silva-inaugura-fabrica-de-sete-milhoes",
-      "fonte": "Jornal de Negócios",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-16"
-    },
-    {
-      "id": "2026-10-16-msc-world-asia-estreia-novos-espetaculos-e",
-      "titulo": "MSC World Asia estreia novos espetáculos e restaurante Eataly no Mediterrâneo",
-      "resumo": "O novo MSC World Asia, que inicia a sua operação no Mediterrâneo a 4 de dezembro, vai contar com seis produções de entretenimento no World Theatre e no Panorama Lounge, incluindo quatro estreias, e mais de 40 espaços de restauração e bebidas. Entre as novidades anunciadas pela MSC Cruzeiros está também a abertura de…",
-      "url": "https://www.ambitur.pt/msc-world-asia-estreia-novos-espetaculos-e-restaurante-eataly-no-mediterraneo/",
-      "fonte": "Ambitur",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-10-16"
     }
