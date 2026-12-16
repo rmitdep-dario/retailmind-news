@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-15T00:53:01.222Z",
+  "updatedAt": "2026-12-16T01:59:50.865Z",
   "articles": [
+    {
+      "id": "2026-12-15-baebe-estreia-beauty-express-com-cinco-areas",
+      "titulo": "BAEBE estreia Beauty Express com cinco áreas de beleza num só espaço",
+      "resumo": "A BAEBE abriu a primeira loja de bairro em Campo de Ourique, em Lisboa, onde estreia o conceito Beauty Express, que reúne cabelo, maquilhagem, unhas, rosto e corpo num único espaço.",
+      "url": "https://www.distribuicaohoje.com/customer-experience/baebe/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-comissao-europeia-da-luz-verde-para-aquisicao",
+      "titulo": "Comissão Europeia dá luz verde para aquisição da Dawn Foods pela Puratos",
+      "resumo": "A Comissão Europeia aprovou a aquisição do controlo exclusivo da norte-americana Dawn Foods pelo grupo belga Puratos. A operação incide sobretudo na produção e no fornecimento de ingredientes para panificação e, segundo Bruxelas, terá um impacto limitado na concorrência nos mercados onde as empresas operam.",
+      "url": "https://www.distribuicaohoje.com/retalho/comissao-dawn-foods-puratos/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "aquisicoes"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-carrefour-estreia-se-na-etiopia-com-tres",
+      "titulo": "Carrefour estreia-se na Etiópia com três supermercados",
+      "resumo": "O Carrefour abriu os seus primeiros três supermercados em Adis Abeba, capital da Etiópia, a 9 de dezembro, tornando-se a primeira cadeia internacional de distribuição alimentar a entrar no mercado etíope. O conteúdo Carrefour estreia-se na Etiópia com três supermercados aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/carrefour-estreia-se-na-etiopia-com-tres-supermercados/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-comissao-europeia-aprova-aquisicao-da-dawn-foods",
+      "titulo": "Comissão Europeia aprova aquisição da Dawn Foods pela Puratos",
+      "resumo": "A Comissão Europeia aprovou a aquisição da norte-americana Dawn Foods pela belga Puratos, que passa a deter o seu controlo exclusivo. O conteúdo Comissão Europeia aprova aquisição da Dawn Foods pela Puratos aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/comissao-europeia-aprova-aquisicao-da-dawn-foods-pela-puratos/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "aquisicoes"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-baebe-deixa-de-ser-so-maquilhagem-com",
+      "titulo": "BAEBE deixa de ser só maquilhagem com a primeira loja de rua, em Lisboa. A segunda já está marcada para o Campo Novo",
+      "resumo": "Paula Rocha Lau, CEO da BAEBE, explica porque é que a marca portuguesa juntou cabelo, unhas, rosto e corpo à maquilhagem. A escolha de um bairro de Lisboa para esta nova fase também tem uma lógica.",
+      "url": "https://marketeer.sapo.pt/baebe-deixa-de-ser-so-maquilhagem-com-a-primeira-loja-de-rua-em-lisboa-a-segunda-ja-esta-marcada-para-o-campo-novo/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-re-max-regista-crescimento-das-vendas-na",
+      "titulo": "RE/MAX regista crescimento das vendas na periferia de Lisboa e identifica novas dinâmicas no mercado imobiliário",
+      "resumo": "A deslocação da procura de habitação para os concelhos da envolvente de Lisboa está a alterar a dinâmica do mercado imobiliário. Os dados da RE/MAX Portugal revelam um crescimento expressivo das transações em vários municípios, colocando em evidência o potencial destes mercados para empresários e empreendedores inte…",
+      "url": "https://www.infofranchising.pt/remax-portugal-periferia-lisboa-margem-sul/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-mais-de-95-do-investimento-hoteleiro-em",
+      "titulo": "Mais de 95% do investimento hoteleiro em Portugal tem origem internacional, revela CBRE",
+      "resumo": "O capital investido na hotelaria portuguesa é dominado por investidores institucionais, num mercado ibérico onde os resorts, os hotéis de luxo e os ativos com potencial de reposicionamento concentram o interesse dos investidores. Mais de 95% do capital investido no setor hoteleiro em Portugal tem origem internaciona…",
+      "url": "https://www.ambitur.pt/mais-de-95-do-investimento-hoteleiro-em-portugal-tem-origem-internacional-revela-cbre/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-15"
+    },
     {
       "id": "2026-12-14-lefties-abre-loja-de-2-200-m",
       "titulo": "Lefties abre loja de 2.200 m² nos Açores com novo conceito",
@@ -6037,90 +6121,6 @@
       "pais": "Portugal",
       "temas": [
         "logistica"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-douglas-nomeia-antigo-ceo-do-printemps-para",
-      "titulo": "Douglas nomeia antigo CEO do Printemps para liderar nova fase do grupo",
-      "resumo": "Jean-Marc Bellaiche assumirá a liderança executiva da cadeia europeia de perfumarias a 1 de novembro, sucedendo a Sander van der Laan. O novo responsável traz experiência na transformação digital, expansão internacional e retalho premium. O conteúdo Douglas nomeia antigo CEO do Printemps para liderar nova fase do gr…",
-      "url": "https://grandeconsumo.com/douglas-jean-marc-bellaiche-novo-ceo/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-lucros-da-johnson-johnson-caem-96-devido",
-      "titulo": "Lucros da Johnson & Johnson caem 96% devido a encargos relacionados com litígios do talco",
-      "resumo": "A multinacional norte-americana registou um lucro líquido de apenas 210 milhões de dólares no terceiro trimestre de 2026, apesar do crescimento de 5,9% das receitas. Os encargos extraordinários associados aos processos judiciais sobre os produtos de talco penalizaram os resultados, num período em que a empresa reviu…",
-      "url": "https://grandeconsumo.com/johnson-johnson-lucros-caem-96-litgios-talco-2026/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-100-montaditos-abre-novo-restaurante-em-miami",
-      "titulo": "100 Montaditos abre novo restaurante em Miami",
-      "resumo": "A Restalia reforçou a presença do 100 Montaditos nos Estados Unidos com a abertura de um novo restaurante na Rua 8, em Little Havana, Miami. O conteúdo 100 Montaditos abre novo restaurante em Miami aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/100-montaditos-abre-novo-restaurante-em-miami/",
-      "fonte": "Grande Consumo",
-      "pais": "Internacional",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-amanhecer-continua-a-expandir-rede",
-      "titulo": "Amanhecer continua a expandir rede",
-      "resumo": "A rede Amanhecer, do Grupo Jerónimo Martins, reforçou a presença no país com a abertura do Minimercado São José, em Ponta Delgada, e do Minimercado da Lena, em São José da Lamarosa, Coruche. Os novos parceiros destacam a proximidade e o apoio ao comércio local. Em 2026, a insígnia celebra 15 anos com várias iniciati…",
-      "url": "https://grandeconsumo.com/amanhecer-continua-a-expandir-rede/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-sistema-do-sns-em-baixo-medicos-impedidos",
-      "titulo": "Sistema do SNS em baixo. Médicos impedidos de passar receitas e consultar processos",
-      "resumo": "O sistema informático do SNS está em baixo desde cerca das 10 horas desta segunda-feira em várias unidades locais de saúde, impedindo os médicos de passar receitas e de aceder aos processos eletrónicos dos doentes, alertou a FNAM. “Há cerca de 25 minutos que estamos sem sistema informático e isto provavelmente é mes…",
-      "url": "https://eco.sapo.pt/2026/10/19/sistema-do-sns-em-baixo-impede-medicos-de-passar-receitas-e-consultar-processos/",
-      "fonte": "ECO",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-sistema-do-sns-em-baixo-impede-medicos",
-      "titulo": "Sistema do SNS em baixo impede médicos de passar receitas e consultar processos",
-      "resumo": "O sistema informático do SNS está em baixo desde cerca das 10:00 de hoje em várias unidades locais de saúde, impedindo os médicos de passar receitas e de aceder aos processos eletrónicos dos doentes, alertou hoje a Fnam.",
-      "url": "https://executivedigest.sapo.pt/sistema-do-sns-em-baixo-impede-medicos-de-passar-receitas-e-consultar-processos-fnam/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-19"
-    },
-    {
-      "id": "2026-10-19-esqueca-as-tabletes-tradicionais-esta-marca-suica",
-      "titulo": "Esqueça as tabletes tradicionais: esta marca suíça vende chocolate cortado na hora e abriu uma nova loja",
-      "resumo": "A marca suíça Läderach acaba de abrir uma nova chocolateria no Centro Colombo, em Lisboa, com uma proposta que permite aos clientes escolher não só os sabores, mas também a quantidade de chocolate que querem levar para casa.",
-      "url": "https://marketeer.sapo.pt/esqueca-as-tabletes-tradicionais-esta-marca-suica-vende-chocolate-cortado-na-hora-e-abriu-uma-nova-loja/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-10-19"
     }
