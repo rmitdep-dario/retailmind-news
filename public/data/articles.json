@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-16T16:49:24.471Z",
+  "updatedAt": "2026-12-17T12:34:48.048Z",
   "articles": [
+    {
+      "id": "2026-12-17-bmws-chocolates-wines-more-what-could-get",
+      "titulo": "BMWs, chocolates, wines & more: What could get cheaper in India after India-EU trade deal",
+      "resumo": "India and the European Union are set to sign an agreement lowering tariffs on imports of cars, wine, spirits, beer, chocolate, medicines, machinery and medical equipment. Indian exports worth nearly $33 billion will gain duty-free access, while selected farm sectors remain protected. The deal also opens European ser…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/136808396",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-epiq-capital-deploys-two-thirds-of-fund",
+      "titulo": "Epiq Capital deploys two-thirds of Fund II, sees AI and deep tech as emerging investment areas",
+      "resumo": "The investment firm, whose portfolio includes GIVA, Lenskart and Cult.fit, has traditionally focused on consumer and financial services businesses, says Partner Chinmay Katdare.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/epiq-capital-deploys-two-thirds-of-fund-ii-sees-ai-and-deep-tech-as-emerging-investment-areas/136806882",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-16-ramo-proyecta-cerrar-2026-con-crecimiento-de",
+      "titulo": "Ramo proyecta cerrar 2026 con crecimiento de 12% en ingresos y 20% en rentabilidad",
+      "resumo": "Durante el año, Ramo ha impulsado una estrategia enfocada en consolidar su portafolio alrededor de sus siete marcas principales",
+      "url": "https://www.larepublica.co/empresas/ramo-proyecta-cerrar-2026-con-crecimiento-de-12-en-ingresos-y-20-en-rentabilidad-4548496",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-16"
+    },
     {
       "id": "2026-12-16-quando-o-pagamento-e-dividido-o-preco",
       "titulo": "“Quando o pagamento é dividido, o preço pesa menos na decisão”, alerta a DECO PROteste",
@@ -6084,42 +6120,6 @@
       "pais": "Internacional",
       "temas": [
         "aquisicoes"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-vinted-remove-anuncios-de-produtos-roubados-apos",
-      "titulo": "Vinted remove anúncios de produtos roubados após distúrbios em França",
-      "resumo": "A Vinted removeu anúncios relacionados com produtos roubados e intensificou a verificação de anúncios suspeitos na sequência dos distúrbios que atingiram França no fim de semana, anunciou a plataforma de compra e venda de roupa em segunda mão.",
-      "url": "https://www.distribuicaohoje.com/retalho/vinted/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Internacional",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-comissao-europeia-aprova-opa-de-daniel-kretinsky",
-      "titulo": "Comissão Europeia aprova OPA de Daniel Křetínský sobre a Fnac Darty",
-      "resumo": "A Comissão Europeia aprovou a aquisição da Fnac Darty pelo EP Group, liderado pelo empresário checo Daniel Křetínský. A operação prevê a compra das ações e das obrigações convertíveis em ações da retalhista francesa, no âmbito de uma oferta pública de aquisição (OPA). O conteúdo Comissão Europeia aprova OPA de Danie…",
-      "url": "https://grandeconsumo.com/comissao-europeia-aprova-opa-de-daniel-kretinsky-sobre-a-fnac-darty/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-vigor-abre-primeira-latteria-no-porto-em",
-      "titulo": "Vigor abre primeira Latteria no Porto em parceria com a Funky Chunky",
-      "resumo": "A Vigor abriu a sua primeira Latteria no Porto, um novo conceito de espaço próprio que combina bebidas à base de leite com uma oferta de cookies, em parceria com a Funky Chunky. O conteúdo Vigor abre primeira Latteria no Porto em parceria com a Funky Chunky aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/vigor-abre-primeira-latteria-no-porto-em-parceria-com-a-funky-chunky/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-10-20"
     }
