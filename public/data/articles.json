@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-17T12:34:48.048Z",
+  "updatedAt": "2026-12-18T12:10:38.204Z",
   "articles": [
+    {
+      "id": "2026-12-18-cinco-tendencias-que-estao-a-redefinir-o",
+      "titulo": "Cinco tendências que estão a redefinir o futuro da logística",
+      "resumo": "O ano de 2026 veio reforçar o papel estratégico da logística numa economia cada vez mais digital, em que é necessário conciliar qualidade de serviço, eficiência operacional e sustentabilidade. A consolidação do e-commerce, a diversificação dos canais de venda e a crescente exigência dos consumidores obrigaram o seto…",
+      "url": "https://www.distribuicaohoje.com/supply-chain/tendencias-futuro-logistica/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-da-soberania-as-compras-por-agente-ia",
+      "titulo": "Da soberania às compras por agente IA, estas são a tendências que vão marcar os pagamentos em 2027",
+      "resumo": "As compras realizadas por agentes de inteligência artificial, o investimento em sistemas de pagamento nacionais e a expansão dos pagamentos entre contas deverão marcar o mercado em 2027. A Juniper Research identifica estas mudanças num relatório que antecipa novas formas de comprar, mas também maior complexidade par…",
+      "url": "https://www.distribuicaohoje.com/pagamentos/tendencias-pagamentos-2027/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao",
+        "investidores"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-ikea-acelera-lojas-de-proximidade-com-investimento",
+      "titulo": "IKEA acelera lojas de proximidade com investimento até 1,2 mil milhões de euros",
+      "resumo": "O grupo Ingka , o maior retalhista da IKEA, anunciou planos para abrir entre 200 e 300 lojas compactas nos próximos dois anos, com um investimento previsto de até 1,2 mil milhões de euros até ao exercício de 2029. A expansão terá especial incidência na Europa e deverá incluir cerca de 100 aberturas no próximo ano.",
+      "url": "https://www.distribuicaohoje.com/retalho/ikea-lojas-de-proximidade/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao",
+        "investidores"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-mercadona-investe-1-300-milhoes-de-euros",
+      "titulo": "Mercadona investe 1.300 milhões de euros no poder de compra da sua equipa",
+      "resumo": "A Mercadona vai destinar 1.300 milhões de euros a melhorar e consolidar o poder de compra da sua equipa em Portugal e Espanha. O conteúdo Mercadona investe 1.300 milhões de euros no poder de compra da sua equipa aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/mercadona-investe-1-300-milhoes-de-euros-no-poder-de-compra-da-sua-equipa/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-ihg-anuncia-novo-hotel-indigo-em-lisboa",
+      "titulo": "IHG anuncia novo Hotel Indigo em Lisboa com abertura prevista para 2027",
+      "resumo": "A unidade terá 62 quartos e resultará da reabilitação de um edifício na zona do Saldanha. O projeto é desenvolvido em parceria com a PGIM e a Sonae Sierra, com gestão da Iberian Hospitality Solutions. A IHG Hotels & Resorts anunciou a assinatura de um acordo para a abertura do Hotel Indigo Lisbon – Marquês […] O con…",
+      "url": "https://www.ambitur.pt/ihg-anuncia-novo-hotel-indigo-em-lisboa-com-abertura-prevista-para-2027/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-india-s-trade-agreements-open-new-opportunities",
+      "titulo": "India's trade agreements open new opportunities for farmers, MSMEs, entrepreneurs: Piyush Goyal",
+      "resumo": "India's three trade agreements have opened up new opportunities for farmers, weavers, MSMEs and young entrepreneurs while strengthening the country's position as a trusted global supplier, said Union Minister of Commerce and Industry Piyush Goyal.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-trade-agreements-open-new-opportunities-for-farmers-msmes-entrepreneurs-piyush-goyal/136847796",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-logitech-abre-oficinas-en-miami-para-fortalecer",
+      "titulo": "Logitech abre oficinas en Miami para fortalecer su operación en América Latina",
+      "resumo": "La oficina recrea escenarios de trabajo corporativo, con salas de reuniones equipadas con sistemas de videoconferencia y estaciones individuales adaptadas a diferentes necesidades profesionales",
+      "url": "https://www.larepublica.co/empresas/logitech-abre-oficinas-en-miami-para-fortalecer-su-operacion-en-america-latina-4549672",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja",
+        "escritorios"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-17-logistica-fatura-22-mil-milhoes-em-portugal",
+      "titulo": "Logística fatura 22 mil milhões em Portugal. Ganhos de eficiência continuam a ser desafio",
+      "resumo": "A logística portuguesa mantém perspetivas de crescimento, apoiadas pelo retalho e pelo comércio eletrónico, mas enfrenta pressão sobre os custos e dificuldades de contratação. No barómetro integrado no « APLOG Logistics Yearbook & Outlook 2026 », 44% das empresas inquiridas antecipam um aumento dos custos operaciona…",
+      "url": "https://www.distribuicaohoje.com/supply-chain/logistica-portugal/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica",
+        "resultados"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-ikea-vai-abrir-ate-300-lojas-de",
+      "titulo": "IKEA vai abrir até 300 lojas de proximidade em dois anos",
+      "resumo": "A IKEA vai abrir entre 200 e 300 lojas de menor dimensão em centros urbanos nos próximos dois anos, acelerando a aposta em formatos de proximidade em detrimento das tradicionais grandes lojas de armazém. O conteúdo IKEA vai abrir até 300 lojas de proximidade em dois anos aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/ikea-vai-abrir-ate-300-lojas-de-proximidade-em-dois-anos/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-rar-acucar-reforca-presenca-na-epoca-natalicia",
+      "titulo": "RAR Açúcar reforça presença na época natalícia com campanha multimeios",
+      "resumo": "A RAR Açúcar está a reforçar a sua presença junto dos consumidores neste Natal, através de uma campanha de comunicação multimeios que combina publicidade exterior, ativações nos pontos de venda, plataformas digitais e televisão. O conteúdo RAR Açúcar reforça presença na época natalícia com campanha multimeios aparec…",
+      "url": "https://grandeconsumo.com/rar-acucar-reforca-presenca-na-epoca-natalicia-com-campanha-multimeios/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-l-oreal-e-essilorluxottica-entram-no-capital",
+      "titulo": "L’Oréal e EssilorLuxottica entram no capital da Giorgio Armani",
+      "resumo": "A Fondazione Giorgio Armani acordou a venda de 15% do capital da casa de moda italiana à L’Oréal, à EssilorLuxottica e aos herdeiros de Giorgio Armani. O conteúdo L’Oréal e EssilorLuxottica entram no capital da Giorgio Armani aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/loreal-e-essilorluxottica-entram-no-capital-da-giorgio-armani/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-ds-auto-reforca-aposta-na-comercializacao-de",
+      "titulo": "DS AUTO reforça aposta na comercialização de automóveis importados com preços diferenciadores",
+      "resumo": "A DS AUTO está a reforçar a sua aposta na comercialização de automóveis importados, procurando disponibilizar aos consumidores portugueses uma oferta mais competitiva e condições de aquisição diferenciadoras. Através da sua rede de stands, a marca pretende aproveitar as oportunidades existentes no mercado internacio…",
+      "url": "https://www.infofranchising.pt/ds-auto-automoveis-importados/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "aquisicoes"
+      ],
+      "data": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-tugo-estudia-tres-aperturas-para-2027-tras",
+      "titulo": "Tugó estudia tres aperturas para 2027 tras proyectar ventas récord por $225.000 millones",
+      "resumo": "Cartagena, Cali y Bogotá están entre las ciudades que la cadena de muebles y decoración analiza para sus próximos locales, tras su llegada a Manizales",
+      "url": "https://www.larepublica.co/empresas/tugo-estudia-tres-aperturas-para-2027-tras-proyectar-ventas-record-por-225-000-millones-4549095",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-17"
+    },
     {
       "id": "2026-12-17-bmws-chocolates-wines-more-what-could-get",
       "titulo": "BMWs, chocolates, wines & more: What could get cheaper in India after India-EU trade deal",
@@ -5964,164 +6124,6 @@
         "nova-loja"
       ],
       "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-beyond-vision-levanta-28-milhoes-e-expande",
-      "titulo": "Beyond Vision levanta 28 milhões e expande na Trofa",
-      "resumo": "A Beyond Vision levantou 28 milhões de euros para expandir capacidade de produção e reforçar nos mercados europeu, América do Norte (EUA e Canadá) e Brasil. A empresa comprou espaço na Trofa para a equipa a Norte. “O objetivo é aumentar a capacidade industrial para responder à procura atual e ao pipeline em defesa. …",
-      "url": "https://eco.sapo.pt/2026/10/22/beyond-vision-levanta-28-milhoes-e-expande-na-trofa/",
-      "fonte": "ECO",
-      "pais": "Brasil",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-super-bock-group-logistica-que-antecipa-o",
-      "titulo": "Super Bock Group: Logística que antecipa o futuro",
-      "resumo": "A resiliência, a digitalização e a sustentabilidade estão a redefinir a cadeia de abastecimento do super bock group, num cenário em que antecipar se tornou tão importante como responder",
-      "url": "https://executivedigest.sapo.pt/super-bock-group-logistica-que-antecipa-o-futuro/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-21-powerdot-investe-1-5-milhoes-de-euros",
-      "titulo": "Powerdot investe 1,5 milhões de euros em centro tecnológico no Porto",
-      "resumo": "A Powerdot inaugurou, no Porto, um centro reparação de componentes de carregadores elétricos, num investimento de 1,5 milhões de euros. O conteúdo Powerdot investe 1,5 milhões de euros em centro tecnológico no Porto aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/powerdot-investe-15-milhoes-de-euros-em-centro-tecnologico-no-porto/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-21"
-    },
-    {
-      "id": "2026-10-21-quinta-vale-d-maria-investe-1-5",
-      "titulo": "Quinta Vale D. Maria investe 1,5 milhões no enoturismo",
-      "resumo": "A Quinta Vale D. Maria, na Região Demarcada do Douro, inaugurou um novo espaço de enoturismo dedicado às Vinhas Velhas do Douro, resultado de um investimento de 1,5 milhões de euros. O conteúdo Quinta Vale D. Maria investe 1,5 milhões no enoturismo aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/quinta-vale-d-maria-investe-15-milhoes-no-enoturismo/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-21"
-    },
-    {
-      "id": "2026-10-21-commerce-ministry-organising-fta-outreach-initiatives-to",
-      "titulo": "Commerce ministry organising FTA outreach initiatives to help states unlock export potential: Piyush Goyal",
-      "resumo": "In a significant announcement, Commerce and Industry Minister Piyush Goyal introduced plans designed to optimize the use of free trade agreements (FTAs). These initiatives focus on expanding the global footprint of 'Made in India' products, aiming to bolster support for exporters. By teaming up with state government…",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/commerce-ministry-organising-fta-outreach-initiatives-to-help-states-unlock-export-potential-piyush-goyal/135091953",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-21"
-    },
-    {
-      "id": "2026-10-21-carteira-de-24-imoveis-arrendados-ao-lidl",
-      "titulo": "Carteira de 24 imóveis arrendados ao Lidl muda de mãos na Europa",
-      "resumo": "A Patrizia, gestora alemã de investimentos imobiliários, adquiriu uma carteira de 24 imóveis de construção recente arrendados ao Lidl em Itália, Espanha e França, reforçando a sua presença no segmento imobiliário ligado à distribuição alimentar na Europa. Os ativos representam uma área total de aproximadamente 50.00…",
-      "url": "https://www.distribuicaohoje.com/retalho/patrizia/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Espanha",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-21"
-    },
-    {
-      "id": "2026-10-21-as-new-balance-que-pode-levar-para",
-      "titulo": "As New Balance que pode levar para o escritório todos os dias estão a metade do preço",
-      "resumo": "As 740, as 204L e as 9060 são, há largos anos, as sapatilhas mais vendidas da New Balance — garante a própria marca. Menos populares são as RC42, mas não faltam razões para as adicionar ao seu armário (especialmente se procura um modelo minimalista). Esta proposta caracteriza-se por uma sola rasa e um ajuste que […]…",
-      "url": "https://www.nit.pt/fit/ginasios-e-outdoor/as-new-balance-que-pode-levar-para-o-escritorio-todos-os-dias-estao-a-metade-do-preco",
-      "fonte": "NiT",
-      "pais": "Portugal",
-      "temas": [
-        "escritorios"
-      ],
-      "data": "2026-10-21"
-    },
-    {
-      "id": "2026-10-20-shein-lanca-servico-logistico-europeu-com-participacao",
-      "titulo": "Shein lança serviço logístico europeu com participação dos CTT e ligação a Portugal",
-      "resumo": "Espanha é o primeiro mercado europeu a receber o Cooperative Logistics, um serviço que permite aos vendedores do marketplace simplificar os envios internacionais. A plataforma integra operadores como GLS, FedEx e CTT e disponibiliza rotas para cinco mercados europeus. O conteúdo Shein lança serviço logístico europeu…",
-      "url": "https://grandeconsumo.com/shein-servico-logistico-ctt-portugal-espanha/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-sofasa-avanza-en-inversion-de-hasta-us",
-      "titulo": "Sofasa avanza en inversión de hasta US$150 millones para fabricar nuevo carro",
-      "resumo": "El Ministerio de Comercio indicó que acompañará los trabajos para crear industria y transferencia de conocimiento",
-      "url": "https://www.larepublica.co/empresas/sofasa-avanza-en-inversion-de-hasta-us-150-millones-para-fabricar-nuevo-carro-4507267",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-supersociedades-autorizo-la-venta-de-la-cadena",
-      "titulo": "Supersociedades autorizó la venta de la cadena Presto luego de proceso de liquidación",
-      "resumo": "La marca mantendrá abiertos sus restaurantes y su planta mientras busca un comprador que le permita continuar como negocio en marcha",
-      "url": "https://www.larepublica.co/empresas/venta-de-presto-tras-su-liquidacion-4506908",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-asi-se-esta-moviendo-la-inversion-inmobiliaria",
-      "titulo": "Así se está moviendo la inversión inmobiliaria hacia Dubái; precios recuperan terreno y siguen las oportunidades",
-      "resumo": "En Dubái, más del 70 % de las ventas del sector suele ser de proyectos sobre planos, de acuerdo con datos de la industria.",
-      "url": "https://www.valoraanalitik.com/asi-se-esta-moviendo-inversion-inmobiliaria-hacia-dubai-precios-recuperan-terreno/",
-      "fonte": "Valora Analitik",
-      "pais": "Internacional",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-vigor-estreia-conceito-de-loja-no-porto",
-      "titulo": "Vigor estreia conceito de loja no Porto para reforçar proximidade com consumidores",
-      "resumo": "A Latteria Vigor abriu portas no Porto, na Rua de Santa Catarina, e é o primeiro espaço físico próprio da marca de leite fresco da Lactogal . O projeto, desenvolvido em parceria com a Funky Chunky, pretende aproximar a marca dos consumidores para além dos lineares tradicionais de retalho.",
-      "url": "https://www.distribuicaohoje.com/customer-experience/latteria-vigor/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-20"
-    },
-    {
-      "id": "2026-10-20-carrefour-reforca-comercio-de-proximidade-em-franca",
-      "titulo": "Carrefour reforça comércio de proximidade em França com aquisição da Codifrance",
-      "resumo": "O Carrefour anunciou um acordo com o Colruyt Group para adquirir a Codifrance, empresa francesa especializada na distribuição alimentar de proximidade e no abastecimento de comerciantes independentes. A operação, que avalia a Codifrance em 152 milhões de euros , integra a estratégia Carrefour 2030 e deverá reforçar …",
-      "url": "https://www.distribuicaohoje.com/retalho/carrefour-codifrance/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Internacional",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-10-20"
     }
   ]
 }
