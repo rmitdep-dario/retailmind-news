@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-18T12:10:38.204Z",
+  "updatedAt": "2026-12-19T11:37:55.506Z",
   "articles": [
+    {
+      "id": "2026-12-19-gigantes-automoveis-enfrentam-2027-marcado-pela-incerteza",
+      "titulo": "Gigantes automóveis enfrentam 2027 marcado pela incerteza e pressão sobre os lucros",
+      "resumo": "Os fabricantes de automóveis, desde os Estados Unidos à Europa, enfrentam uma lista crescente de fatores adversos. GlobalData prevê que a produção mundial de ligeiros atinja 90,96 milhões de unidades em 2026, uma redução de 2,1% face a 2025.",
+      "url": "https://jornaleconomico.sapo.pt/noticias/gigantes-automoveis-enfrentam-um-2027-marcado-pela-incerteza-e-pressao-sobre-os-lucros/",
+      "fonte": "Jornal Económico",
+      "pais": "Internacional",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-lola-casademunt-estreia-novo-conceito-de-retalho",
+      "titulo": "Lola Casademunt estreia novo conceito de retalho com abertura de loja em Cascais",
+      "resumo": "Espaço de 83 m² estreia o mais recente conceito de retalho da Lola Casademunt e junta as duas linhas da marca. Paco Sánchez, CEO, fala de um mercado pelo qual a marca tem “um carinho muito especial”.",
+      "url": "https://marketeer.sapo.pt/lola-casademunt-abre-em-cascais-a-terceira-loja-propria-em-portugal-e-estreia-novo-conceito-de-retalho/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-ramon-freixa-chef-com-2-estrelas-michelin",
+      "titulo": "Ramón Freixa: chef com 2 estrelas Michelin abre novo restaurante no Porto",
+      "resumo": "O Porto ganhou, a 17 de dezembro, um novo restaurante com assinatura de um chef distinguido com duas estrelas Michelin. Chama-se Ramón Freixa Porto, fica na Avenida da Boavista e marca a estreia em Portugal do cozinheiro catalão, que conta com um percurso de várias décadas na alta gastronomia. A proposta cruza sabor…",
+      "url": "https://www.nit.pt/comida/restaurantes/ramon-freixa-chef-com-2-estrelas-michelin-abre-novo-restaurante-no-porto",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-19"
+    },
+    {
+      "id": "2026-12-18-braza-abre-dois-restaurantes-e-chega-aos",
+      "titulo": "Braza abre dois restaurantes e chega aos 13",
+      "resumo": "O Braza prepara a abertura de dois novos restaurantes em Portugal, um no Parque Nascente, na região do Porto, e outro no Almada Fórum, em Almada. Eleva-se, assim, para 13 o número de unidades da rede de restauração especializada em churrasco brasileiro. O conteúdo Braza abre dois restaurantes e chega aos 13 aparece …",
+      "url": "https://grandeconsumo.com/braza-abre-dois-restaurantes-e-chega-aos-13/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-mota-engil-assina-acordo-com-ifc-para",
+      "titulo": "Mota-Engil assina acordo com IFC para explorar oportunidades de investimento em �frica",
+      "resumo": "A construtora e a unidade do Banco Mundial para o setor privado v�o procurar projetos que possam atrair financiamento nas �reas da energia, transportes, log�stica, fertilizantes e minera��o, incluindo tamb�m concess�es e parcerias p�blico privadas.",
+      "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/mota-engil-assina-acordo-com-ifc-para-explorar-oportunidades-de-investimento-em-africa",
+      "fonte": "Jornal de Negócios",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-bom-barda-natal-estreia-inauguracoes-dos-pequenitos",
+      "titulo": "Bom(Barda) Natal estreia “Inaugurações dos Pequenitos” no último fim de semana antes do Natal",
+      "resumo": "O Bom(Barda) Natal é uma iniciativa da Associação Quarteirão Criativo que reúne comércio independente, espaços culturais e comunidade local num programa de música, oficinas, conversas, visitas e exposições no Quarteirão Bombarda, no Porto. Na sua segunda edição, a programação decorre até 20 de dezembro, distribuída …",
+      "url": "https://www.forbespt.com/bombarda-natal-estreia-inauguracoes-dos-pequenitos-no-ultimo-fim-de-semana-antes-do-natal/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-as-mais-lidas-do-infofranchising-14-12",
+      "titulo": "As mais lidas do Infofranchising – 14/12 a 18/12",
+      "resumo": "Clique nos títulos para ler as notícias: Cavaleiro Machado – Depois de três décadas no franchising, quais são os erros que vejo as marcas continuarem a cometer? Formação online proporciona compreensão abrangente e aprofundada do sistema de franchising RE/MAX regista crescimento das vendas na periferia de Lisboa e id…",
+      "url": "https://www.infofranchising.pt/maislidas-1812/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-kfc-invierte-mas-de-4-500-millones",
+      "titulo": "KFC invierte más de $4.500 millones en su primer restaurante Autopollo en Colombia",
+      "resumo": "El establecimiento estará ubicado en el sur de Cali, será el número 19 de la cadena en la ciudad y generará más de 30 empleos",
+      "url": "https://www.larepublica.co/empresas/kfc-invierte-mas-de-4-500-millones-en-su-primer-restaurante-autopollo-en-colombia-4550109",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-18"
+    },
     {
       "id": "2026-12-18-cinco-tendencias-que-estao-a-redefinir-o",
       "titulo": "Cinco tendências que estão a redefinir o futuro da logística",
@@ -6021,107 +6117,6 @@
       "temas": [
         "compra-venda-ativo",
         "resultados"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-nestle-cresce-4-no-terceiro-trimestre-e",
-      "titulo": "Nestlé cresce 4% no terceiro trimestre e recupera vendas em volume na Europa",
-      "resumo": "A Nestlé registou um crescimento orgânico de 4% no terceiro trimestre de 2026, impulsionado sobretudo pela recuperação do crescimento interno real, que atingiu 2,8%, enquanto o efeito dos preços se situou em 1,1%. Na Europa, o grupo apresentou um crescimento orgânico de 1,2%, com a Península Ibérica entre os mercado…",
-      "url": "https://grandeconsumo.com/nestle-resultados-terceiro-trimestre-2026-volumes/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-apoio-domiciliario-e-o-motor-do-crescimento",
-      "titulo": "Apoio domiciliário é o motor do crescimento da Interdomicilio em Portugal",
-      "resumo": "A Interdomicilio, rede especializada em serviços domésticos e cuidados assistenciais, continua a reforçar a posição no mercado português e a impulsionar o crescimento da rede de franchising, através da abertura de novas unidades, do reforço da presença regional e da expansão do Serviço de Apoio Domiciliário (SAD), u…",
-      "url": "https://www.infofranchising.pt/interdomicilio-franchising/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao",
-        "franchising"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-la-redoute-reforca-expansao-em-espanha-e",
-      "titulo": "La Redoute reforça expansão em Espanha e mantém Portugal entre os principais mercados europeus",
-      "resumo": "A La Redoute abriu o seu primeiro showroom em Espanha, localizado em Barcelona, e admite avançar com um segundo espaço em Madrid, numa nova fase de expansão no mercado espanhol.",
-      "url": "https://www.distribuicaohoje.com/retalho/la-redoute-espanha/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-thinkpay-quer-simplificar-a-complexidade-dos-pagamentos",
-      "titulo": "Thinkpay quer simplificar a complexidade dos pagamentos nas empresas",
-      "resumo": "Os pagamentos deixaram de ser uma simples operação financeira para se tornarem uma componente estratégica da experiência do cliente e da competitividade das empresas. A Thinkpay reúne numa única plataforma todos os processos de pagamento e cobrança. Falámos com Paulo Vila Luz, cofundador e co-CEO, sobre a transforma…",
-      "url": "https://www.distribuicaohoje.com/branded-content/thinkpay-pagamentos/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-um-unico-parceiro-diferentes-mercados-qualquer-tecnologia",
-      "titulo": "Um único parceiro, diferentes mercados, qualquer tecnologia",
-      "resumo": "A internacionalização faz parte da estratégia de crescimento de um número cada vez maior de empresas. Para grandes grupos de retalho, instituições financeiras e diferentes intervenientes do setor dos pagamentos , operar em vários mercados abre novas oportunidades, mas introduz também um desafio: como manter o contro…",
-      "url": "https://www.distribuicaohoje.com/branded-content/unico-parceiro-mercados/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "logistica"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-o-checkout-ja-nao-e-o-que",
-      "titulo": "O checkout já não é o que era",
-      "resumo": "Os pagamentos sempre foram funcionais. Mas com o aumento da complexidade no retalho e a pressão crescente sobre as margens, a infraestrutura por detrás de cada transação tornou-se uma variável competitiva. É aí que a Viva.com, o primeiro Tech Bank da Europa para empresas, liga pagamentos, banca e financiamento numa …",
-      "url": "https://www.distribuicaohoje.com/branded-content/checkout-ja-nao-e-que-era/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-fusoes-e-aquisicoes-no-sul-da-europa",
-      "titulo": "Fusões e aquisições no Sul da Europa crescem 37% em valor",
-      "resumo": "O mercado de fusões e aquisições (M&A) do Sul da Europa registou um crescimento de 37% no primeiro semestre de 2026, para 147,7 mil milhões de euros, apesar de uma redução de 6% no número de operações, para 1.858. O conteúdo Fusões e aquisições no Sul da Europa crescem 37% em valor aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/fusoes-e-aquisicoes-no-sul-da-europa-crescem-37-em-valor/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "ma-operadores",
-        "aquisicoes"
-      ],
-      "data": "2026-10-22"
-    },
-    {
-      "id": "2026-10-22-sensei-leva-ia-para-alem-do-checkout",
-      "titulo": "Sensei leva IA para além do checkout numa nova loja Muffato Go no Brasil",
-      "resumo": "A Sensei, empresa portuguesa de retail intelligence, apresentou a sua tecnologia numa nova loja Muffato Go, em Curitiba, no Brasil, desenvolvido em parceria com o Grupo Muffato, um dos maiores grupos de distribuição alimentar brasileiros. O conteúdo Sensei leva IA para além do checkout numa nova loja Muffato Go no B…",
-      "url": "https://grandeconsumo.com/sensei-leva-ia-para-alem-do-checkout-numa-nova-loja-muffato-go-no-brasil/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-10-22"
     }
