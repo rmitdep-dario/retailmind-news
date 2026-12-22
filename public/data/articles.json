@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-21T14:31:30.947Z",
+  "updatedAt": "2026-12-22T13:39:33.321Z",
   "articles": [
+    {
+      "id": "2026-12-22-discount-e-luxo-em-sentidos-opostos-estudo",
+      "titulo": "Discount e luxo em sentidos opostos: Estudo aponta mudança nas prioridades de consumo",
+      "resumo": "Os operadores discount mantêm margens próximas de 5%, junto dos máximos da última década, enquanto as receitas do luxo recuam 4% em termos homólogos nos últimos 12 meses analisados. O contraste é destacado pela Allianz Research num relatório que identifica uma recuperação desigual da rentabilidade do retalho.",
+      "url": "https://www.distribuicaohoje.com/retalho/discount-luxo-estudo/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-retalho-cresceu-6-em-2025-e-faturou",
+      "titulo": "Retalho cresceu 6% em 2025 e faturou 95,8 mil milhões de euros",
+      "resumo": "O volume de negócios do comércio a retalho em Portugal aumentou 6% em 2025, atingindo 95,8 mil milhões de euros, segundo dados do Instituto Nacional de Estatística (INE) , divulgados a 21 de dezembro. O valor acrescentado bruto (VAB) cresceu 6,4%, para 15,4 mil milhões de euros.",
+      "url": "https://www.distribuicaohoje.com/retalho/retalho-2025/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-poundland-encontra-comprador-apos-entrada-em-insolvencia",
+      "titulo": "Poundland encontra comprador após entrada em insolvência",
+      "resumo": "Um veículo de investimento liderado por Salim Patel adquiriu o negócio britânico da Poundland, após a entrada em administração por insolvência. O conteúdo Poundland encontra comprador após entrada em insolvência aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/poundland-venda-comprador-insolvencia-2026/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "investidores",
+        "aquisicoes"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-retalho-e-o-quarto-sector-mais-afetado",
+      "titulo": "Retalho é o quarto sector mais afetado pelos ciberataques",
+      "resumo": "A distribuição representa cerca de 11% dos ataques informáticos, segundo dados recuperados pela Allianz Trade. A crescente digitalização das operações aumenta a exposição a incidentes capazes de comprometer as vendas, a logística e a reputação das empresas. O conteúdo Retalho é o quarto sector mais afetado pelos cib…",
+      "url": "https://grandeconsumo.com/retalho-ciberataques-ciberseguranca-riscos-digitais/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-agrial-e-terrena-criam-a-maior-cooperativa",
+      "titulo": "Agrial e Terrena criam a maior cooperativa agrícola francesa",
+      "resumo": "A fusão entre a Agrial e a Terrena foi aprovada a 18 de dezembro, dando origem à Orizera, que passa a ser a maior cooperativa agrícola de França. O conteúdo Agrial e Terrena criam a maior cooperativa agrícola francesa aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/agrial-e-terrena-criam-a-maior-cooperativa-agricola-francesa/",
+      "fonte": "Grande Consumo",
+      "pais": "Internacional",
+      "temas": [
+        "ma-operadores"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-ponte-vertical-reforca-presenca-da-marca-holandesa",
+      "titulo": "Ponte Vertical reforça presença da marca holandesa Daelmans no mercado nacional",
+      "resumo": "A Ponte Vertical reforça a presença da marca holandesa Daelmans em Portugal com duas referências de Stroopwafels: a versão clássica de 230g e a mini de 200g. Com duas finas bolachas waffle e recheio de caramelo, são ideais para acompanhar café ou chá. O conteúdo Ponte Vertical reforça presença da marca holandesa Dae…",
+      "url": "https://grandeconsumo.com/ponte-vertical-reforca-presenca-da-marca-holandesa-daelmans-no-mercado-nacional/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-venda-de-carros-el-tricos-aumentam-61",
+      "titulo": "Venda de carros el�tricos aumentam 61% em novembro na Uni�o Europeia",
+      "resumo": "Os el�tricos ganharam 7,3 pontos percentuais de quota de mercado neste per�odo, passando de 16,9% para 24,2%, com mais de 2,5 milh�es de unidades matriculadas (+51,4%).",
+      "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/venda-de-carros-eletricos-aumentam-61-em-novembro-na-uniao-europeia",
+      "fonte": "Jornal de Negócios",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-primor-abriu-mais-uma-loja-na-margem",
+      "titulo": "Primor abriu mais uma loja na Margem Sul com centenas de produtos de beleza",
+      "resumo": "Os fãs de maquilhagem, perfumes e produtos de beleza que vivem na Margem Sul têm um novo espaço para fazer as compras. A Primor abriu esta terça-feira, 22 de dezembro, uma loja no Fórum Montijo. O espaço conta com 712 metros quadrados e é inteiramente dedicado ao universo da perfumaria, cosmética e cuidados pessoais…",
+      "url": "https://www.nit.pt/compras/beleza/primor-abriu-mais-uma-loja-na-margem-sul-com-centenas-de-produtos-de-beleza",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-us-eu-canada-trade-deals-to-open",
+      "titulo": "US, EU, Canada trade deals to open access to USD 60 trillion market: Goyal",
+      "resumo": "The agreements are expected to open markets worth more than USD 1 trillion in labour-intensive sectors alone, benefiting textiles, leather, footwear, gems and jewellery, toys and marine products. India has also secured improved access for agricultural exports, services and professional mobility, while retaining prot…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/us-eu-canada-trade-deals-to-open-access-to-usd-60-trillion-market-goyal/136937436",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-bruxelas-aprova-plano-do-aliexpress-para-combater",
+      "titulo": "Bruxelas aprova plano do AliExpress para combater venda de produtos ilegais",
+      "resumo": "A Comissão Europeia aceitou o plano de ação apresentado pelo AliExpress para corrigir infrações ao Regulamento dos Serviços Digitais (DSA), relacionadas com a venda de produtos ilegais na plataforma. O conteúdo Bruxelas aprova plano do AliExpress para combater venda de produtos ilegais aparece primeiro em Grande Con…",
+      "url": "https://grandeconsumo.com/bruxelas-aprova-plano-do-aliexpress-para-combater-venda-de-produtos-ilegais/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-caixabank-prepara-aquisicao-da-cetelem-portugal-por",
+      "titulo": "CaixaBank prepara aquisição da Cetelem Portugal por 620 milhões de euros e ambiciona liderança no crédito ao consumo",
+      "resumo": "A aquisição do negócio de crédito ao consumo da Cetelem Portugal permitirá ao Grupo CaixaBank triplicar a sua quota de mercado e reforçar a presença no financiamento das compras no retalho. O conteúdo CaixaBank prepara aquisição da Cetelem Portugal por 620 milhões de euros e ambiciona liderança no crédito ao consumo…",
+      "url": "https://grandeconsumo.com/caixabank-aquisicao-cetelem-portugal-credito-consumo/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "aquisicoes"
+      ],
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-investimento-mundial-em-publicidade-devera-crescer-12",
+      "titulo": "Investimento mundial em publicidade deverá crescer 12,5% em 2026, mas abrandar em 2027",
+      "resumo": "O investimento mundial em publicidade deverá crescer 12,5% em 2026, atingindo 1,35 biliões de dólares, segundo a WARC Media. As redes sociais lideram a expansão, impulsionadas pelo desempenho das plataformas, pela inteligência artificial e por grandes eventos. O crescimento deverá abrandar para 7,9% em 2027, antes d…",
+      "url": "https://grandeconsumo.com/investimento-publicidade-mundial-warc-2026-2027/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao",
+        "investidores"
+      ],
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-ecox-celebra-10-anos-com-crescimento-anual",
+      "titulo": "EcoX celebra 10 anos com crescimento anual da faturação na ordem dos 20%",
+      "resumo": "A marca de detergentes da MSTN conta com mais de 40 referências e afirma ter valorizado mais de 26 mil litros de óleo alimentar usado. O conteúdo EcoX celebra 10 anos com crescimento anual da faturação na ordem dos 20% aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/ecox-dez-anos-crescimento-economia-circular/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-formacao-online-proporciona-compreensao-abrangente-e-aprofundada",
+      "titulo": "Formação online proporciona compreensão abrangente e aprofundada do sistema de franchising",
+      "resumo": "Se é um empreendedor nato, então a Jornada de Franchising é para sí! Vamos torna-lo num SUPEREMPREENDEDOR num dos mercados que mais tem crescido ao longo dos anos, o mercado do Franchising. Na Jornada de Franchising vai encontrar tudo o que precisa para se tornar num mestre do Franchising. Aulas 100% online abordam …",
+      "url": "https://www.infofranchising.pt/curso-online-franchising/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-21"
+    },
     {
       "id": "2026-12-21-compras-com-ia-consumidores-valorizam-confianca-mas",
       "titulo": "Compras com IA: consumidores valorizam confiança, mas resistem a delegar decisões",
@@ -5946,177 +6116,6 @@
         "investidores"
       ],
       "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-nueva-multinacional-de-tecnologia-llega-a-colombia",
-      "titulo": "Nueva multinacional de tecnología llega a Colombia tras recibir inversión de US$180 millones",
-      "resumo": "Una multinacional de tecnología aterriza en Colombia y busca transformar las decisiones de compra y venta en el comercio.",
-      "url": "https://www.valoraanalitik.com/nueva-multinacional-de-tecnologia-llega-a-colombia-tras-recibir-inversion-de-us180-millones/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "marca-internacional-pt",
-        "investidores"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-queremos-entrar-em-mais-insignias-dentro-e",
-      "titulo": "“Queremos entrar em mais insígnias, dentro e fora de Portugal”",
-      "resumo": "A INOKEM está a reforçar a presença na grande distribuição, numa estratégia que passa pelo desenvolvimento de gamas exclusivas para diferentes insígnias e pela expansão dos seus canais de venda. Depois das parcerias com o Lidl, através da gama LIM, e com o Auchan, com a gama BEE, a empresa pretende alargar a distrib…",
-      "url": "https://www.distribuicaohoje.com/retalho/inokem-portugal-retalho/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "investidores"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-barcelona-wine-week-destaca-vinhos-de-guarda",
-      "titulo": "Barcelona Wine Week destaca vinhos de guarda em 2027",
-      "resumo": "Salão espanhol regressa de 8 a 10 de fevereiro, com provas, debates sobre os desafios do sector e a estreia de um fórum dedicado à restauração O conteúdo Barcelona Wine Week destaca vinhos de guarda em 2027 aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/barcelona-wine-week-destaca-vinhos-de-guarda-em-2027/",
-      "fonte": "Grande Consumo",
-      "pais": "Espanha",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-frusoal-investe-515-mil-euros-em-laboratorio",
-      "titulo": "Frusoal investe 515 mil euros em laboratório de investigação para a citricultura",
-      "resumo": "A Frusoal apresentou o Laboratório Frusoal InovCitrus, um centro de investigação e desenvolvimento (I&D) dedicado à citricultura, com um investimento de 515 mil euros. O conteúdo Frusoal investe 515 mil euros em laboratório de investigação para a citricultura aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/frusoal-investe-515-mil-euros-em-laboratorio-de-investigacao-para-a-citricultura/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-revolut-prepara-plataforma-de-investimento-em-empresas",
-      "titulo": "Revolut prepara plataforma de investimento em empresas privadas",
-      "resumo": "Nova plataforma, prevista para 2027, permitirá a investidores elegíveis aceder a empresas tecnológicas não cotadas através da aplicação da fintech O conteúdo Revolut prepara plataforma de investimento em empresas privadas aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/revolut-prepara-plataforma-de-investimento-em-empresas-privadas/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-logipack-regressa-a-lisboa-para-debater-inovacao",
-      "titulo": "LOGIPACK regressa a Lisboa para debater inovação na embalagem e logística",
-      "resumo": "A 2.ª edição da LOGIPACK – Feira Internacional de Logística e Embalagem realiza-se de 27 a 29 de outubro, no Pavilhão do Rio do Centro de Congressos de Lisboa. O conteúdo LOGIPACK regressa a Lisboa para debater inovação na embalagem e logística aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/logipack-regressa-a-lisboa-para-debater-inovacao-na-embalagem-e-logistica/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-india-dutch-port-authorities-weigh-digital-push",
-      "titulo": "India, Dutch port authorities weigh digital push to boost logistics: Piyush Goyal",
-      "resumo": "Commerce and industry minister Piyush Goyal and Port of Rotterdam CEO Boudewijn Siemons held discussions on advancing port-led growth, logistics efficiency, supply chain connectivity and unlocking new opportunities for trade and investment.",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/india-dutch-port-authorities-weigh-digital-push-to-boost-logistics-piyush-goyal/135201536",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "logistica",
-        "investidores"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-24-a-marca-portuguesa-que-esta-a-conquistar",
-      "titulo": "A marca portuguesa que está a conquistar os consumidores vai abrir duas novas lojas em apenas uma semana",
-      "resumo": "A marca portuguesa de moda masculina Zolf vai inaugurar duas novas lojas até ao final de outubro, em Penafiel e Vila do Conde, elevando para sete o número de espaços próprios em Portugal.",
-      "url": "https://marketeer.sapo.pt/a-marca-portuguesa-que-esta-a-conquistar-os-consumidores-vai-abrir-duas-novas-lojas-em-apenas-uma-semana/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-24"
-    },
-    {
-      "id": "2026-10-24-paris-fecha-portas-este-sabado-museus-lojas",
-      "titulo": "Paris fecha portas este sábado: museus, lojas Apple e grandes eventos cancelados por receio de violência",
-      "resumo": "Paris prepara-se para um sábado marcado pelo encerramento de alguns dos seus espaços mais conhecidos",
-      "url": "https://executivedigest.sapo.pt/paris-fecha-portas-este-sabado-museus-lojas-apple-e-grandes-eventos-cancelados-por-receio-de-violencia/",
-      "fonte": "Executive Digest",
-      "pais": "Portugal",
-      "temas": [
-        "loja-encerrada"
-      ],
-      "data": "2026-10-24"
-    },
-    {
-      "id": "2026-10-23-asus-lanca-zenbook-14-e-estreia-pop",
-      "titulo": "ASUS lança Zenbook 14 e estreia Pop-Up Store em Portugal",
-      "resumo": "A ASUS lançou em Portugal o novo Zenbook 14, a mais recente evolução da sua gama premium de portáteis Zenbook. O equipamento combina materiais inovadores, um design renovado e funcionalidades baseadas em inteligência artificial (IA). O conteúdo ASUS lança Zenbook 14 e estreia Pop-Up Store em Portugal aparece primeir…",
-      "url": "https://grandeconsumo.com/asus-lanca-zenbook-14-e-estreia-pop-up-store-em-portugal/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-23"
-    },
-    {
-      "id": "2026-10-23-noori-leva-sushi-a-uma-nova-loja",
-      "titulo": "Noori leva sushi a uma nova loja na Margem Sul. E prepara mais aberturas",
-      "resumo": "O Noori reforçou a sua presença na Margem Sul, com a abertura de uma nova loja. A marca portuguesa de sushi mantém o plano de expansão e prevê abrir, pelo menos, mais três espaços até ao final de 2026.",
-      "url": "https://marketeer.sapo.pt/noori-leva-sushi-a-uma-nova-loja-na-margem-sul-e-prepara-mais-aberturas/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-23"
-    },
-    {
-      "id": "2026-10-23-arranca-a-expofranchise-2026-a-maior-feira",
-      "titulo": "Arranca a EXPOFRANCHISE 2026, a maior feira de empreendedorismo e franchising da Península Ibérica, promovida pela Associação Portuguesa de Franchising",
-      "resumo": "A EXPOFRANCHISE 2026 já está com as portas abertas! A EXPOFRANCHISE 2026, a maior feira de empreendedorismo e franchising da Península Ibérica, promovida pela Associação Portuguesa de Franchising, tem lugar nos dias 23 e 24 de outubro, no Pátio da Galé, em Lisboa. A 29ª edição da EXPOFRANCHISE reunirá marcas naciona…",
-      "url": "https://www.infofranchising.pt/expofranchise2026/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "franchising"
-      ],
-      "data": "2026-10-23"
-    },
-    {
-      "id": "2026-10-23-francisco-gutierrez-portugal-continua-a-ser-um",
-      "titulo": "Francisco Gutiérrez: Portugal “continua a ser um mercado estratégico para a Scalpers”",
-      "resumo": "A abertura da nova loja da Scalpers na Rua de Santa Catarina, no Porto, marca uma nova etapa na presença da marca em Portugal. O espaço, instalado num edifício histórico reabilitado, é a 20.ª loja da insígnia no mercado nacional e a sexta na região do Porto, reforçando a aposta em localizações de rua com maior capac…",
-      "url": "https://www.distribuicaohoje.com/retalho/portugal-mercado-scalpers/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-23"
-    },
-    {
-      "id": "2026-10-23-mastercard-leva-first-party-trust-a-europa",
-      "titulo": "Mastercard leva First-Party Trust à Europa contra devoluções indevidas",
-      "resumo": "A Mastercard vai alargar à Europa o First-Party Trust, um programa que ajuda comerciantes e bancos a distinguir a fraude dos casos em que os próprios titulares de cartões contestam compras que realmente fizeram. A expansão a todo o mercado europeu está prevista para julho de 2027.",
-      "url": "https://www.distribuicaohoje.com/pagamentos/first-party-trust/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-23"
     }
   ]
 }
