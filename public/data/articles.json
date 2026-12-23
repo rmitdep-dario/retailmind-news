@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-22T13:39:33.321Z",
+  "updatedAt": "2026-12-23T13:17:12.310Z",
   "articles": [
+    {
+      "id": "2026-12-23-europa-quer-acelerar-pagamentos-internacionais-mas-persistem",
+      "titulo": "Europa quer acelerar pagamentos internacionais, mas persistem obstáculos na etapa final",
+      "resumo": "Cerca de 80% do tempo de processamento dos pagamentos transfronteiriços decorre entre a chegada da transação à instituição financeira do beneficiário e a disponibilização dos fundos ao destinatário final, segundo a Swift .",
+      "url": "https://www.distribuicaohoje.com/pagamentos/pagamentos-internacionais-2/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-empack-porto-ja-tem-65-do-espaco",
+      "titulo": "Empack Porto já tem 65% do espaço reservado",
+      "resumo": "11.ª edição da feira de embalagem, logística e automação regressa à Exponor a 28 e 29 de abril, com 61 expositores inscritos O conteúdo Empack Porto já tem 65% do espaço reservado aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/empack-porto-ja-tem-65-do-espaco-reservado/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-emea-novas-marcas-ocupam-o-espaco-deixado",
+      "titulo": "EMEA: novas marcas ocupam o espaço deixado pelo tabaco no desporto",
+      "resumo": "Investimento das marcas de bens de consumo manteve-se estável entre 2020 e 2025, mas novas categorias ganharam espaço no mercado O conteúdo EMEA: novas marcas ocupam o espaço deixado pelo tabaco no desporto aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/emea-novas-marcas-ocupam-o-espaco-deixado-pelo-tabaco-no-desporto/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-house-shine-destaca-o-franchising-como-alternativa",
+      "titulo": "House Shine destaca o franchising como alternativa para empreender no setor das limpezas",
+      "resumo": "A procura regular por serviços profissionais de limpeza apresenta oportunidades para quem pretende criar o seu próprio negócio. A House Shine destaca as vantagens de integrar uma rede de franchising, mas também os fatores que devem ser considerados antes de investir no setor. A regularidade com que famílias e empres…",
+      "url": "https://www.infofranchising.pt/como-abrir-uma-empresa-de-limpeza-em-portugal/",
+      "fonte": "Portal do Franchising",
+      "pais": "Portugal",
+      "temas": [
+        "franchising"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-celebrity-cruises-anuncia-nova-geracao-de-navios",
+      "titulo": "Celebrity Cruises anuncia nova geração de navios com estreia prevista para 2031",
+      "resumo": "A Celebrity Cruises anunciou o desenvolvimento de uma nova classe de navios, denominada Nirvana, cuja primeira unidade deverá entrar em serviço em 2031. O conteúdo Celebrity Cruises anuncia nova geração de navios com estreia prevista para 2031 aparece primeiro em Ambitur .",
+      "url": "https://www.ambitur.pt/celebrity-cruises-anuncia-nova-geracao-de-navios-com-estreia-prevista-para-2031/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-eurostars-reforca-presenca-na-alemanha-com-aquisicao",
+      "titulo": "Eurostars reforça presença na Alemanha com aquisição de emblemático hotel de luxo em Berlim",
+      "resumo": "A Eurostars Hotel Company, cadeia hoteleira do Grupo Hotusa, anunciou a aquisição do The Regent Berlin, um hotel de cinco estrelas O conteúdo Eurostars reforça presença na Alemanha com aquisição de emblemático hotel de luxo em Berlim aparece primeiro em Ambitur .",
+      "url": "https://www.ambitur.pt/eurostars-reforca-presenca-na-alemanha-com-aquisicao-de-emblematico-hotel-de-luxo-em-berlim/",
+      "fonte": "Ambitur",
+      "pais": "Internacional",
+      "temas": [
+        "marca-expansao",
+        "aquisicoes"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-the-partnership-era-of-retail-why-collaboration",
+      "titulo": "The Partnership Era of Retail: Why Collaboration Is Shaping the Future of the Industry",
+      "resumo": "In Mumbai in March 2027, the Great India Retail Summit will offer a practical forum for businesses navigating shifting consumer expectations. Retailers, brands, mall developers and solution providers can consider how joint efforts support digital operations, broader customer reach, coordinated logistics and stronger…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/the-partnership-era-of-retail-why-collaboration-is-shaping-the-future-of-the-industry/136975050",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "logistica",
+        "promotores"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-migsun-group-leases-82-665-sq-ft",
+      "titulo": "Migsun Group leases 82,665 sq. ft. retail space to Landmark Group at Rohini project for Rs 17 crore annual rental",
+      "resumo": "The arrangement is structured as a 12-year lease with a revenue-sharing model that varies across brands and lease years. From the third year onwards, the revenue-share rates will range between 8 per cent and 15 per cent, depending on the brand. The annual rental value of approximately Rs 17 crore adds to the project…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/migsun-group-leases-82665-sq-ft-retail-space-to-landmark-group-at-rohini-project-for-rs-17-crore-annual-rental/136974905",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-foton-continua-expansao-em-portugal",
+      "titulo": "Foton continua expansão em Portugal",
+      "resumo": "A Foton Portugal termina 2026 com uma rede de 20 pontos de venda em Portugal, reforçada pela integração da Motorpor, Triauto e Autoviação Micaelense. A expansão garante cobertura no continente e nas ilhas, disponibilizando vendas, assistência técnica e peças, e sustenta a estratégia de crescimento e desenvolvimento …",
+      "url": "https://grandeconsumo.com/foton-continua-expansao-em-portugal/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-22"
+    },
     {
       "id": "2026-12-22-discount-e-luxo-em-sentidos-opostos-estudo",
       "titulo": "Discount e luxo em sentidos opostos: Estudo aponta mudança nas prioridades de consumo",
@@ -6006,116 +6116,6 @@
         "investidores"
       ],
       "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-27-ifc-aposta-em-agronegocio-turismo-e-logistica",
-      "titulo": "IFC aposta em agronegócio, turismo e logística para crescimento económico na África lusófona",
-      "resumo": "O diretor regional da Corporação Financeira Internacional (IFC) para a África Ocidental e Sahel disse à Lusa que a organização aposta no agronegócio, turismo e logística como setores capazes de impulsionar emprego e crescimento económico na África lusófona. “O agronegócio e o turismo são setores focais no BM [Banco …",
-      "url": "https://www.forbespt.com/ifc-aposta-em-agronegocio-turismo-e-logistica-para-crescimento-economico-na-africa-lusofona/",
-      "fonte": "Forbes Portugal",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-frisby-espana-asegura-que-hay-colombianos-interesados",
-      "titulo": "Frisby España asegura que hay colombianos interesados en adquirir sus franquicias",
-      "resumo": "El CEO de la sociedad española dijo que el pleito con Frisby Colombia puede tardar 10 años y ellos seguirán expandiéndose",
-      "url": "https://www.larepublica.co/empresas/frisby-espana-asegura-que-hay-colombianos-interesados-en-sus-franquicias-4512134",
-      "fonte": "La República",
-      "pais": "Espanha",
-      "temas": [
-        "franchising"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-investimento-em-tecnologia-nao-garante-diferenciacao-na",
-      "titulo": "Investimento em tecnologia não garante diferenciação na experiência de cliente, revela estudo",
-      "resumo": "Apenas cerca de 20% das empresas consideram oferecer uma experiência do cliente significativamente superior à da concorrência, apesar de uma década de investimento em automação, análise de dados e canais digitais, conclui um estudo da Foundever em parceria com a ISG.",
-      "url": "https://www.distribuicaohoje.com/customer-experience/experiencia-do-cliente-2/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-stef-aumenta-faturacao-em-12-no-terceiro",
-      "titulo": "STEF aumenta faturação em 12% no terceiro trimestre",
-      "resumo": "Grupo de transporte e logística alimentar alcançou 1.454,7 milhões de euros em receitas, impulsionado pelo crescimento internacional e pelos fluxos em Portugal O conteúdo STEF aumenta faturação em 12% no terceiro trimestre aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/stef-aumenta-faturacao-em-12-no-terceiro-trimestre/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "logistica",
-        "resultados"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-pmi-gera-343-mil-milhoes-de-euros",
-      "titulo": "PMI gera 343 mil milhões de euros na UE",
-      "resumo": "Estudo da EY-Parthenon destaca o papel da Tabaqueira nas exportações portuguesas, no emprego e no investimento em inteligência artificial O conteúdo PMI gera 343 mil milhões de euros na UE aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/pmi-gera-343-mil-milhoes-de-euros-na-ue/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-proenca-de-carvalho-abre-escritorio-no-porto",
-      "titulo": "Proença de Carvalho abre escritório no Porto e integra dois novos sócios",
-      "resumo": "A Proença de Carvalho abriu um novo escritório na cidade do Porto, localizado na zona da Boavista. Paralelamente, integrou como sócios Miguel Gonzalez Amado, que assumirá a coordenação do escritório do Porto, e Pedro Duarte Batista, ambos transitam da Vieira de Almeida. “A abertura do escritório no Porto é a respost…",
-      "url": "https://eco.sapo.pt/2026/10/27/proenca-de-carvalho-abre-escritorio-no-porto-e-integra-dois-novos-socios/",
-      "fonte": "ECO",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "escritorios"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-27-funcionarios-presos-em-cabos-e-papelada-a",
-      "titulo": "Funcionários presos em cabos e papelada: a campanha que mostra o pesadelo dos escritórios antes da chegada da IA",
-      "resumo": "Funcionários amontoados entre cabos, computadores e pilhas de documentos dão o mote à nova campanha global da Factorial. Com humor e uma situação levada ao absurdo, a empresa espanhola de software quer mostrar como a desorganização e a informação dispersa podem bloquear o trabalho nas empresas.",
-      "url": "https://marketeer.sapo.pt/funcionarios-presos-em-cabos-e-papelada-a-campanha-que-mostra-o-pesadelo-dos-escritorios-antes-da-chegada-da-ia/",
-      "fonte": "Marketeer",
-      "pais": "Espanha",
-      "temas": [
-        "escritorios"
-      ],
-      "data": "2026-10-27"
-    },
-    {
-      "id": "2026-10-26-grupo-stef-aumenta-volume-de-negocios-em",
-      "titulo": "Grupo STEF aumenta volume de negócios em 12% no terceiro trimestre",
-      "resumo": "O Grupo STEF registou um volume de negócios de 1.454,7 milhões de euros no terceiro trimestre de 2026, um aumento de 12% face ao mesmo período do ano anterior (10,4% numa base comparável), impulsionado pelo crescimento da atividade internacional.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/grupo-stef/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-26"
-    },
-    {
-      "id": "2026-10-26-ministro-da-economia-visita-instalacoes-da-frutorra",
-      "titulo": "Ministro da Economia visita instalações da Frutorra em Condeixa-a-Nova",
-      "resumo": "O Ministro da Economia e da Coesão Territorial, Manuel Castro Almeida, visitou a Frutorra, em Condeixa-a-Nova, no âmbito da Agenda de Proximidade Empresarial. A empresa investiu 10 milhões de euros numa nova unidade industrial de 7.000 m², reforçando a capacidade produtiva, a inovação tecnológica e a eficiência. Fun…",
-      "url": "https://grandeconsumo.com/ministro-da-economia-visita-instalacoes-da-frutorra-em-condeixa-a-nova/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-26"
     }
   ]
 }
