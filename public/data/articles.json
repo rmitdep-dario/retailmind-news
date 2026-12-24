@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-23T13:17:12.310Z",
+  "updatedAt": "2026-12-24T13:27:06.097Z",
   "articles": [
+    {
+      "id": "2026-12-24-retail-traders-flock-to-xerox-kodak-as",
+      "titulo": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
+      "resumo": "Sentiment on Wednesday for Xerox was \"extremely bullish\" on retail investor-focused website Stocktwits.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/retail-traders-flock-to-xerox-kodak-as-cyberattacks-revive-analog-bets/137001683",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-india-eu-trade-pact-opens-european-markets",
+      "titulo": "India-EU trade pact opens European markets for Jharkhand artisans: BJP Jharkhand general secretary",
+      "resumo": "He said tribal art, handicraft, agricultural produce and products manufactured by MSMEs in Jharkhand could find new markets in Europe, creating avenues for employment and entrepreneurship.",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/india-eu-trade-pact-opens-european-markets-for-jharkhand-artisans-bjp-jharkhand-general-secretary/137001590",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24-india-s-trade-deals-could-put-6",
+      "titulo": "India's trade deals could put $6.6 billion more on the export map: ICRA",
+      "resumo": "ICRA estimates new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031. Exports could reach USD 65.7 billion by FY2031, compared with USD 59.1 billion under the trend growth scenario. Textiles and apparel may generate 58 per cent of gains, while sector expansion co…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/137001477",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-24"
+    },
+    {
+      "id": "2026-12-23-amazon-muda-de-estrategia-e-abre-portas",
+      "titulo": "Amazon muda de estratégia e abre portas a agentes externos de IA",
+      "resumo": "A Amazon anunciou uma parceria com a startup Instinct para integrar recomendações de produtos do seu assistente de compras, Alexa for Shopping, numa plataforma externa de inteligência artificial (IA). O acordo assinala uma mudança na estratégia da gigante do comércio eletrónico, que até agora tinha restringido o ace…",
+      "url": "https://www.distribuicaohoje.com/retalho/amazon-agentes-ia/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-del-monte-anuncia-mudanca-de-lideranca-apos",
+      "titulo": "Del Monte anuncia mudança de liderança após 30 anos",
+      "resumo": "A norte-americana Del Monte nomeou Mohammed Abbas como novo diretor executivo (CEO), cargo que assumirá a 4 de janeiro de 2027. O gestor sucede a Mohammad Abu-Ghazaleh, que deixa a liderança da empresa agroalimentar após três décadas como presidente e CEO.",
+      "url": "https://www.distribuicaohoje.com/producao/del-monte/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "ceo-direcao"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-retalho-em-expansao-lidl-continente-e-burger",
+      "titulo": "Retalho em expansão: Lidl, Continente e Burger King fecham o ano com novas aberturas",
+      "resumo": "O retalho continua a apostar na expansão da sua presença física em Portugal, com novas aberturas nos segmentos alimentar, da moda, da beleza e da restauração. Do Meu Super ao Lidl, passando pela Auchan, Continente, Decenio, Primor e Burger King, várias insígnias reforçam as suas redes de espaços comerciais em difere…",
+      "url": "https://www.distribuicaohoje.com/retalho/retalho-em-expansao-64/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-stay-hotels-inicia-nova-fase-de-crescimento",
+      "titulo": "STAY HOTELS inicia nova fase de crescimento com abertura da maior unidade da cadeia",
+      "resumo": "A STAY HOTELS inaugurou o STAY HOTEL Lisboa Vasco da Gama, a maior unidade do seu portefólio, com 125 quartos. O conteúdo STAY HOTELS inicia nova fase de crescimento com abertura da maior unidade da cadeia aparece primeiro em Ambitur .",
+      "url": "https://www.ambitur.pt/stay-hotels-inicia-nova-fase-de-crescimento-com-abertura-da-maior-unidade-da-cadeia/",
+      "fonte": "Ambitur",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-23"
+    },
     {
       "id": "2026-12-23-europa-quer-acelerar-pagamentos-internacionais-mas-persistem",
       "titulo": "Europa quer acelerar pagamentos internacionais, mas persistem obstáculos na etapa final",
@@ -6031,91 +6115,6 @@
         "resultados"
       ],
       "data": "2026-10-29"
-    },
-    {
-      "id": "2026-10-28-mercado-logistico-89-das-empresas-preveem-mais",
-      "titulo": "Mercado logístico: 89% das empresas preveem mais necessidades de energia",
-      "resumo": "A procura no mercado logístico europeu mantém-se, mas está mais exigente, com a energia a tornar-se fator decisivo nas escolhas das empresas. Segundo o European Logistics Census 2026, da BGRE, antiga Brookfield Properties, e da Savills , 89% dos ocupantes preveem um aumento das necessidades de potência elétrica nos …",
-      "url": "https://www.distribuicaohoje.com/supply-chain/mercado-logistico-2/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "logistica"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-arturo-calle-invierte-2-045-millones-para",
-      "titulo": "Arturo Calle invierte $2.045 millones para renovar tienda en centro comercial de Barranquilla: incorpora concepto por primera vez en el país",
-      "resumo": "Esta reapertura responde a la evolución de marca para proyectar una imagen más moderna y contemporánea.",
-      "url": "https://www.valoraanalitik.com/arturo-calle-invierte-2-045-millones-para-renovar-tienda-en-centro-comercial-de-barranquilla-incorpora-concepto-por-primera-vez-en-el-pais/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-delta-cafes-inaugura-espaco-em-lisboa-para",
-      "titulo": "Delta Cafés inaugura espaço em Lisboa para reforçar ligação aos consumidores",
-      "resumo": "A Delta Cafés inaugurou o Delta Coffee Club, um espaço pop-up no centro de Lisboa pensado para transformar o café em ponto de partida para experiências que cruzam cultura, entretenimento, bem-estar e criatividade.",
-      "url": "https://www.distribuicaohoje.com/customer-experience/delta-coffee-club/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-geracao-x-quer-pagamentos-flexiveis-sem-abandonar",
-      "titulo": "Geração X quer pagamentos flexíveis sem abandonar os cartões",
-      "resumo": "A Geração X continua a privilegiar os cartões tradicionais e os bancos já estabelecidos, mas mostra abertura a formas mais flexíveis de pagar e de receber dinheiro, conclui um relatório da PYMNTS Intelligence dirigido ao mercado dos Estados Unidos da América (EUA).",
-      "url": "https://www.distribuicaohoje.com/pagamentos/geracao-x/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Internacional",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-delta-cafes-abre-coffee-club-no-centro",
-      "titulo": "Delta Cafés abre Coffee Club no centro de Lisboa",
-      "resumo": "A Delta Cafés inaugurou o Delta Coffee Club, um espaço temporário na Calçada Ribeiro Santos, n.º 31, em Lisboa, dedicado a iniciativas que cruzam cultura, entretenimento, criatividade e bem-estar. O conteúdo Delta Cafés abre Coffee Club no centro de Lisboa aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/delta-cafes-abre-coffee-club-no-centro-de-lisboa/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-sergio-rebollo-assume-direcao-geral-da-electrolux",
-      "titulo": "Sergio Rebollo assume direção-geral da Electrolux para Portugal e Espanha",
-      "resumo": "O Grupo Electrolux nomeou Sergio Rebollo como novo diretor-geral para Portugal e Espanha, com efeito a partir de 3 de novembro de 2026. O conteúdo Sergio Rebollo assume direção-geral da Electrolux para Portugal e Espanha aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/sergio-rebollo-assume-direcao-geral-da-electrolux-para-portugal-e-espanha/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "ceo-direcao"
-      ],
-      "data": "2026-10-28"
-    },
-    {
-      "id": "2026-10-28-magural-oporto-hotel-abre-no-porto-com",
-      "titulo": "Magural Oporto Hotel abre no Porto com investimento de 20 milhões de euros",
-      "resumo": "O Magural Oporto Hotel, unidade de quatro estrelas do Grupo Magural Hotels, iniciou a sua atividade no Porto, em regime de soft opening, após um investimento de cerca de 20 milhões de euros. O hotel dispõe de 120 quartos e seis suites e emprega atualmente 50 colaboradores, estando previsto o reforço da equipa a curt…",
-      "url": "https://www.ambitur.pt/magural-oporto-hotel-abre-no-porto-com-investimento-de-20-milhoes-de-euros/",
-      "fonte": "Ambitur",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja",
-        "investidores"
-      ],
-      "data": "2026-10-28"
     }
   ]
 }
