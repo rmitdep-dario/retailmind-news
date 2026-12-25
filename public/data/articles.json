@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T13:27:06.097Z",
+  "updatedAt": "2026-12-25T13:15:52.079Z",
   "articles": [
+    {
+      "id": "2026-12-25-assocham-seeks-treds-enforcement-customs-amnesty-scheme",
+      "titulo": "ASSOCHAM seeks TReDS enforcement, customs amnesty scheme and surcharge rationalisation ahead of Budget",
+      "resumo": "For employment and dispute resolution, the industry body has proposed doubling the monthly salary ceiling under Section 146, formerly Section 80JJAA, from Rs 25,000 to Rs 50,000 and extending the provision to PF-compliant contractual employees. It has also sought issue-wise penalty immunity, restoration of revenue a…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/assocham-seeks-treds-enforcement-customs-amnesty-scheme-and-surcharge-rationalisation-ahead-of-budget/137031802",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-mercado-libre-cierra-un-ano-record-en",
+      "titulo": "Mercado Libre cierra un año récord en el que abrió cuatro nuevos centros logísticos",
+      "resumo": "La compañía cierra un año récord, con más de 98.000 vendedores mensuales, 1.900 tiendas oficiales y cuatro nuevos centros de distribución",
+      "url": "https://www.larepublica.co/empresas/mercado-libre-cierra-un-ano-record-con-cuatro-nuevos-centros-logisticos-4554043",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-24"
+    },
     {
       "id": "2026-12-24-retail-traders-flock-to-xerox-kodak-as",
       "titulo": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
@@ -6089,30 +6113,6 @@
       "pais": "Portugal",
       "temas": [
         "marca-expansao"
-      ],
-      "data": "2026-10-29"
-    },
-    {
-      "id": "2026-10-29-mcdonald-s-abre-restaurante-em-almeirim-ja",
-      "titulo": "McDonald’s abre restaurante em Almeirim. Já são 223 restaurantes da marca em Portugal",
-      "resumo": "Abriu em Almeirim o primeiro restaurante McDonald’s, um novo ponto de encontro que traz à comunidade local mais dinamismo, novas oportunidades de emprego e uma nova opção de lazer para visitantes e famílias da região. A abertura consolida a presença da marca no país, onde atinge a marca de 223 restaurantes em Portug…",
-      "url": "https://www.infofranchising.pt/mcdonalds-almeirim/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-29"
-    },
-    {
-      "id": "2026-10-29-lucros-da-jeronimo-martins-caem-14-5",
-      "titulo": "Lucros da Jerónimo Martins caem 14,5% para 414 milhões de euros nos primeiros nove meses",
-      "resumo": "A Jerónimo Martins fechou os primeiros nove meses de 2026 com uma quebra de 14,5% nos lucros, para 414 milhões de euros, e um crescimento de 4,8% nas vendas, para 27,82 mil milhões de euros, informou a dona do Pingo Doce em comunicado de imprensa.",
-      "url": "https://www.distribuicaohoje.com/retalho/lucros-da-jeronimo-martins/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
       ],
       "data": "2026-10-29"
     }
