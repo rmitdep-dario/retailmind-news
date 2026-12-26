@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-25T13:15:52.079Z",
+  "updatedAt": "2026-12-26T12:36:40.607Z",
   "articles": [
+    {
+      "id": "2026-12-26-arcadia-chega-as-caldas-da-rainha-com",
+      "titulo": "Arcádia chega às Caldas da Rainha com uma nova loja (já são 50 em Portugal)",
+      "resumo": "A histórica marca de chocolates Arcádia abriu esta sexta-feira, 18 de dezembro, a primeira loja nas Caldas da Rainha. Esta inauguração assinala a chegada a uma meta redonda: é o 50.º espaço da cadeia em Portugal. Localizada na Rua da Liberdade, a nova loja segue uma imagem renovada, que já começou a ser implementada…",
+      "url": "https://www.nit.pt/comida/restaurantes/arcadia-chega-as-caldas-da-rainha-com-uma-nova-loja-ja-sao-50-em-portugal",
+      "fonte": "NiT",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-26"
+    },
+    {
+      "id": "2026-12-26-india-s-retail-sector-is-chasing-10",
+      "titulo": "India's retail sector is chasing 10 pc growth in 2027, but shoppers may have other plans",
+      "resumo": "India’s retail sector could grow around 10% in 2027 after expanding an estimated 7-8% in 2026, supported by demand from smaller cities, digital commerce, quick commerce and continued investment in retail infrastructure. But profitability will remain a key challenge as higher input, labour and rental costs squeeze ma…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-retail-sector-is-chasing-10-pc-growth-in-2027-but-shoppers-may-have-other-plans/137052874",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "marca-expansao",
+        "investidores"
+      ],
+      "data": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-rede-de-lojas-de-chocolate-arcadia-chega",
+      "titulo": "Rede de lojas de chocolate Arcádia chega às 50 com abertura de novo espaço nas Caldas da Rainha",
+      "resumo": "Foi nas Caldas da Rainha, cidade termal de D. Leonor de Lencastre, que a chocolataria Arcádia instalou a sua mais recente unidade, a 50ª da rede nacional, que conta já com de 93 anos de história. Trata-se no primeiro espaço naquela cidade da zona Oeste, e adotou um novo conceito visual que tem vinco a […] The post R…",
+      "url": "https://www.forbespt.com/rede-de-lojas-de-chocolate-arcadia-chega-as-50-com-abertura-de-novo-espaco-nas-caldas-da-rainha/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-25"
+    },
     {
       "id": "2026-12-25-assocham-seeks-treds-enforcement-customs-amnesty-scheme",
       "titulo": "ASSOCHAM seeks TReDS enforcement, customs amnesty scheme and surcharge rationalisation ahead of Budget",
@@ -6079,42 +6116,6 @@
         "marca-expansao"
       ],
       "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-29-retalho-em-expansao-leroy-merlin-homa-e",
-      "titulo": "Retalho em expansão: Leroy Merlin, hôma e Roady reforçam presença em Portugal",
-      "resumo": "As marcas continuam a apostar na expansão das suas redes de lojas em Portugal, reforçando a presença no mercado nacional e contribuindo para a dinamização do setor do retalho . Entre novas aberturas, remodelações e entrada em novas localizações, os operadores procuram aproximar-se dos consumidores, aumentar a cobert…",
-      "url": "https://www.distribuicaohoje.com/retalho/retalho-em-expansao-60/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-29"
-    },
-    {
-      "id": "2026-10-29-economia-circular-gera-135-milhoes-na-sonae",
-      "titulo": "Economia circular gera 135 milhões na Sonae no 1.º semestre de 2026",
-      "resumo": "A economia circular gerou um volume de negócios de 135 milhões de euros no Grupo Sonae no primeiro semestre de 2026, o equivalente a mais de metade do total registado em todo o ano de 2025, segundo dados divulgados pelo grupo.",
-      "url": "https://www.distribuicaohoje.com/retalho/economia-circular/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-10-29"
-    },
-    {
-      "id": "2026-10-29-inpost-atinge-os-6-000-lockers-na",
-      "titulo": "InPost atinge os 6.000 Lockers na Península Ibérica",
-      "resumo": "A InPost atingiu os 6.000 Lockers na Península Ibérica, reforçando a sua rede de cacifos automáticos em Portugal e Espanha. O marco surge no âmbito da expansão das soluções de entrega fora de casa (Out of Home, OOH). O conteúdo InPost atinge os 6.000 Lockers na Península Ibérica aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/inpost-atinge-os-6-000-lockers-na-peninsula-iberica/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-29"
     }
   ]
 }
