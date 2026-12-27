@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T12:36:40.607Z",
+  "updatedAt": "2026-12-27T12:48:56.976Z",
   "articles": [
+    {
+      "id": "2026-12-27-do-escritorio-a-microcidade",
+      "titulo": "Do escritório à microcidade",
+      "resumo": "O valor de um escritório é medido pela localização, eficiência, sustentabilidade ou qualidade técnica. Mas será também cada vez mais relevante perceber o que conseguimos fazer dentro dele.",
+      "url": "https://eco.sapo.pt/opiniao/do-escritorio-a-microcidade/",
+      "fonte": "ECO",
+      "pais": "Portugal",
+      "temas": [
+        "escritorios"
+      ],
+      "data": "2026-12-27"
+    },
+    {
+      "id": "2026-12-26-retail-parks-vao-ser-os-novos-protagonistas",
+      "titulo": "Retail parks vão ser os novos protagonistas no retalho nacional",
+      "resumo": "Os retail parks estão a conquistar espaço no mercado nacional do retalho. Segundo os dados de mercado relativos ao terceiro trimestre estão previstos cerca de 172.900 metros quadrados de nova Área Bruta Locável (ABL) de retalho em Portugal nos próximos três anos. Deste total cerca de 96% correspondem a retail parks,…",
+      "url": "https://www.forbespt.com/retail-parks-vao-ser-os-novos-protagonistas-no-retalho-nacional/",
+      "fonte": "Forbes Portugal",
+      "pais": "Portugal",
+      "temas": [
+        "retail-parks"
+      ],
+      "data": "2026-12-26"
+    },
     {
       "id": "2026-12-26-arcadia-chega-as-caldas-da-rainha-com",
       "titulo": "Arcádia chega às Caldas da Rainha com uma nova loja (já são 50 em Portugal)",
@@ -6089,31 +6113,6 @@
       "pais": "Portugal",
       "temas": [
         "nova-loja"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-decathlon-abre-um-parque-desportivo-gratuito-para",
-      "titulo": "Decathlon abre um parque desportivo gratuito: para usar basta entrar",
-      "resumo": "A Decathlon renovou a loja da Maia e criou um parque desportivo gratuito, aberto à comunidade entre as 9h30 e as 21h. A iniciativa integra a remodelação do espaço comercial e pretende facilitar o acesso à prática desportiva.",
-      "url": "https://marketeer.sapo.pt/decathlon-abre-um-parque-desportivo-gratuito-para-usar-basta-entrar/",
-      "fonte": "Marketeer",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-vila-gale-inaugura-primeiro-hotel-no-maranhao",
-      "titulo": "Vila Galé inaugura primeiro hotel no Maranhão e reforça presença no Brasil",
-      "resumo": "A Vila Galé inaugurou, a 27 de outubro, o Vila Galé Collection Ópera São Luís, o primeiro hotel do grupo no estado do Maranhão, no Brasil. A unidade, com 43 quartos, está integrada num projeto de investimento de 100 milhões de reais no centro histórico de São Luís, que contempla outros dois empreendimentos. A inaugu…",
-      "url": "https://www.ambitur.pt/vila-gale-inaugura-primeiro-hotel-no-maranhao-e-reforca-presenca-no-brasil/",
-      "fonte": "Ambitur",
-      "pais": "Brasil",
-      "temas": [
-        "nova-loja",
-        "marca-expansao"
       ],
       "data": "2026-10-30"
     }
