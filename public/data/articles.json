@@ -1,6 +1,92 @@
 {
-  "updatedAt": "2026-12-27T12:48:56.976Z",
+  "updatedAt": "2026-12-28T15:49:21.681Z",
   "articles": [
+    {
+      "id": "2026-12-28-no-segundo-ano-do-recria-queremos-dar",
+      "titulo": "“No segundo ano do ReCria, queremos dar um passo decisivo no combate à pobreza energética nas instituições sociais”",
+      "resumo": "Mais de 30 intervenções em instituições sociais e habitações particulares, um investimento social de 365 mil euros e mais de 5.300 pessoas beneficiadas. Este é o balanço do primeiro ano do ReCria , apresentado pela Leroy Merlin, que mobilizou colaboradores, empresas parceiras e o Just a Change para melhorar condiçõe…",
+      "url": "https://www.distribuicaohoje.com/retalho/recria-joao-lavos-balanco/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica",
+        "investidores"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-bernard-asmar-e-o-novo-diretor-geral",
+      "titulo": "Bernard Asmar é o novo diretor-geral da Lilly Portugal",
+      "resumo": "O novo responsável chega após uma carreira internacional na indústria farmacêutica, com passagens pela Lilly, Novartis e McKinsey O conteúdo Bernard Asmar é o novo diretor-geral da Lilly Portugal aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/bernard-asmar-e-o-novo-diretor-geral-da-lilly-portugal/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "ceo-direcao"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-dachser-compra-empresa-francesa-de-logistica-alimentar",
+      "titulo": "Dachser compra empresa francesa de logística alimentar Chabas",
+      "resumo": "A Dachser pretende adquirir a totalidade do capital da empresa francesa Société Chabas SAS, especializada no transporte de produtos alimentares a temperatura controlada. O conteúdo Dachser compra empresa francesa de logística alimentar Chabas aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/dachser-compra-empresa-francesa-de-logistica-alimentar-chabas/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-encompass-design-india-reports-69-pc-revenue",
+      "titulo": "Encompass Design India reports 69 pc revenue growth to Rs 47.5 crore in H1 FY27, PAT rises 83 pc",
+      "resumo": "The consumer brands portfolio has expanded its contribution to the company's business, rising from 21 per cent of revenue in FY24 to 26 per cent in FY25 and 33 per cent in FY26, before reaching 43 per cent in H1 FY27. Its EBITDA contribution increased from 31 per cent in FY24 to 60 per cent in the latest half-year p…",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/encompass-design-india-reports-69-pc-revenue-growth-to-rs-47-5-crore-in-h1-fy27-pat-rises-83-pc/137098158",
+      "fonte": "ET Retail",
+      "pais": "Índia",
+      "temas": [
+        "resultados"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-supersociedades-dio-luz-verde-a-la-fusion",
+      "titulo": "Supersociedades dio luz verde a la fusión de Ecopetrol con Parque Solar Portón del Sol",
+      "resumo": "La compañía que absorberá la petrolera cuenta con activos por $596.000 millones y una capacidad instalada de generación de energía de 128 megavatios en Caldas",
+      "url": "https://www.larepublica.co/empresas/supersociedades-dio-luz-verde-a-la-fusion-de-ecopetrol-con-parque-solar-porton-del-sol-4555131",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "ma-operadores"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-andres-carne-de-res-llega-a-cali",
+      "titulo": "Andrés Carne de Res llega a Cali tras millonaria inversión: es la sexta ciudad en la que abre operaciones",
+      "resumo": "La reconocida marca inaugura su primera sede en la capital vallecaucana. Estará ubicada en el centro comercial Cenco Limonar.",
+      "url": "https://www.valoraanalitik.com/andres-carne-de-res-abre-puertas-en-cali-sexta-ciudad-operaciones/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja",
+        "investidores"
+      ],
+      "data": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-ahora-supersociedades-autoriza-fusion-empresarial-entre-ecopetrol",
+      "titulo": "Ahora | SuperSociedades autoriza fusión empresarial entre Ecopetrol y Parque Solar Portón del Sol",
+      "resumo": "Parque Solar Portón del Sol dejará de existir como sociedad independiente y sus activos, pasivos, derechos y obligaciones pasarán a Ecopetrol.",
+      "url": "https://www.valoraanalitik.com/ahora-supersociedades-autoriza-fusion-empresarial-entre-ecopetrol-y-parque-solar-porton-del-sol/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "ma-operadores"
+      ],
+      "data": "2026-12-28"
+    },
     {
       "id": "2026-12-27-do-escritorio-a-microcidade",
       "titulo": "Do escritório à microcidade",
@@ -6027,92 +6113,6 @@
       "pais": "Portugal",
       "temas": [
         "resultados"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-amazon-cresce-12-e-atinge-margem-operacional",
-      "titulo": "Amazon cresce 12% e atinge margem operacional recorde com expansão do retalho e da inteligência artificial",
-      "resumo": "A Amazon registou vendas de 201,9 mil milhões de dólares (181,4 mil milhões de euros) no terceiro trimestre de 2026, um crescimento homólogo de 12%, e alcançou a maior margem operacional da sua história, de 13,9%. O resultado operacional aumentou para 28,1 mil milhões de dólares (25,2 mil milhões de euros), impulsio…",
-      "url": "https://grandeconsumo.com/amazon-resultados-terceiro-trimestre-2026-retalho-ia/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-paula-rocha-lau-assume-a-lideranca-da",
-      "titulo": "Paula Rocha Lau assume a liderança da BAEBE Beauty Express",
-      "resumo": "Paula Rocha Lau é a nova CEO da BAEBE Beauty Express, assumindo a liderança da marca portuguesa de beleza e bem-estar participada pela Ó Capital. Com experiência na Sephora Portugal e no Grupo LVMH, irá conduzir a evolução do conceito Make-up Express, consolidar a presença nacional e preparar a expansão internaciona…",
-      "url": "https://grandeconsumo.com/paula-rocha-lau-assume-a-lideranca-da-baebe-beauty-express/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "marca-expansao",
-        "ceo-direcao"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-como-a-educacao-molda-as-geracoes-futuras",
-      "titulo": "Como a educação molda as gerações futuras: Uri Poliavich",
-      "resumo": "Uri Poliavich defende a educação como um investimento de longo prazo, capaz de moldar gerações futuras e fortalecer comunidades. Além do conhecimento académico, as escolas devem desenvolver confiança, resiliência, curiosidade, pensamento crítico, responsabilidade e respeito, preparando os jovens para tomar decisões …",
-      "url": "https://grandeconsumo.com/uri-poliavich-a-educacao-como-responsabilidade-de-longo-prazo/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-jeronimo-martins-cria-laboratorio-para-desenvolver-alimentos",
-      "titulo": "Jerónimo Martins cria laboratório para desenvolver alimentos do futuro na Polónia",
-      "resumo": "A Biedronka, insígnia polaca da Jerónimo Martins, inaugurou um centro de inovação alimentar em parceria com a Universidade de Ciências da Vida de Varsóvia. O Biedronka LAB pretende acelerar o desenvolvimento de novos produtos, combinando investigação científica, conhecimento do mercado e participação dos consumidore…",
-      "url": "https://grandeconsumo.com/jeronimo-martins-biedronka-lab-inovacao-alimentar/",
-      "fonte": "Grande Consumo",
-      "pais": "Internacional",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-134-robots-aceleram-preparacao-de-encomendas-online",
-      "titulo": "134 robots aceleram preparação de encomendas online da Colruyt",
-      "resumo": "O Colruyt Group está a reforçar a automação da operação de e-commerce alimentar na Bélgica, com um investimento de 19 milhões de euros num sistema que deverá permitir duplicar a capacidade do centro de distribuição da Collect&Go, em Londerzeel, nos próximos cinco anos.",
-      "url": "https://www.distribuicaohoje.com/supply-chain/134-robots-colruyt/",
-      "fonte": "Distribuição Hoje",
-      "pais": "Internacional",
-      "temas": [
-        "logistica",
-        "investidores"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-unisana-investe-40-milhoes-para-triplicar-dimensao",
-      "titulo": "Unisana investe 40 milhões para triplicar dimensão do Hospital de Almada",
-      "resumo": "O Grupo Unisana Hospitais vai investir 40 milhões de euros para expandir o Hospital de Almada. O investimento prevê a construção de um novo edifício, que vai permitir triplicar a dimensão da unidade de saúde detida pelo grupo liderado por Eduardo Nuno Moniz. A obra será realizada em duas fases, com a conclusão globa…",
-      "url": "https://eco.sapo.pt/2026/10/30/unisana-investe-40-milhoes-para-triplicar-dimensao-do-hospital-de-almada/",
-      "fonte": "ECO",
-      "pais": "Portugal",
-      "temas": [
-        "investidores"
-      ],
-      "data": "2026-10-30"
-    },
-    {
-      "id": "2026-10-30-the-macallan-inaugura-espaco-exclusivo-na-boutique",
-      "titulo": "The Macallan inaugura espaço exclusivo na boutique TORRES JOALHEIROS",
-      "resumo": "Existem valores que transcendem fronteiras e indústrias. A busca pela excelência, o saber-fazer e, acima de tudo, o respeito pelo tempo unem TORRES JOALHEIROS e The Macallan numa parceria de longo-prazo que dá origem ao primeiro “Lar Espiritual” The Macallan em Portugal. Reconhecida pela sua excelência na alta joalh…",
-      "url": "https://www.briefing.pt/cetera/the-macallan-inaugura-espaco-exclusivo-na-boutique-torres-joalheiros/",
-      "fonte": "Briefing",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-10-30"
     }
