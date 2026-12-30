@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-29T14:41:33.018Z",
+  "updatedAt": "2026-12-30T13:49:18.127Z",
   "articles": [
+    {
+      "id": "2026-12-30-premium-logistica-quer-2027-com-mais-automacao",
+      "titulo": "PREMIUM: Logística quer 2027 com mais automação e pressão sobre custos e serviço",
+      "resumo": "Depois de um ano de relativa estabilização das cadeias de abastecimento, a logística prepara-se para 2027 com a necessidade de conciliar eficiência, capacidade de resposta e sustentabilidade. A APLOG e os CTT identificam a tecnologia, a adaptação operacional e a gestão do risco como prioridades, num setor pressionad…",
+      "url": "https://www.distribuicaohoje.com/supply-chain/premium-logistica-2027/",
+      "fonte": "Distribuição Hoje",
+      "pais": "Portugal",
+      "temas": [
+        "logistica"
+      ],
+      "data": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-colt-aponta-9-tendencias-tecnologicas-para-2027",
+      "titulo": "Colt aponta 9 tendências tecnológicas para 2027",
+      "resumo": "Expansão da inteligência artificial vai aumentar as exigências sobre as redes, a segurança digital e a capacidade das infraestruturas empresariais O conteúdo Colt aponta 9 tendências tecnológicas para 2027 aparece primeiro em Grande Consumo .",
+      "url": "https://grandeconsumo.com/colt-aponta-9-tendencias-tecnologicas-para-2027/",
+      "fonte": "Grande Consumo",
+      "pais": "Portugal",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-autoeuropa-investe-224-5-milh-es-para",
+      "titulo": "Autoeuropa investe 224,5 milh�es para preparar produ��o do novo el�trico",
+      "resumo": "O projeto de adapta��o da f�brica de Palmela � produ��o do Volkswagen ID.1 entrou esta quarta-feira em consulta p�blica. A empresa reviu tamb�m os planos de descarboniza��o da unidade de pintura, optando por manter dois fornos a g�s natural.",
+      "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/autoeuropa-investe-224-5-milhoes-para-preparar-producao-do-novo-eletrico",
+      "fonte": "Jornal de Negócios",
+      "pais": "Portugal",
+      "temas": [
+        "investidores"
+      ],
+      "data": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-a-vigor-estreia-se-no-merchandising-com",
+      "titulo": "A Vigor estreia-se no merchandising com campanha do après – creative studio",
+      "resumo": "Casacos, t-shirts, meias, totebags e pins integram a primeira linha de merchandising da histórica marca portuguesa de leite fresco. Com esta coleção, a Vigor estreia-se no universo do vestuário e acessórios, procurando transportar “a irreverência e a frescura” que a caracterizam para peças do quotidiano. A campanha …",
+      "url": "https://www.briefing.pt/noticias/a-vigor-estreia-se-no-merchandising-com-campanha-do-apres-creative-studio/",
+      "fonte": "Briefing",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-aldi-abre-a-169-loja-em-portugal",
+      "titulo": "ALDI abre a 169.ª loja em Portugal e faz do Norte a prioridade da expansão em 2027",
+      "resumo": "A nova loja em Monção, a quinta da insígnia no distrito de Viana do Castelo, cria cerca de 20 postos de trabalho e recebe os primeiros clientes com um vale de desconto. E a ALDI mantém a meta das 200 lojas.",
+      "url": "https://marketeer.sapo.pt/aldi-abre-em-moncao-a-169-a-loja-em-portugal-e-faz-do-norte-a-prioridade-da-expansao-em-2027/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja",
+        "marca-expansao"
+      ],
+      "data": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-terpel-concreta-la-adquisicion-de-su-tercera",
+      "titulo": "Terpel concreta la adquisición de su tercera planta solar en Colombia",
+      "resumo": "La compañía cerró la compra del parque solar Gualanday, en Tolima, con el que su portafolio fotovoltaico alcanzará cerca de 78 MWp de capacidad instalada.",
+      "url": "https://www.valoraanalitik.com/terpel-concreta-la-adquisicion-de-su-tercera-planta-solar-en-colombia/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "aquisicoes"
+      ],
+      "data": "2026-12-30"
+    },
     {
       "id": "2026-12-29-mercadona-anuncia-novo-diretor-de-relacoes-institucionais",
       "titulo": "Mercadona anuncia novo diretor de relações institucionais",
@@ -6038,79 +6111,6 @@
       "pais": "Colômbia",
       "temas": [
         "compra-venda-ativo"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-alicorp-adquiere-rama-y-otras-18-marcas",
-      "titulo": "Alicorp adquiere Rama y otras 18 marcas en millonaria operación que tendrá a Cali como eje regional",
-      "resumo": "Alicorp compra Rama como parte de una adquisición regional que incluye 19 marcas y una planta en Cali para atender varios mercados latinoamericanos.",
-      "url": "https://www.valoraanalitik.com/alicorp-adquiere-rama-y-otras-18-marcas-en-millonaria-operacion-que-tendra-a-cali-como-eje-regional/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-venta-de-motos-nuevas-en-colombia-crecio",
-      "titulo": "Venta de motos nuevas en Colombia creció casi 25 % en octubre de 2026: estas fueron las marcas líderes",
-      "resumo": "La venta de motos nuevas en Colombia mantuvo su crecimiento en octubre de 2026, aunque registró una caída frente a septiembre.",
-      "url": "https://www.valoraanalitik.com/venta-de-motos-nuevas-en-colombia-crecio-casi-25-en-octubre-de-2026-estas-fueron-las-marcas-lideres/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "compra-venda-ativo"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-coca-cola-aumenta-vendas-em-9-ate",
-      "titulo": "Coca-Cola aumenta vendas em 9% até setembro",
-      "resumo": "A Coca-Cola registou receitas de 39.232 milhões de dólares, aproximadamente 35.266 milhões de euros, nos primeiros nove meses de 2026, um crescimento de 9% face ao período homólogo. O lucro líquido atribuível aos acionistas aumentou 14% e o volume de vendas cresceu 4%. No terceiro trimestre, a Coca-Cola Zero Açúcar …",
-      "url": "https://grandeconsumo.com/coca-cola-resultados-2026-zero-acucar-volume/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-mondelez-adquire-marca-de-snacks-saudaveis-undercover",
-      "titulo": "Mondelez adquire marca de snacks saudáveis Undercover Snacks",
-      "resumo": "A Mondelez International adquiriu uma participação maioritária na Undercover Snacks, empresa norte-americana especializada em snacks sem glúten à base de quinoa e cobertos de chocolate. O conteúdo Mondelez adquire marca de snacks saudáveis Undercover Snacks aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/mondelez-adquire-marca-de-snacks-saudaveis-undercover-snacks/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-midas-abre-nova-oficina-em-paredes-rebordosa",
-      "titulo": "Midas abre nova oficina em Paredes, Rebordosa, e alcança as 40 oficinas em Portugal",
-      "resumo": "A MIDAS, especialista em manutenção e reparação automóvel multimarca, continua a reforçar a sua presença em Portugal com uma nova oficina auto em Paredes, Rebordosa. Localizada na Avenida dos Bombeiros Voluntários, junto ao quartel, a nova MIDAS, que abre portas hoje, dia 30 de outubro, vem aproximar a marca dos aut…",
-      "url": "https://www.infofranchising.pt/midas-abre-nova-oficina-em-paredes-rebordosa/",
-      "fonte": "Portal do Franchising",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-india-new-zealand-fta-expanding-india-s",
-      "titulo": "India-New Zealand FTA: Expanding India’s footprint in Oceania",
-      "resumo": "More than a trade deal, the India-New Zealand FTA is a strategic gateway to new markets, fresh investment and stronger capabilities, positioning India to compete, connect, and grow across the Asia-Pacific.",
-      "url": "https://retail.economictimes.indiatimes.com/news/industry/india-new-zealand-fta-expanding-indias-footprint-in-oceania/135449812",
-      "fonte": "ET Retail",
-      "pais": "Índia",
-      "temas": [
-        "marca-expansao",
-        "investidores"
       ],
       "data": "2026-11-02"
     }
