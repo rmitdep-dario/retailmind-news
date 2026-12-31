@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-30T13:49:18.127Z",
+  "updatedAt": "2026-12-31T14:00:20.560Z",
   "articles": [
+    {
+      "id": "2026-12-31-taberna-londrina-abre-o-29-restaurante-pronto",
+      "titulo": "Taberna Londrina abre o 29.º restaurante. Pronto para ir experimentar?",
+      "resumo": "A nova casa da Taberna Londrina tem cerca de 90 lugares e aposta na Francesinha para chegar ao público local. Eduardo Xavier, sócio fundador, enquadra a abertura na estratégia de expansão da marca.",
+      "url": "https://marketeer.sapo.pt/taberna-londrina-abre-o-29-o-restaurante-num-hotel-novo-em-matosinhos-e-aposta-na-francesinha-para-conquistar-os-locais/",
+      "fonte": "Marketeer",
+      "pais": "Portugal",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-31"
+    },
+    {
+      "id": "2026-12-30-andres-carne-de-res-abre-las-puertas",
+      "titulo": "Andrés Carne de Res abre las puertas de su primera sede en Cali en Cenco Limonar",
+      "resumo": "El espacio tiene más de 1.000 metros cuadrados e integra la oferta completa de restaurante, bar y bailadero",
+      "url": "https://www.larepublica.co/empresas/andres-carne-de-res-abre-sede-en-cenco-limonar-la-primera-ubicada-en-cali-4556731",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2026-12-30"
+    },
     {
       "id": "2026-12-30-premium-logistica-quer-2027-com-mais-automacao",
       "titulo": "PREMIUM: Logística quer 2027 com mais automação e pressão sobre custos e serviço",
@@ -6087,30 +6111,6 @@
       "pais": "Portugal",
       "temas": [
         "nova-loja"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-alicorp-adquirio-rama-y-operara-desde-cali",
-      "titulo": "Alicorp adquirió Rama y operará desde Cali para atender cuatro mercados de la región",
-      "resumo": "La operación supera los US$150 millones e incorpora 19 marcas al portafolio de la compañía. La planta ubicada en Cali será clave para abastecer a Colombia, Ecuador, Perú y Panamá",
-      "url": "https://www.larepublica.co/empresas/alicorp-adquirio-rama-y-operara-desde-cali-para-atender-cuatro-mercados-de-la-region-4516243",
-      "fonte": "La República",
-      "pais": "Colômbia",
-      "temas": [
-        "aquisicoes"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-estudiantes-de-la-plata-vendio-seis-veces",
-      "titulo": "Estudiantes de La Plata vendió seis veces más con su marca propia: el modelo que ahora prepara Atlético Nacional",
-      "resumo": "El éxito comercial de Estudiantes con RUGE refleja una tendencia que también llegará a Colombia: Atlético Nacional tendrá su propia marca en 2027.",
-      "url": "https://www.valoraanalitik.com/estudiantes-de-la-plata-vendio-seis-veces-mas-con-su-marca-propia-el-modelo-que-ahora-prepara-atletico-nacional/",
-      "fonte": "Valora Analitik",
-      "pais": "Colômbia",
-      "temas": [
-        "compra-venda-ativo"
       ],
       "data": "2026-11-02"
     }
