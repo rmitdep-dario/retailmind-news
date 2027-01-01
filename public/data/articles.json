@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T14:00:20.560Z",
+  "updatedAt": "2027-01-01T14:40:28.877Z",
   "articles": [
+    {
+      "id": "2027-01-01-explicador-um-unico-herdeiro-podera-forcar-a",
+      "titulo": "Explicador. Um único herdeiro poderá forçar a venda de uma casa: Saiba o que muda nas heranças a partir de hoje",
+      "resumo": "Decreto-Lei n.º 233/2026, publicado em Diário da República a 18 de dezembro, pretende desbloquear património imobiliário que permanece por partilhar devido a divergências familiares",
+      "url": "https://executivedigest.sapo.pt/explicador-um-unico-herdeiro-podera-forcar-a-venda-de-uma-casa-saiba-o-que-muda-nas-herancas-a-partir-de-hoje/",
+      "fonte": "Executive Digest",
+      "pais": "Portugal",
+      "temas": [
+        "compra-venda-ativo"
+      ],
+      "data": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-opticalia-proyecta-su-expansion-en-2027-y",
+      "titulo": "Opticalia proyecta su expansión en 2027 y alerta sobre retos de rentabilidad en el sector",
+      "resumo": "Para la empresa, el último trimestre de 2026 confirmó que la conceptualización de las gafas sigue cambiando en Colombia, pasando de ser un artículo funcional a un accesorio de moda",
+      "url": "https://www.larepublica.co/empresas/opticalia-proyecta-su-expansion-en-2027-y-alerta-sobre-retos-de-rentabilidad-en-el-sector-4557518",
+      "fonte": "La República",
+      "pais": "Colômbia",
+      "temas": [
+        "marca-expansao"
+      ],
+      "data": "2026-12-31"
+    },
     {
       "id": "2026-12-31-taberna-londrina-abre-o-29-restaurante-pronto",
       "titulo": "Taberna Londrina abre o 29.º restaurante. Pronto para ir experimentar?",
@@ -6087,30 +6111,6 @@
       "pais": "Portugal",
       "temas": [
         "compra-venda-ativo"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-sentimento-economico-deteriora-se-na-uniao-europeia",
-      "titulo": "Sentimento económico deteriora-se na União Europeia e na Zona Euro em outubro",
-      "resumo": "O sentimento económico voltou a deteriorar-se em outubro na União Europeia e na Zona Euro, segundo os resultados divulgados pela Comissão Europeia. O indicador diminuiu 0,6 pontos em ambos os espaços económicos, fixando-se nos 96,9 pontos, abaixo da média de longo prazo, num contexto de redução da confiança dos cons…",
-      "url": "https://grandeconsumo.com/sentimento-economico-uniao-europeia-outubro-2026/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "resultados"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-continente-diz-bom-dia-a-sao-martinho",
-      "titulo": "Continente diz Bom Dia a São Martinho do Porto",
-      "resumo": "O Continente acaba de abrir nova loja com o formato Bom Dia: localizada em São Martinho do Porto, possui uma área de vendas de cerca de 1.200 m² e uma equipa de 27 colaboradores. O conteúdo Continente diz Bom Dia a São Martinho do Porto aparece primeiro em Grande Consumo .",
-      "url": "https://grandeconsumo.com/continente-diz-bom-dia-a-sao-martinho-do-porto/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "nova-loja"
       ],
       "data": "2026-11-02"
     }
