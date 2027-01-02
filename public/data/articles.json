@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2027-01-01T14:40:28.877Z",
+  "updatedAt": "2027-01-02T13:13:22.584Z",
   "articles": [
+    {
+      "id": "2027-01-01-atletico-nacional-presenta-su-propia-marca-deportiva",
+      "titulo": "Atlético Nacional presenta su propia marca deportiva y abre una nueva era comercial tras la salida de Nike",
+      "resumo": "Atlético Nacional presentó GESTA, su marca propia de indumentaria deportiva, con la que busca aumentar su participación en el negocio y llegar a más hinchas.",
+      "url": "https://www.valoraanalitik.com/atletico-nacional-presenta-su-propia-marca-deportiva-y-abre-una-nueva-era-comercial-tras-la-salida-de-nike/",
+      "fonte": "Valora Analitik",
+      "pais": "Colômbia",
+      "temas": [
+        "nova-loja"
+      ],
+      "data": "2027-01-01"
+    },
     {
       "id": "2027-01-01-explicador-um-unico-herdeiro-podera-forcar-a",
       "titulo": "Explicador. Um único herdeiro poderá forçar a venda de uma casa: Saiba o que muda nas heranças a partir de hoje",
@@ -6099,18 +6111,6 @@
       "pais": "Portugal",
       "temas": [
         "investidores"
-      ],
-      "data": "2026-11-02"
-    },
-    {
-      "id": "2026-11-02-ahold-delhaize-compra-operacoes-da-tesco-na",
-      "titulo": "Ahold Delhaize compra operações da Tesco na Chéquia e Eslováquia por 1,7 mil milhões de euros",
-      "resumo": "A Ahold Delhaize chegou a acordo para adquirir os negócios da Tesco na Chéquia e na Eslováquia, numa operação com um valor empresarial ajustado de aproximadamente 1,7 mil milhões de euros. A transação envolve mais de 460 estabelecimentos e vendas anuais de cerca de 3,5 mil milhões de euros, reforçando a concentração…",
-      "url": "https://grandeconsumo.com/ahold-delhaize-compra-tesco-chequia-eslovaquia/",
-      "fonte": "Grande Consumo",
-      "pais": "Portugal",
-      "temas": [
-        "compra-venda-ativo"
       ],
       "data": "2026-11-02"
     }
